@@ -58,13 +58,12 @@ def is_assb_relevant(title, abst):
     )
     # The title itself must describe a battery/material/electrode research topic.
     research_title = re.search(
-        r"batter|cathode|anode|electrode|electrolyte|interphase|interface|"
-        r"cell|li6[a-z0-9]+|lpscl|argyrodite|thiophosphate", title_n
+        r"cathode|anode|electrode|electrolyte|interphase|interface|"
+        r"cell|material|manufactur|process|safety|li6[a-z0-9]+|lpscl|argyrodite|thiophosphate", title_n
     )
     # Do not accept papers that merely mention ASSBs in background motivation.
     title_battery_scope = re.search(
-        r"solid state|all solid state|batter|electrolyte|cathode|anode|"
-        r"electrode|lpscl|argyrodite|thiophosphate", title_n
+        r"solid state|all solid state|batter|electrolyte|lpscl|argyrodite|thiophosphate", title_n
     )
     return bool(solid_state_battery and lithium_context and research_title and title_battery_scope)
 
