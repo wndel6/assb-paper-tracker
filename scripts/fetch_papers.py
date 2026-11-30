@@ -60,8 +60,11 @@ def classify(title, abst):
         "process": [r"\bslurry\b", r"\bbinder\b", r"electrode processing", r"carbon nanotube", r"\bcnt\b", r"\bcoating\b", r"calender"],
         "anode": [r"\banode\b", r"lithium metal", r"silicon anode", r"lithium deposition"],
     }
-    return [key for key, patterns in checks.items()
-            if any(re.search(p, t) for p in patterns)]
+    matched = [key for key, patterns in checks.items()
+               if any(re.search(p, t) for p in patterns)]
+    # Treat sulfide-based ASSB as the primary scope. Other ASSB chemistries
+    # (oxide, halide, polymer, etc.) are grouped only under "other".
+    return matched if "sulfide" in matched else ["other"]
 
 def main():
     today = datetime.now(timezone.utc).date()
