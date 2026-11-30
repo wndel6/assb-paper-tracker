@@ -6,7 +6,6 @@ from pathlib import Path
 
 OUT = Path("data/papers.json")
 MAILTO = os.getenv("OPENALEX_MAILTO", "")
-# Broad retrieval queries; strict relevance screening is applied below.
 TOPICS = {
     "all": '"all-solid-state battery" OR "solid-state battery"',
     "sulfide": '"sulfide solid electrolyte" OR "sulfide-based solid-state battery" OR LPSCl',
@@ -17,7 +16,7 @@ TOPICS = {
 }
 
 def get_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "ASSB-Paper-Tracker/1.1"})
+    req = urllib.request.Request(url, headers={"User-Agent": "ASSB-Paper-Tracker/1.2"})
     with urllib.request.urlopen(req, timeout=45) as r:
         return json.loads(r.read().decode("utf-8"))
 
@@ -37,34 +36,63 @@ def normalize(text):
     return re.sub(r"[^a-z0-9]+", " ", (text or "").lower()).strip()
 
 def is_assb_relevant(title, abst):
-    """Require explicit solid-state battery context, not just a solid electrolyte."""
-    t = normalize(title + " " + abst)
-    patterns = [
-        r"all solid state batter(?:y|ies)",
-        r"solid state batter(?:y|ies)",
-        r"solid state lithium batter(?:y|ies)",
-        r"assb",
+    """Keep lithium ASSB research; reject sodium systems and incidental mentions."""
+    title_n = normalize(title)
+    full_n = normalize(title + " " + abst)
+
+    # Sodium, aluminum, and other non-lithium battery chemistries are out of scope.
+    non_lithium = [
+        r"\bsodium\b", r"\bsodium ion\b", r"\bnasicon\b",
+        r"\baluminum ion\b", r"\bmagnesium ion\b", r"\bpotassium ion\b",
+        r"\bsolid state sodium\b", r"\bsodium sulfur\b",
     ]
-    explicit = any(re.search(p, t) for p in patterns)
-    # ASSB acronym alone is ambiguous; require battery/electrochemical context too.
-    if re.search(r"\bassb\b", t) and not re.search(r"batter|lithium|electrochemical", t):
+    if any(re.search(p, title_n) for p in non_lithium):
         return False
-    return explicit
+
+    solid_state_battery = re.search(
+        r"(?:all )?solid state (?:lithium )?(?:ion )?batter(?:y|ies)|"
+        r"solid state lithium ion batter(?:y|ies)|\bassb\b", full_n
+    )
+    lithium_context = re.search(
+        r"\blithium\b|\bli ion\b|\bli metal\b|\bli6[a-z0-9]+|\bli[0-9]", full_n
+    )
+    # The title itself must describe a battery/material/electrode research topic.
+    research_title = re.search(
+        r"batter|cathode|anode|electrode|electrolyte|interphase|interface|"
+        r"cell|li6[a-z0-9]+|lpscl|argyrodite|thiophosphate", title_n
+    )
+    # Do not accept papers that merely mention ASSBs in background motivation.
+    title_battery_scope = re.search(
+        r"solid state|all solid state|batter|electrolyte|cathode|anode|"
+        r"electrode|lpscl|argyrodite|thiophosphate", title_n
+    )
+    return bool(solid_state_battery and lithium_context and research_title and title_battery_scope)
 
 def classify(title, abst):
-    t = normalize(title + " " + abst)
+    title_n = normalize(title)
+    full_n = normalize(title + " " + abst)
+
+    # A sulfide label requires evidence of a sulfide electrolyte in the paper title
+    # or explicit sulfide-electrolyte chemistry in the abstract.
+    sulfide_evidence = re.search(
+        r"\bsulfide (?:solid )?electrolyte\b|\bsulfide based\b|"
+        r"\blpscl\b|argyrodite|li6ps5[a-z0-9]*|thiophosphate", title_n
+    ) or re.search(
+        r"sulfide (?:solid )?electrolyte|sulfide based (?:all )?solid state|"
+        r"li6ps5[a-z0-9]*|argyrodite|thiophosphate", full_n
+    )
+
     checks = {
-        "sulfide": [r"\bsulfide\b", r"\blpscl\b", r"argyrodite", r"li6ps5cl", r"li2s p2s5", r"thiophosphate"],
         "cathode": [r"\bcathode\b", r"composite cathode", r"cathode active material"],
         "interface": [r"\binterface\b", r"interfacial", r"impedance", r"\bresistance\b", r"contact loss"],
         "process": [r"\bslurry\b", r"\bbinder\b", r"electrode processing", r"carbon nanotube", r"\bcnt\b", r"\bcoating\b", r"calender"],
         "anode": [r"\banode\b", r"lithium metal", r"silicon anode", r"lithium deposition"],
     }
     matched = [key for key, patterns in checks.items()
-               if any(re.search(p, t) for p in patterns)]
-    # Treat sulfide-based ASSB as the primary scope. Other ASSB chemistries
-    # (oxide, halide, polymer, etc.) are grouped only under "other".
-    return matched if "sulfide" in matched else ["other"]
+               if any(re.search(p, full_n) for p in patterns)]
+    if sulfide_evidence:
+        return ["sulfide"] + matched
+    return ["other"]
 
 def main():
     today = datetime.now(timezone.utc).date()
@@ -89,7 +117,6 @@ def main():
                 rejected += 1
                 continue
             date = w.get("publication_date") or ""
-            # Guard against malformed/future metadata even if the API filter misses it.
             if not date or date > until or date < since:
                 rejected += 1
                 continue
@@ -129,5 +156,6 @@ def main():
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Saved {len(papers)} screened papers; rejected {rejected} records.")
+
 if __name__ == "__main__":
     main()
