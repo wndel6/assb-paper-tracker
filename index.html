@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASSB Paper Tracker</title>
+<style>
+:root{--bg:#f3f6f8;--panel:#fff;--ink:#17232d;--muted:#687783;--line:#e1e7eb;--accent:#176b87;--soft:#eaf3f6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,"Noto Sans KR",sans-serif}
+header{background:#122b3a;color:white;padding:28px 20px}.wrap{max-width:1100px;margin:auto}.eyebrow{font-size:11px;letter-spacing:.14em;color:#a6cbd7;font-weight:bold}h1{margin:9px 0 5px;font-size:28px}.sub{color:#c4d2d9;font-size:14px;line-height:1.6}
+main{max-width:1100px;margin:22px auto;padding:0 16px 45px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:15px}.stat,.panel,.paper{background:var(--panel);border:1px solid var(--line);border-radius:12px}.stat{padding:15px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:22px;margin-top:6px}
+.panel{padding:15px;margin-bottom:14px}.filters{display:grid;grid-template-columns:1fr 190px;gap:9px}input,select,button{font:inherit;border:1px solid var(--line);border-radius:9px;padding:10px;background:white;color:var(--ink)}button{cursor:pointer}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.tab{font-size:12px}.tab.active{background:var(--soft);border-color:#9dc4d1;color:#15566d}
+.meta{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:12px;margin:12px 2px}.paper{padding:16px;margin-bottom:10px}.paper h3{font-size:16px;line-height:1.45;margin:0 0 8px}.paper h3 a{color:#17445a;text-decoration:none}.paper h3 a:hover{text-decoration:underline}.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.tag{font-size:11px;padding:4px 8px;border-radius:20px;background:#edf3f6;color:#49616d}.details,.abstract{font-size:12px;color:var(--muted);line-height:1.65}.abstract{font-size:13px;color:#46545f;margin:9px 0}.actions{display:flex;gap:8px}.actions button{font-size:12px;padding:7px 10px}.status{padding:30px;text-align:center;background:white;border:1px dashed var(--line);border-radius:12px;color:var(--muted);line-height:1.7}.foot{font-size:12px;line-height:1.7;color:var(--muted);margin-top:20px}
+@media(max-width:650px){.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:span 2}.filters{grid-template-columns:1fr}h1{font-size:24px}}
+</style></head>
+<body><header><div class="wrap"><div class="eyebrow">RESEARCH INTELLIGENCE</div><h1>ASSB Paper Tracker</h1><div class="sub">전고체 배터리 최신 논문 모니터링<br>황화물계 · 양극 복합체 · 계면 · 전극 제조 공정 중심</div></div></header>
+<main>
+<div class="stats"><div class="stat"><small>등록 논문</small><strong id="count">—</strong></div><div class="stat"><small>최근 30일 논문</small><strong id="recent">—</strong></div><div class="stat"><small>마지막 수집</small><strong id="updated">—</strong></div></div>
+<section class="panel"><div class="filters"><input id="search" placeholder="논문 제목·저널·저자·초록 검색"><select id="period"><option value="30">최근 30일</option><option value="90" selected>최근 3개월</option><option value="180">최근 6개월</option><option value="365">최근 1년</option><option value="1825">최근 5년</option><option value="all">전체 수집분</option></select></div>
+<div class="tabs" id="tabs"><button class="tab active" data-cat="all">전체 ASSB</button><button class="tab" data-cat="sulfide">황화물계</button><button class="tab" data-cat="cathode">양극·복합체</button><button class="tab" data-cat="interface">계면·저항</button><button class="tab" data-cat="process">전극 제조·바인더</button><button class="tab" data-cat="anode">음극·리튬 금속</button></div></section>
+<div class="meta"><span id="label">논문 데이터를 불러오는 중…</span><button id="saved">☆ 저장 논문</button></div><section id="results"><div class="status">데이터 로딩 중…</div></section>
+<div class="foot">논문 메타데이터 출처: OpenAlex. 논문 제목·초록·저자·저널은 원 데이터베이스 정보를 표시합니다. 원문 접근 권한은 출판사 정책에 따릅니다.<br>자동 수집: GitHub Actions 매일 07:00 한국시간(UTC 22:00) 예정. 저장한 논문은 현재 브라우저에 보관됩니다.</div>
+</main>
+<script>
+let all=[],cat="all",showSaved=false;const $=x=>document.getElementById(x);
+const names={all:"전체 ASSB",sulfide:"황화물계",cathode:"양극·복합체",interface:"계면·저항",process:"전극 제조·바인더",anode:"음극·리튬 금속"};
+const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const saved=()=>{try{return JSON.parse(localStorage.getItem("assb-saved")||"[]")}catch(e){return[]}};
+function render(){let q=$("search").value.toLowerCase(),days=$("period").value,cut=days==="all"?null:new Date(Date.now()-Number(days)*864e5).toISOString().slice(0,10);
+let list=all.filter(p=>(cat==="all"||(p.categories||[]).includes(cat))&&(!cut||p.date>=cut)&&(!q||(p.search_text||"").toLowerCase().includes(q)));
+if(showSaved)list=list.filter(p=>saved().includes(p.id));
+$("label").textContent=(showSaved?"저장 논문":"검색 결과")+" · "+list.length+"편";
+$("results").innerHTML=list.length?list.map(p=>{let s=saved().includes(p.id);return `<article class="paper"><h3><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></h3><div class="tags"><span class="tag">${esc(p.date||"날짜 미상")}</span><span class="tag">${esc(p.type||"article")}</span>${p.open_access?'<span class="tag">Open Access</span>':''}${(p.categories||[]).filter(x=>x!=="all").map(x=>`<span class="tag">${esc(names[x])}</span>`).join("")}</div><div class="details"><b>${esc(p.journal||"저널 정보 미상")}</b><br>${esc((p.authors||[]).join(", "))}</div><p class="abstract">${esc((p.abstract||"초록 정보 없음").slice(0,650))}${(p.abstract||"").length>650?"…":""}</p><div class="actions"><button onclick="toggleSave('${esc(p.id)}')">${s?"★ 저장됨":"☆ 저장"}</button><button onclick="window.open('${esc(p.url)}','_blank')">논문 페이지 ↗</button></div></article>`}).join(""):'<div class="status">조건에 맞는 논문이 없습니다.</div>'}
+window.toggleSave=id=>{let a=saved();a=a.includes(id)?a.filter(x=>x!==id):[...a,id];localStorage.setItem("assb-saved",JSON.stringify(a));render()};
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));b.classList.add("active");cat=b.dataset.cat;showSaved=false;render()});
+$("search").oninput=render;$("period").onchange=render;$("saved").onclick=()=>{showSaved=!showSaved;$("saved").textContent=showSaved?"← 전체 논문":"☆ 저장 논문";render()};
+fetch("./data/papers.json?"+Date.now()).then(r=>{if(!r.ok)throw Error("paper data unavailable");return r.json()}).then(d=>{all=d.papers||[];$("count").textContent=all.length;$("recent").textContent=all.filter(p=>p.date>=new Date(Date.now()-30*864e5).toISOString().slice(0,10)).length+"편";$("updated").textContent=d.updated_at||"정보 없음";render()}).catch(e=>{$("results").innerHTML='<div class="status">아직 자동 수집 데이터가 없습니다.<br>GitHub Actions의 첫 실행이 완료되면 논문 목록이 표시됩니다.</div>';$("label").textContent="데이터 준비 중"});
+</script></body></html>
