@@ -14,13 +14,13 @@ main{max-width:1100px;margin:22px auto;padding:0 16px 45px}.stats{display:grid;g
 <main>
 <div class="stats"><div class="stat"><small>등록 논문</small><strong id="count">—</strong></div><div class="stat"><small>최근 30일 논문</small><strong id="recent">—</strong></div><div class="stat"><small>마지막 수집</small><strong id="updated">—</strong></div></div>
 <section class="panel"><div class="filters"><input id="search" placeholder="논문 제목·저널·저자·초록 검색"><select id="period"><option value="30">최근 30일</option><option value="90" selected>최근 3개월</option><option value="180">최근 6개월</option><option value="365">최근 1년</option><option value="1825">최근 5년</option><option value="all">전체 수집분</option></select></div>
-<div class="tabs" id="tabs"><button class="tab active" data-cat="all">전체 ASSB</button><button class="tab" data-cat="sulfide">황화물계</button><button class="tab" data-cat="cathode">양극·복합체</button><button class="tab" data-cat="interface">계면·저항</button><button class="tab" data-cat="process">전극 제조·바인더</button><button class="tab" data-cat="anode">음극·리튬 금속</button></div></section>
+<div class="tabs" id="tabs"><button class="tab active" data-cat="all">전체 ASSB</button><button class="tab" data-cat="sulfide">황화물계</button><button class="tab" data-cat="cathode">양극·복합체</button><button class="tab" data-cat="interface">계면·저항</button><button class="tab" data-cat="process">전극 제조·바인더</button><button class="tab" data-cat="anode">음극·리튬 금속</button><button class="tab" data-cat="other">기타 전고체전지</button></div></section>
 <div class="meta"><span id="label">논문 데이터를 불러오는 중…</span><button id="saved">☆ 저장 논문</button></div><section id="results"><div class="status">데이터 로딩 중…</div></section>
 <div class="foot">논문 메타데이터 출처: OpenAlex. 논문 제목·초록·저자·저널은 원 데이터베이스 정보를 표시합니다. 원문 접근 권한은 출판사 정책에 따릅니다.<br>자동 수집: GitHub Actions 매일 07:00 한국시간(UTC 22:00) 예정. 저장한 논문은 현재 브라우저에 보관됩니다.</div>
 </main>
 <script>
 let all=[],cat="all",showSaved=false;const $=x=>document.getElementById(x);
-const names={all:"전체 ASSB",sulfide:"황화물계",cathode:"양극·복합체",interface:"계면·저항",process:"전극 제조·바인더",anode:"음극·리튬 금속"};
+const names={all:"전체 ASSB",sulfide:"황화물계",cathode:"양극·복합체",interface:"계면·저항",process:"전극 제조·바인더",anode:"음극·리튬 금속",other:"기타 전고체전지"};
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const saved=()=>{try{return JSON.parse(localStorage.getItem("assb-saved")||"[]")}catch(e){return[]}};
 function render(){let q=$("search").value.toLowerCase(),days=$("period").value,cut=days==="all"?null:new Date(Date.now()-Number(days)*864e5).toISOString().slice(0,10);
