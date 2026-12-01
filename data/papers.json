@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30 23:02 UTC",
+  "updated_at": "2026-12-01 23:38 UTC",
   "source": "OpenAlex",
-  "count": 42,
+  "count": 41,
   "papers": [
     {
       "id": "https://openalex.org/W7240932487",
@@ -22,6 +22,51 @@
       ],
       "relevance": "screened",
       "search_text": "Exact Non-Equilibrium String-Parity Theorem, Carrier-Multiplicity Shot Noise, Floquet Grain-Boundary Unjamming, and Nanopore Observability in Concerted Solid Electrolytes Zenodo (CERN European Organization for Nuclear Research) Clayton Conway Plain-Language Summary. Next-generation solid-state batteries replace flammable liquid electrolytes with ceramic crystals through which lithium ions hop from site to site. In the fastest superionic ceramics, several ions slide forward together like linked train cars (m = 2, 3, 4) rather than hopping one by one (m = 1), yet standard alternating-current impedance tests cannot tell the two mechanisms apart. While naive direct-current shot-noise tests on millimeter-thick battery pellets fail due to resistive crystal grain-boundary traffic pile-ups and per-hop voltage dilution (permanently recorded as retracted claim CLM-WS01-RET-01), we prove mathematically and verify in computer simulations that driving an ultrathin nanoscale crystal (15 to 30 nm thick) with a fast, zero-average alternating voltage unjams the grain-boundary pile-up and causes high-frequency current noise to count the exact number of linked ions in milliseconds without overheating the crystal. Technical Summary & Reproducibility. Establishes an exact multi-lane cyclic string-boundary parity theorem (W 1 = 0 for arbitrary affinities), hypergeometric string expectations, flat equilibrium bond noise, the asymptotic MacDonald carrier-multiplicity plateau (lim F_HF = m_max), 55-digit mpmath cumulants cross-checked against 524,288-trajectory Gillespie KMC at matched linear diffusivity D_sigma = 5/9, screened soft-Coulomb survival, self-consistent Gauss-Poisson Floquet grain-boundary unjamming (+819.3% square-wave excess vs. -44.7% DC quenching), and an exact 3D Kohlrausch elliptic supertemperature bound (<= 37.1 mK at 0.35 V) across LGPS, Li6PS5Cl, and LLZO nanopores and flared nanovias. Attached files include the 19-page standalone PDF technical report and the complete MIT-licensed executable verification capsule (.zip)."
+    },
+    {
+      "id": "https://openalex.org/W7241602980",
+      "title": "Fluorinated Composite Solid Electrolyte Containing Functionalized 2D‐Boron Nitride for High‐Performance Solid‐State Lithium Batteries",
+      "date": "2026-11-29",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/smll.76921",
+      "url": "https://doi.org/10.1002/smll.76921",
+      "journal": "Small",
+      "authors": [
+        "Ananya Panda",
+        "I. John Peter",
+        "Qi‐Jing Hong",
+        "Jagabandhu Patra",
+        "Qingwei Yan"
+      ],
+      "abstract": "Solid-state Li-metal batteries (SSLMBs) are regarded as next-generation energy storage devices due to their safety and high energy density. Nevertheless, their practical operation remains constrained by limited ionic conductivity and interfacial instability. Herein, a fluorinated composite solid electrolyte (CSE) is designed by integrating perfluorosulfonic acid-fluorinated boron nitride (FBN) nanosheets into a solid polymer matrix for use in LiNi0.8Co0.1Mn0.1O2-based quasi-SSLMBs. Unlike pristine BN, FBN contains B─F/N─F bonding motifs together with fluorophilic surface functionalities, which enhance its compatibility with the polymer matrix and create favorable polymer-filler interfacial pathways for Li+ transport. As a result, the FBN-CSE exhibits a high ionic conductivity of 7.5 × 10-4 S cm-1 at 25°C, an elevated Li+ transference number of 0.58, and a wide electrochemical stability window. Density functional theory calculations reveal that fluorination lowers the Li+ diffusion barrier, facilitating ion transport. The Li||FBN-CSE||Li cell exhibits stable cycling for over 1500 h with minimal polarization. The Li||FBN-CSE||LiNi0.8Co0.1Mn0.1O2 cell delivers 190 mAh g-1 at 25 mA g-1 and nearly 100% capacity retention after 400 cycles at 100 mA g-1. Interfacial chemical analyses reveal that FBN promotes fluorine-/nitrogen-rich inorganic interphases, suppressing parasitic reactions and enabling durable room-temperature operation of quasi-SSLMBs.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Fluorinated Composite Solid Electrolyte Containing Functionalized 2D‐Boron Nitride for High‐Performance Solid‐State Lithium Batteries Small Ananya Panda I. John Peter Qi‐Jing Hong Jagabandhu Patra Qingwei Yan Solid-state Li-metal batteries (SSLMBs) are regarded as next-generation energy storage devices due to their safety and high energy density. Nevertheless, their practical operation remains constrained by limited ionic conductivity and interfacial instability. Herein, a fluorinated composite solid electrolyte (CSE) is designed by integrating perfluorosulfonic acid-fluorinated boron nitride (FBN) nanosheets into a solid polymer matrix for use in LiNi0.8Co0.1Mn0.1O2-based quasi-SSLMBs. Unlike pristine BN, FBN contains B─F/N─F bonding motifs together with fluorophilic surface functionalities, which enhance its compatibility with the polymer matrix and create favorable polymer-filler interfacial pathways for Li+ transport. As a result, the FBN-CSE exhibits a high ionic conductivity of 7.5 × 10-4 S cm-1 at 25°C, an elevated Li+ transference number of 0.58, and a wide electrochemical stability window. Density functional theory calculations reveal that fluorination lowers the Li+ diffusion barrier, facilitating ion transport. The Li||FBN-CSE||Li cell exhibits stable cycling for over 1500 h with minimal polarization. The Li||FBN-CSE||LiNi0.8Co0.1Mn0.1O2 cell delivers 190 mAh g-1 at 25 mA g-1 and nearly 100% capacity retention after 400 cycles at 100 mA g-1. Interfacial chemical analyses reveal that FBN promotes fluorine-/nitrogen-rich inorganic interphases, suppressing parasitic reactions and enabling durable room-temperature operation of quasi-SSLMBs."
+    },
+    {
+      "id": "https://openalex.org/W7241662462",
+      "title": "Boundary Interphases in Solid‐State Batteries: From Structural Defects to Design Elements",
+      "date": "2026-11-29",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/aenm.71878",
+      "url": "https://doi.org/10.1002/aenm.71878",
+      "journal": "Advanced Energy Materials",
+      "authors": [
+        "Yuhao Wang",
+        "Yang Shao‐Horn",
+        "Ju Li",
+        "Weiran Zhang"
+      ],
+      "abstract": "Solid‐state batteries offer enhanced safety and higher energy density. Despite remarkable advances in solid electrolytes, with ionic conductivities approaching those of liquid, their practical implementation remains hindered by interfacial instability, lithium penetration, mechanical degradation, and limited manufacturability. Unlike liquid systems, solid electrochemical materials contain numerous internal interfaces and structural heterogeneities. Among these, grain and particle boundaries are particularly influential. Rather than simple geometric discontinuities, these boundaries can evolve through kinetically controlled segregation, interfacial reactions, deformation, cracking, and phase growth into variable‐thickness boundary interphases (BIs). Many interfacial phenomena can therefore be reinterpreted as BIs. For example, cracking, lithium dendrites, and side reaction products can be understood as void/vapor, metal, and reaction‐product BIs, respectively. Consequently, BIs govern localized ion transport, electrochemical reactions, stress evolution, and battery degradation. While most naturally formed BIs impede ion transport and promote degradation, deliberately engineered BIs can instead enable rapid ion transport together with electrochemical and mechanical stabilization. In this review, we establish BI as a unified framework for understanding and engineering diverse interfaces in solid‐state batteries. By viewing BIs as dynamic interphases rather than passive structural features, this review provides a perspective for understanding and regulating localized processes that govern battery performance, reliability, and scalability.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "high",
+      "search_text": "Boundary Interphases in Solid‐State Batteries: From Structural Defects to Design Elements Advanced Energy Materials Yuhao Wang Yang Shao‐Horn Ju Li Weiran Zhang Solid‐state batteries offer enhanced safety and higher energy density. Despite remarkable advances in solid electrolytes, with ionic conductivities approaching those of liquid, their practical implementation remains hindered by interfacial instability, lithium penetration, mechanical degradation, and limited manufacturability. Unlike liquid systems, solid electrochemical materials contain numerous internal interfaces and structural heterogeneities. Among these, grain and particle boundaries are particularly influential. Rather than simple geometric discontinuities, these boundaries can evolve through kinetically controlled segregation, interfacial reactions, deformation, cracking, and phase growth into variable‐thickness boundary interphases (BIs). Many interfacial phenomena can therefore be reinterpreted as BIs. For example, cracking, lithium dendrites, and side reaction products can be understood as void/vapor, metal, and reaction‐product BIs, respectively. Consequently, BIs govern localized ion transport, electrochemical reactions, stress evolution, and battery degradation. While most naturally formed BIs impede ion transport and promote degradation, deliberately engineered BIs can instead enable rapid ion transport together with electrochemical and mechanical stabilization. In this review, we establish BI as a unified framework for understanding and engineering diverse interfaces in solid‐state batteries. By viewing BIs as dynamic interphases rather than passive structural features, this review provides a perspective for understanding and regulating localized processes that govern battery performance, reliability, and scalability."
     },
     {
       "id": "https://openalex.org/W7240925781",
@@ -212,29 +257,6 @@
       "search_text": "Probing the Hidden Interfaces in Cr-LiF Conversion Cathodes in Thin-Film Solid-State Batteries ACS Applied Materials & Interfaces Vittorio Montanelli Joel Casella Jędrzej K. Morzy Stefano Saroglia Rolf Erni Conversion cathodes based on transition metal fluorides enable multi-electron redox reactions and high theoretical energy densities, making them promising candidates for next-generation solid-state batteries. Here, we elucidate the nanoscale structural, chemical, and redox evolution of Cr-LiF conversion cathodes integrated into thin-film solid-state batteries with a LiPON solid electrolyte using advanced transmission electron microscopy. Comparison of the discharged and charged states reveals a reversible Cr0/Cr2+ redox process mediated by CrF2 formation, while no evidence of higher chromium oxidation states is observed under operating conditions. We identify the formation of a Cr3+-rich cathode-electrolyte interphase composed primarily of a mixed CrOxNy phase and reveal pronounced cycling-induced compositional gradients and interfacial transformations. Extended cycling promotes Ti diffusion from the current collector into the cathode, leading to the formation of TiOF2/TiFx species that scavenge fluoride and locally deplete lithium. Together, these interfacial reactions reduce the fraction of electrochemically active cathode material, causing an initial capacity fade that subsequently stabilizes with cycling while largely preserving charge transport. Our results show that the capacity decay in Cr-LiF cathodes is dominated by self-limiting interfacial degradation, underscoring interface engineering as the critical strategy for advancing high-performance conversion-type solid-state batteries."
     },
     {
-      "id": "https://openalex.org/W7206208470",
-      "title": "Multifunctional BN-enabled Li7La3Zr2O12 composite electrolytes with enhanced toughness and ionic conductivity",
-      "date": "2026-11-24",
-      "type": "article",
-      "doi": "https://doi.org/10.1007/s42114-026-02197-5",
-      "url": "https://doi.org/10.1007/s42114-026-02197-5",
-      "journal": "Advanced Composites and Hybrid Materials",
-      "authors": [
-        "Muhammad  Mujtaba Syed",
-        "Balamurugan Thirumalraj",
-        "Jing Zhang",
-        "Abdallah Kamal",
-        "Dawei Zhang"
-      ],
-      "abstract": "The development of mechanically robust and ionically conductive solid electrolytes is essential to ensure fast electrochemical kinetics, dendrite suppression, enhanced safety, and stable cycling performance in solid-state lithium batteries. However, simultaneously achieving these properties remains a critical challenge. Here, we report an ultrafast sintering strategy to fabricate hexagonal boron nitride (BN)-reinforced Li 7 La 3 Zr 2 O 12 (LLZO) composite electrolytes with well-balanced ionic conductivity and mechanical strength. The optimized LLZO/BN composite demonstrates enhanced densification, reduced grain-boundary resistance, improved ionic conductivity, and a substantial increase in toughness compared to pristine LLZO and a conventionally sintered LLZO. Only a 0.5 wt% addition of BN resulted in a 12-fold increase in toughness from ~ 5.8 MJ/m 3 to ~ 70 MJ/m 3 and approximately a 2.5-fold enhancement in ionic conductivity, from 0.44 × 10 − 5 S/cm to 1.1 × 10 − 5 S/cm. This study reveals that BN not only acts as a sintering aid to promote densification but also reacts with Li 2 CO 3 to form Li 3 BO 3 , thereby reducing interfacial resistance and facilitating Li-ion transport. This work demonstrates that fast sintering combined with BN is a scalable and efficient approach to synthesize mechanically robust and electrochemically improved garnet electrolytes for practical solid-state battery applications.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Multifunctional BN-enabled Li7La3Zr2O12 composite electrolytes with enhanced toughness and ionic conductivity Advanced Composites and Hybrid Materials Muhammad  Mujtaba Syed Balamurugan Thirumalraj Jing Zhang Abdallah Kamal Dawei Zhang The development of mechanically robust and ionically conductive solid electrolytes is essential to ensure fast electrochemical kinetics, dendrite suppression, enhanced safety, and stable cycling performance in solid-state lithium batteries. However, simultaneously achieving these properties remains a critical challenge. Here, we report an ultrafast sintering strategy to fabricate hexagonal boron nitride (BN)-reinforced Li 7 La 3 Zr 2 O 12 (LLZO) composite electrolytes with well-balanced ionic conductivity and mechanical strength. The optimized LLZO/BN composite demonstrates enhanced densification, reduced grain-boundary resistance, improved ionic conductivity, and a substantial increase in toughness compared to pristine LLZO and a conventionally sintered LLZO. Only a 0.5 wt% addition of BN resulted in a 12-fold increase in toughness from ~ 5.8 MJ/m 3 to ~ 70 MJ/m 3 and approximately a 2.5-fold enhancement in ionic conductivity, from 0.44 × 10 − 5 S/cm to 1.1 × 10 − 5 S/cm. This study reveals that BN not only acts as a sintering aid to promote densification but also reacts with Li 2 CO 3 to form Li 3 BO 3 , thereby reducing interfacial resistance and facilitating Li-ion transport. This work demonstrates that fast sintering combined with BN is a scalable and efficient approach to synthesize mechanically robust and electrochemically improved garnet electrolytes for practical solid-state battery applications."
-    },
-    {
       "id": "https://openalex.org/W7239371572",
       "title": "Tailoring Li/LATP Interface with In Situ Convertible ZrOP Layer for Solid‐State Li Metal Batteries",
       "date": "2026-11-24",
@@ -256,6 +278,29 @@
       ],
       "relevance": "screened",
       "search_text": "Tailoring Li/LATP Interface with In Situ Convertible ZrOP Layer for Solid‐State Li Metal Batteries Small Jianfang Yang Kaili Li Hao Lai Xianyong Zhang Huang Jinggu NASICON-type Li1.3Al0.3Ti1.7(PO4)3 (LATP) has emerged as one of the most promising solid-state electrolytes owing to its high ionic conductivity, superior air stability, and low cost. However, the application of LATP-based solid-state lithium batteries (SSLBs) is hindered by its poor chemical compatibility with Li. Here, a low-cost and scalable spray-coating strategy is proposed to construct an amorphous zirconium oxophosphate (ZrOP) interfacial layer on LATP, which physically isolates LATP from Li to prevent the reduction of Ti4+ species and the formation of a mixed ionic and electronic conductivity layer. Moreover, the ZrOP layer undergoes an in situ reaction with Li, generating a nanocomposite mixture of Li-ion conductors, including LiZr2(PO4)3, Li2O, Li8ZrO6, and Li3P during cycling. This transformed interlayer maintains intimate contact to facilitate rapid Li-ion transport. Consequently, the Li/ZrOP-LATP/Li symmetric cell achieves stable cycling for over 1300 h at 0.1 mA cm-2 with a critical current density of 2.1 mA cm-2. The resultant Li/ZrOP-LATP/LiFePO4 cell delivers a capacity retention of 82% after 480 cycles at 0.5C. This work provides a facile and effective strategy to simultaneously resolve the chemical instability and poor physical contact at the Li/LATP interface, paving the way toward low-cost and high-performance SSLBs."
+    },
+    {
+      "id": "https://openalex.org/W7206208470",
+      "title": "Multifunctional BN-enabled Li7La3Zr2O12 composite electrolytes with enhanced toughness and ionic conductivity",
+      "date": "2026-11-24",
+      "type": "article",
+      "doi": "https://doi.org/10.1007/s42114-026-02197-5",
+      "url": "https://doi.org/10.1007/s42114-026-02197-5",
+      "journal": "Advanced Composites and Hybrid Materials",
+      "authors": [
+        "Muhammad  Mujtaba Syed",
+        "Balamurugan Thirumalraj",
+        "Jing Zhang",
+        "Abdallah Kamal",
+        "Dawei Zhang"
+      ],
+      "abstract": "The development of mechanically robust and ionically conductive solid electrolytes is essential to ensure fast electrochemical kinetics, dendrite suppression, enhanced safety, and stable cycling performance in solid-state lithium batteries. However, simultaneously achieving these properties remains a critical challenge. Here, we report an ultrafast sintering strategy to fabricate hexagonal boron nitride (BN)-reinforced Li 7 La 3 Zr 2 O 12 (LLZO) composite electrolytes with well-balanced ionic conductivity and mechanical strength. The optimized LLZO/BN composite demonstrates enhanced densification, reduced grain-boundary resistance, improved ionic conductivity, and a substantial increase in toughness compared to pristine LLZO and a conventionally sintered LLZO. Only a 0.5 wt% addition of BN resulted in a 12-fold increase in toughness from ~ 5.8 MJ/m 3 to ~ 70 MJ/m 3 and approximately a 2.5-fold enhancement in ionic conductivity, from 0.44 × 10 − 5 S/cm to 1.1 × 10 − 5 S/cm. This study reveals that BN not only acts as a sintering aid to promote densification but also reacts with Li 2 CO 3 to form Li 3 BO 3 , thereby reducing interfacial resistance and facilitating Li-ion transport. This work demonstrates that fast sintering combined with BN is a scalable and efficient approach to synthesize mechanically robust and electrochemically improved garnet electrolytes for practical solid-state battery applications.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Multifunctional BN-enabled Li7La3Zr2O12 composite electrolytes with enhanced toughness and ionic conductivity Advanced Composites and Hybrid Materials Muhammad  Mujtaba Syed Balamurugan Thirumalraj Jing Zhang Abdallah Kamal Dawei Zhang The development of mechanically robust and ionically conductive solid electrolytes is essential to ensure fast electrochemical kinetics, dendrite suppression, enhanced safety, and stable cycling performance in solid-state lithium batteries. However, simultaneously achieving these properties remains a critical challenge. Here, we report an ultrafast sintering strategy to fabricate hexagonal boron nitride (BN)-reinforced Li 7 La 3 Zr 2 O 12 (LLZO) composite electrolytes with well-balanced ionic conductivity and mechanical strength. The optimized LLZO/BN composite demonstrates enhanced densification, reduced grain-boundary resistance, improved ionic conductivity, and a substantial increase in toughness compared to pristine LLZO and a conventionally sintered LLZO. Only a 0.5 wt% addition of BN resulted in a 12-fold increase in toughness from ~ 5.8 MJ/m 3 to ~ 70 MJ/m 3 and approximately a 2.5-fold enhancement in ionic conductivity, from 0.44 × 10 − 5 S/cm to 1.1 × 10 − 5 S/cm. This study reveals that BN not only acts as a sintering aid to promote densification but also reacts with Li 2 CO 3 to form Li 3 BO 3 , thereby reducing interfacial resistance and facilitating Li-ion transport. This work demonstrates that fast sintering combined with BN is a scalable and efficient approach to synthesize mechanically robust and electrochemically improved garnet electrolytes for practical solid-state battery applications."
     },
     {
       "id": "https://openalex.org/W7163538630",
@@ -342,52 +387,6 @@
       ],
       "relevance": "screened",
       "search_text": "Enhancing the room-temperature ionic conductivity of PVAc–PEMA–TiO2 nanocomposite polymer electrolytes via post-fabrication shock wave treatment Ionics Jagadeesan Arumugam The escalating demand for wireless electronics in smart technologies underscores the critical need for advanced solid-state energy storage devices. Solid polymer electrolytes (SPEs) offer a promising, leakage-free alternative to liquid variants in lithium battery systems. Blending complementary polymers, such as poly(vinyl acetate) (PVAc) and poly(ethyl methacrylate) (PEMA), alongside incorporating inorganic nano-fillers serves as a highly effective approach to tailoring their electrochemical, thermal, and mechanical characteristics. In this work, novel nanocomposite polymer electrolyte (NCPE) membranes based on a PVAc–PEMA blend complexed with lithium perchlorate (LiClO4) and varying weight fractions (0 to 10 wt%) of titanium dioxide (TiO2) nanoparticles were successfully fabricated via a standard solution casting technique. The synthesized membranes were systematically characterized using Fourier Transform Infrared (FTIR) spectroscopy, X-ray diffraction (XRD), Scanning Electron Microscopy (SEM), and Differential Scanning Calorimetry (DSC). To overcome the ambient ionic transport limitations of dry solid films, the optimized 10 wt% TiO2 matrix was subjected to a high-energy post-fabrication shock wave treatment, and its electrochemical behavior was thoroughly evaluated via Electrochemical Impedance Spectroscopy (EIS). FTIR structural analysis confirmed successful intermolecular interactions and complexation within the host polymer blend matrix. XRD studies verified the homogenous dispersion of the TiO2 nano-fillers within a predominantly amorphous polymer network. Prior to shock wave exposure, SEM micrographs of the cast film revealed a highly dense, smooth surface morphology with limited superficial micro-porosity, which restricted ambient ion pooling and yielded a baseline room-temperature conductivity of 6.74×10−8 S cm−1 (sample JCP5). Thermal analysis via DSC demonstrated exceptional thermal profiles, showing that the electrolyte membranes maintain stable operational baselines up to an elevated decomposition threshold of 240∘C. Following exposure to the shock wave treatment, the optimized JCP5 electrolyte membrane exhibited a dramatic morphological and electrochemical transformation. Post-shock SEM analysis revealed the development of a highly porous architecture featuring a well-defined, interconnected micro-pore network. This structural reorganization drastically minimized the energy barriers for segmental chain movement and created rapid \"ion highways\" across the matrix. Consequently, EIS evaluations showed a massive surge in electrochemical performance, with the room-temperature ionic conductivity skyrocketing by nearly four orders of magnitude to an exceptional value of 1.2559×10−4 S cm−1 at 303K. By combining the inherent thermal resilience (240∘C) of the dry PVAc–PEMA–TiO2 framework with an innovative shock wave processing technique, this study successfully addresses the long-standing trade-off between mechanical/thermal stability and ambient conductivity. The resulting highly porous, ultra-conducting solid polymer membrane demonstrates outstanding engineering viability for high-performance, solid-state lithium batteries operating under demanding modern conditions."
-    },
-    {
-      "id": "https://openalex.org/W7237021777",
-      "title": "Improving the electrochemical performance of Zr-based halide solid-state electrolytes through the synergistic regulation of anions and cations",
-      "date": "2026-11-20",
-      "type": "article",
-      "doi": "https://doi.org/10.1039/d6cc06232f",
-      "url": "https://doi.org/10.1039/d6cc06232f",
-      "journal": "Chemical Communications",
-      "authors": [
-        "Guangjie Gao",
-        "Xin Ao",
-        "Yongqi Zhu",
-        "Naigen Zhou",
-        "Guang Ran"
-      ],
-      "abstract": "Synergistic cationic (Al3+) and anionic (O2-) co-substitution in Li2ZrCl6 was achieved by ball milling. The resulting solid electrolyte (SE) exhibits high ionic conductivity, a wide electrochemical window and good compatibility with high-voltage cathodes. An all-solid-state battery using this SE and a single-crystal NCM811 cathode retained 87.4% of its initial capacity after 1000 cycles at 2C.",
-      "open_access": false,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Improving the electrochemical performance of Zr-based halide solid-state electrolytes through the synergistic regulation of anions and cations Chemical Communications Guangjie Gao Xin Ao Yongqi Zhu Naigen Zhou Guang Ran Synergistic cationic (Al3+) and anionic (O2-) co-substitution in Li2ZrCl6 was achieved by ball milling. The resulting solid electrolyte (SE) exhibits high ionic conductivity, a wide electrochemical window and good compatibility with high-voltage cathodes. An all-solid-state battery using this SE and a single-crystal NCM811 cathode retained 87.4% of its initial capacity after 1000 cycles at 2C."
-    },
-    {
-      "id": "https://openalex.org/W7237028567",
-      "title": "Built‐In Electric Field Creates Li + Highways With Accelerating and Dissociating Regions for Solid‐State Polymer Electrolytes",
-      "date": "2026-11-20",
-      "type": "article",
-      "doi": "https://doi.org/10.1002/adfm.79758",
-      "url": "https://doi.org/10.1002/adfm.79758",
-      "journal": "Advanced Functional Materials",
-      "authors": [
-        "Tu Ran",
-        "Shuhao Ruan",
-        "Yawei Li",
-        "Xiaofei Yang",
-        "Yi Cheng"
-      ],
-      "abstract": "Solid‐state polymer electrolytes based on poly (ethylene oxide) (PEO) are promising candidates for next‐generation lithium‐metal batteries, yet their practical application is hindered by low ionic conductivity and limited Li + transference number, originating from insufficient salt dissociation and passive ion transport. Here, we introduce a MoSe 2 /TiF 4 heterojunction into the PEO matrix to construct an ion‐conducting network with integrated accelerating and dissociating functionalities. The built‑in electric field at the heterointerface actively promotes rapid Li + migration, while the Lewis acid‐base interactions facilitate efficient LiTFSI dissociation. Benefiting from this synergistic heterojunction effect, the resulting composite electrolyte achieves a high ionic conductivity of 1.09 × 10 −4 S cm −1 at room temperature, a Li + transference number of 0.55, and enables stable Li||Li symmetric cycling for over 2500 h at 60°C. Both LiFePO 4 || Li and LiNi 0.8 Co 0.1 Mn 0.1 O 2 ||Li all‑solid‑state batteries demonstrate excellent cycling stability and rate capability. Combined electrochemical analysis and density functional theory calculations confirm that the heterojunction‑induced built‑in electric field plays a central role in accelerating Li + transport and promoting salt dissociation. This heterojunction engineering strategy provides a viable pathway toward high‑performance polymer electrolytes for practical solid‑state batteries.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Built‐In Electric Field Creates Li + Highways With Accelerating and Dissociating Regions for Solid‐State Polymer Electrolytes Advanced Functional Materials Tu Ran Shuhao Ruan Yawei Li Xiaofei Yang Yi Cheng Solid‐state polymer electrolytes based on poly (ethylene oxide) (PEO) are promising candidates for next‐generation lithium‐metal batteries, yet their practical application is hindered by low ionic conductivity and limited Li + transference number, originating from insufficient salt dissociation and passive ion transport. Here, we introduce a MoSe 2 /TiF 4 heterojunction into the PEO matrix to construct an ion‐conducting network with integrated accelerating and dissociating functionalities. The built‑in electric field at the heterointerface actively promotes rapid Li + migration, while the Lewis acid‐base interactions facilitate efficient LiTFSI dissociation. Benefiting from this synergistic heterojunction effect, the resulting composite electrolyte achieves a high ionic conductivity of 1.09 × 10 −4 S cm −1 at room temperature, a Li + transference number of 0.55, and enables stable Li||Li symmetric cycling for over 2500 h at 60°C. Both LiFePO 4 || Li and LiNi 0.8 Co 0.1 Mn 0.1 O 2 ||Li all‑solid‑state batteries demonstrate excellent cycling stability and rate capability. Combined electrochemical analysis and density functional theory calculations confirm that the heterojunction‑induced built‑in electric field plays a central role in accelerating Li + transport and promoting salt dissociation. This heterojunction engineering strategy provides a viable pathway toward high‑performance polymer electrolytes for practical solid‑state batteries."
     },
     {
       "id": "https://openalex.org/W7236403431",
@@ -837,29 +836,6 @@
       ],
       "relevance": "high",
       "search_text": "Warm Isostatic vs. Cold Uniaxial Pressing in All-Solid-State Battery Cathodes: Linking Microstructure, Transport, and Mechano-Electrochemical Response ChemRxiv Siwar Ben Hadj Ali Lei Qin Pempa Tshering Bhutia Luca Guido Weckelmann Luc H.J. Raijmakers Lithium-based all-solid-state batteries (ASSBs) are attracting increasing attention as nextgeneration energy storage systems. However, maintaining intimate solid–solid contact within NMC-based composite cathodes during repeated lithium extraction and insertion remains a major challenge. Because the stability of these contacts is largely determined by the electrode microstructure established during manufacturing, advanced pressing strategies are increasingly being explored to reduce residual porosity and promote homogeneous particle packing. Here, we compare warm isostatic pressing with conventional cold uniaxial pressing and investigate how the two processing routes affect electrochemical performance and the spatial distribution of mechanical stresses through a combined experimental and numerical approach based on 3Dresolved electrode manufacturing simulations and a fully coupled mechano-electrochemical model. Warm isostatically pressed cathode produces a denser and thinner cathode with reduced porosity, enhanced active material-solid electrolyte contact, improved ionic and electronic transport, and lower geometric. While both cathodes show comparable behavior at C/10, WIP maintains higher accessible capacity and more homogeneous active material utilization at C/2, supported by a more spatially distributed ionic current network. In contrast, hydrostatic-stress differences between WIP and CUP remain comparatively modest. These results establish a"
-    },
-    {
-      "id": "https://openalex.org/W7225062328",
-      "title": "Interfacial failure mechanisms and engineering strategies of inorganic solid-state electrolytes in all-solid-state lithium batteries",
-      "date": "2026-11-01",
-      "type": "article",
-      "doi": "https://doi.org/10.1016/j.jpowsour.2026.241858",
-      "url": "https://doi.org/10.1016/j.jpowsour.2026.241858",
-      "journal": "Journal of Power Sources",
-      "authors": [
-        "Zhichao Sun",
-        "Congming Li",
-        "Zhihao Wang",
-        "Lifang Qiao",
-        "Gangqiang Liu"
-      ],
-      "abstract": "",
-      "open_access": false,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Interfacial failure mechanisms and engineering strategies of inorganic solid-state electrolytes in all-solid-state lithium batteries Journal of Power Sources Zhichao Sun Congming Li Zhihao Wang Lifang Qiao Gangqiang Liu "
     },
     {
       "id": "https://openalex.org/W7225341730",
