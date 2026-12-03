@@ -1,8 +1,60 @@
 {
-  "updated_at": "2026-12-02 23:49 UTC",
+  "updated_at": "2026-12-03 23:39 UTC",
   "source": "OpenAlex",
-  "count": 41,
+  "count": 43,
   "papers": [
+    {
+      "id": "https://openalex.org/W7242095655",
+      "title": "Lattice‐Oxygen‐Regulated Dual‐Conductive Coating Layer for 4.5 V Ni‐Rich Cathodes toward Sulfide‐Based All‐Solid‐State Batteries",
+      "date": "2026-12-02",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/smll.76983",
+      "url": "https://doi.org/10.1002/smll.76983",
+      "journal": "Small",
+      "authors": [
+        "Ruojian Ma",
+        "Ruyi Fang",
+        "Zhen Xiao",
+        "Yaning Liu",
+        "Tianqi Yang"
+      ],
+      "abstract": "High-voltage Ni-rich layered oxide cathode (LiNi0.8Co0.1Mn0.1O2, NCM811) promises high energy density in sulfide-based all-solid-state lithium batteries (ASSLBs), whereas the practical longevity remains limited by the reactive-oxygen-induced cathodic interface failure. Herein, we propose an interfacial oxygen regulation strategy: harnessing oxygen vacancy (VÖ)-rich indium tin oxide (ITO) to reorganize the NCM811 surface (NCM811@ITO). In this regard, an ITO-derived coating layer with high Li+/e- dual-conductivity is in situ transformed on NCM811 particles via scalable mechanofusion to facilitate interfacial charge transport. More importantly, this VÖ-rich ITO-derived layer not only downshifts the O 2p band centre to thermodynamically restrain the lattice oxygen activation, but also potentially interacts with reactive oxygen species through oxygen vacancies, thereby mitigating oxygen-related interfacial degradation during high-voltage operation. By virtue of this rationally designed lattice-oxygen-regulated dual-conductive coating layer, the 4.5 V-class NCM811@ITO cathode delivers 604 Wh kg- 1 in the carbon-free ASSLBs and retains 90% of initial capacity after 1000 cycles at 60°C with no additional externally applied stack pressure. This work deliberately modulates interfacial oxygen activity with electronically conductive materials, providing a novel strategy for unlocking durable, high-energy-density ASSLBs.",
+      "open_access": false,
+      "categories": [
+        "sulfide",
+        "cathode",
+        "interface",
+        "process"
+      ],
+      "relevance": "high",
+      "search_text": "Lattice‐Oxygen‐Regulated Dual‐Conductive Coating Layer for 4.5 V Ni‐Rich Cathodes toward Sulfide‐Based All‐Solid‐State Batteries Small Ruojian Ma Ruyi Fang Zhen Xiao Yaning Liu Tianqi Yang High-voltage Ni-rich layered oxide cathode (LiNi0.8Co0.1Mn0.1O2, NCM811) promises high energy density in sulfide-based all-solid-state lithium batteries (ASSLBs), whereas the practical longevity remains limited by the reactive-oxygen-induced cathodic interface failure. Herein, we propose an interfacial oxygen regulation strategy: harnessing oxygen vacancy (VÖ)-rich indium tin oxide (ITO) to reorganize the NCM811 surface (NCM811@ITO). In this regard, an ITO-derived coating layer with high Li+/e- dual-conductivity is in situ transformed on NCM811 particles via scalable mechanofusion to facilitate interfacial charge transport. More importantly, this VÖ-rich ITO-derived layer not only downshifts the O 2p band centre to thermodynamically restrain the lattice oxygen activation, but also potentially interacts with reactive oxygen species through oxygen vacancies, thereby mitigating oxygen-related interfacial degradation during high-voltage operation. By virtue of this rationally designed lattice-oxygen-regulated dual-conductive coating layer, the 4.5 V-class NCM811@ITO cathode delivers 604 Wh kg- 1 in the carbon-free ASSLBs and retains 90% of initial capacity after 1000 cycles at 60°C with no additional externally applied stack pressure. This work deliberately modulates interfacial oxygen activity with electronically conductive materials, providing a novel strategy for unlocking durable, high-energy-density ASSLBs."
+    },
+    {
+      "id": "https://openalex.org/W7242106153",
+      "title": "Electronic Spatial Confinement Stabilizing Lithium Metal Interfaces in Low‐Pressure Sulfide‐Based Solid‐State Batteries",
+      "date": "2026-12-02",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/adma.75930",
+      "url": "https://doi.org/10.1002/adma.75930",
+      "journal": "Advanced Materials",
+      "authors": [
+        "Zhenqi Song",
+        "Xin Pu Shen",
+        "Yanjiao Ma",
+        "Ke Wang",
+        "Chiyu Zhang"
+      ],
+      "abstract": "Employing lithium metal anodes in sulfide solid-state batteries under low pressure requires overcoming interfacial electron delocalization, charge-transport mismatch, and electro-chemo-mechanical incompatibility with sulfide solid electrolytes, collectively driving parasitic reactions and dendritic growth. Here, we propose an electronic spatial confinement strategy that regulates interfacial electrochemistry through reconstruction of carbon conjugation networks and electron-withdrawing functionalities. The resulting carbonaceous interlayer localizes electrons while preserving rapid Li+ transport, enabling decoupled ion/electron transport, homogeneous Li deposition, and a stable lithiated phase. Simultaneously, structural disorder generates a compliant framework that improves interfacial contact and accommodates stress fluctuations. Together, these effects enhance electro-chemo-mechanical compatibility and reduce dependence on external pressure. As a result, symmetric cells operate for over 2500 h at 2 mA cm-2. Under a low pressure (∼1.5 MPa) and high cathode loading, LiCoO2-based solid-state lithium metal batteries maintain ∼150 mAh g-1 with ∼100% capacity retention over 800 cycles, outperforming previously reported systems. These findings establish electronic spatial confinement as a general design principle for stabilizing lithium metal interfaces and enabling practical low-pressure solid-state batteries.",
+      "open_access": true,
+      "categories": [
+        "sulfide",
+        "cathode",
+        "interface",
+        "anode"
+      ],
+      "relevance": "high",
+      "search_text": "Electronic Spatial Confinement Stabilizing Lithium Metal Interfaces in Low‐Pressure Sulfide‐Based Solid‐State Batteries Advanced Materials Zhenqi Song Xin Pu Shen Yanjiao Ma Ke Wang Chiyu Zhang Employing lithium metal anodes in sulfide solid-state batteries under low pressure requires overcoming interfacial electron delocalization, charge-transport mismatch, and electro-chemo-mechanical incompatibility with sulfide solid electrolytes, collectively driving parasitic reactions and dendritic growth. Here, we propose an electronic spatial confinement strategy that regulates interfacial electrochemistry through reconstruction of carbon conjugation networks and electron-withdrawing functionalities. The resulting carbonaceous interlayer localizes electrons while preserving rapid Li+ transport, enabling decoupled ion/electron transport, homogeneous Li deposition, and a stable lithiated phase. Simultaneously, structural disorder generates a compliant framework that improves interfacial contact and accommodates stress fluctuations. Together, these effects enhance electro-chemo-mechanical compatibility and reduce dependence on external pressure. As a result, symmetric cells operate for over 2500 h at 2 mA cm-2. Under a low pressure (∼1.5 MPa) and high cathode loading, LiCoO2-based solid-state lithium metal batteries maintain ∼150 mAh g-1 with ∼100% capacity retention over 800 cycles, outperforming previously reported systems. These findings establish electronic spatial confinement as a general design principle for stabilizing lithium metal interfaces and enabling practical low-pressure solid-state batteries."
+    },
     {
       "id": "https://openalex.org/W7160630111",
       "title": "Strain-dependent ionic transport in Li 3 YCl 6 solid electrolytes",
@@ -406,31 +458,6 @@
       "search_text": "The Springback Effect in Pre-Densified Sulfidic Solid Electrolyte/Binder-Sheets and Its Implication for All-Solid-State Batteries Journal of The Electrochemical Society Tobias Kutsch Robin J. Schuster Moritz Bohn Gioele Conforto Hubert Andreas Gasteiger Cell components that enable high energy density, the reduction of operation pressure, and the adaptation of established production processes are important for the breakthrough of Li-ion all-solid-state batteries (ASSBs). Slurry-based processing, adapted from Li-ion battery technology, represents a promising production route. Although slurry-based fabrication of separators has been reported, the influence of the operation pressure on their conductivity and the effect of the mechanical properties of the polymer binder in composite separators remains elusive. Here we report a slurry-based process to obtain free-standing solid electrolyte (SE)/binder composite sheets as ASSB separators, employing different contents and types of binder. Using electrochemical impedance spectroscopy, we investigate their ionic conductivity as a function of fabrication pressure (yielding different separator porosities) and operation pressure. Using a novel cell-setup approach, we quantify the conductivity loss for fully densified composite SE/binder-sheets when measured at practically relevant, reduced operation pressures, comparing it with the maximum conductivity attained at very high operation pressures. The conductivity loss is related to a “springback” effect, whereby the pressure release after fabrication leads to a volumetric expansion of the polymer phase, resulting in decreased ionic conductivity. The extent of this effect strongly depends on both the type of binder and its content."
     },
     {
-      "id": "https://openalex.org/W7236403431",
-      "title": "Interfacially Compliant Li+-Ion Conductive Polymer Layer for Stabilizing Composite Cathode in Sulfide-Based All-Solid-State Batteries",
-      "date": "2026-11-19",
-      "type": "article",
-      "doi": "https://doi.org/10.1021/acsami.6c16971",
-      "url": "https://doi.org/10.1021/acsami.6c16971",
-      "journal": "ACS Applied Materials & Interfaces",
-      "authors": [
-        "Young-Jun Lee",
-        "Won-Jae Song",
-        "Se-Yeon Kim",
-        "Seung‐Bo Hong",
-        "Ji-Wan Kim"
-      ],
-      "abstract": "Sulfide-based all-solid-state lithium batteries (ASSLBs) are promising next-generation energy storage systems owing to their high energy density and enhanced safety. However, their practical implementation is hindered by sluggish Li+ transport and oxidative degradation of sulfide solid electrolytes within the composite cathode, which progressively increase interfacial resistance during cycling. Here, we introduce an interfacially compliant and Li+-ion conductive polymer layer (ICPL), composed of poly(1,4-butylene adipate) (PBA) and lithium difluoro(oxalato)borate (LiDFOB), to simultaneously facilitate Li+ transport and stabilize the LiNi0.90Co0.05Mn0.05O2(NCM90)/Li6PS5Cl interface. The PBA matrix promotes the dissociation of LiDFOB while maintaining a viscous, amorphous state, thereby establishing intimate and conformal contact with Li6PS5Cl. Within the ICPL, the mobile Li+ provides additional ion-conduction pathways within the composite cathode, whereas DFOB- preferentially contributes to the formation of a robust B-rich interphase that mitigates the oxidative decomposition of Li6PS5Cl. This synergistic regulation of interfacial chemistry and Li+ transport suppresses impedance growth and enables stable cycling of ASSLBs employing NCM90 composite cathodes at 0.33 C. These findings demonstrate that coupling interfacial compliance with salt-mediated ion conduction and interphase chemistry provides an effective materials-design strategy for stabilizing high-energy sulfide-based ASSLBs.",
-      "open_access": false,
-      "categories": [
-        "sulfide",
-        "cathode",
-        "interface"
-      ],
-      "relevance": "high",
-      "search_text": "Interfacially Compliant Li+-Ion Conductive Polymer Layer for Stabilizing Composite Cathode in Sulfide-Based All-Solid-State Batteries ACS Applied Materials & Interfaces Young-Jun Lee Won-Jae Song Se-Yeon Kim Seung‐Bo Hong Ji-Wan Kim Sulfide-based all-solid-state lithium batteries (ASSLBs) are promising next-generation energy storage systems owing to their high energy density and enhanced safety. However, their practical implementation is hindered by sluggish Li+ transport and oxidative degradation of sulfide solid electrolytes within the composite cathode, which progressively increase interfacial resistance during cycling. Here, we introduce an interfacially compliant and Li+-ion conductive polymer layer (ICPL), composed of poly(1,4-butylene adipate) (PBA) and lithium difluoro(oxalato)borate (LiDFOB), to simultaneously facilitate Li+ transport and stabilize the LiNi0.90Co0.05Mn0.05O2(NCM90)/Li6PS5Cl interface. The PBA matrix promotes the dissociation of LiDFOB while maintaining a viscous, amorphous state, thereby establishing intimate and conformal contact with Li6PS5Cl. Within the ICPL, the mobile Li+ provides additional ion-conduction pathways within the composite cathode, whereas DFOB- preferentially contributes to the formation of a robust B-rich interphase that mitigates the oxidative decomposition of Li6PS5Cl. This synergistic regulation of interfacial chemistry and Li+ transport suppresses impedance growth and enables stable cycling of ASSLBs employing NCM90 composite cathodes at 0.33 C. These findings demonstrate that coupling interfacial compliance with salt-mediated ion conduction and interphase chemistry provides an effective materials-design strategy for stabilizing high-energy sulfide-based ASSLBs."
-    },
-    {
       "id": "https://openalex.org/W7236062713",
       "title": "Low-temperature operation of Ag—C based anodeless all-solid-state pouch cells",
       "date": "2026-11-18",
@@ -452,6 +479,31 @@
       ],
       "relevance": "screened",
       "search_text": "Low-temperature operation of Ag—C based anodeless all-solid-state pouch cells Nature Communications Hwiho Kim Sebastian Kunze Kyungho Yoon Sooseong Hwang Yujeong Hwang Anodeless all-solid-state batteries with Ag-C interlayers offer high energy density and long cycle life, yet their operation in cold environments remains limited by poorly understood failure mechanisms. Using operando X-ray absorption spectroscopy, cryogenic-cross-section electron microscopy, and X-ray diffraction, we discover that Li-Ag alloying dynamics are highly temperature-dependent: rapid at 45 °C but kinetically suppressed at 5 °C. At low temperatures, suppressed alloying leads to sluggish lithium transport, internal lithium extrusion, interlayer delamination, and rapid capacity decay. We demonstrate that a brief initial charge at 45 °C permanently activates the interlayer via Li-Ag alloy formation, enabling efficient Li transport even at 5 °C. Full pouch cells following this activation protocol retain 87% of their initial capacity after 250 completed cycles following one formation cycle at 5 °C. After 250 cycles at 5 °C, AAP-treated cells delivered approximately three times the discharge capacity of cells cycled with the fixed-temperature protocol. Such in situ electrochemical alloy activation offers a practical and scalable approach to extend anodeless all-solid-state battery performance to sub-ambient temperatures without material redesign."
+    },
+    {
+      "id": "https://openalex.org/W7236403431",
+      "title": "Interfacially Compliant Li+-Ion Conductive Polymer Layer for Stabilizing Composite Cathode in Sulfide-Based All-Solid-State Batteries",
+      "date": "2026-11-18",
+      "type": "article",
+      "doi": "https://doi.org/10.1021/acsami.6c16971",
+      "url": "https://doi.org/10.1021/acsami.6c16971",
+      "journal": "ACS Applied Materials & Interfaces",
+      "authors": [
+        "Young-Jun Lee",
+        "Won-Jae Song",
+        "Se-Yeon Kim",
+        "Seung‐Bo Hong",
+        "Ji-Wan Kim"
+      ],
+      "abstract": "Sulfide-based all-solid-state lithium batteries (ASSLBs) are promising next-generation energy storage systems owing to their high energy density and enhanced safety. However, their practical implementation is hindered by sluggish Li+ transport and oxidative degradation of sulfide solid electrolytes within the composite cathode, which progressively increase interfacial resistance during cycling. Here, we introduce an interfacially compliant and Li+-ion conductive polymer layer (ICPL), composed of poly(1,4-butylene adipate) (PBA) and lithium difluoro(oxalato)borate (LiDFOB), to simultaneously facilitate Li+ transport and stabilize the LiNi0.90Co0.05Mn0.05O2(NCM90)/Li6PS5Cl interface. The PBA matrix promotes the dissociation of LiDFOB while maintaining a viscous, amorphous state, thereby establishing intimate and conformal contact with Li6PS5Cl. Within the ICPL, the mobile Li+ provides additional ion-conduction pathways within the composite cathode, whereas DFOB- preferentially contributes to the formation of a robust B-rich interphase that mitigates the oxidative decomposition of Li6PS5Cl. This synergistic regulation of interfacial chemistry and Li+ transport suppresses impedance growth and enables stable cycling of ASSLBs employing NCM90 composite cathodes at 0.33 C. These findings demonstrate that coupling interfacial compliance with salt-mediated ion conduction and interphase chemistry provides an effective materials-design strategy for stabilizing high-energy sulfide-based ASSLBs.",
+      "open_access": false,
+      "categories": [
+        "sulfide",
+        "cathode",
+        "interface"
+      ],
+      "relevance": "high",
+      "search_text": "Interfacially Compliant Li+-Ion Conductive Polymer Layer for Stabilizing Composite Cathode in Sulfide-Based All-Solid-State Batteries ACS Applied Materials & Interfaces Young-Jun Lee Won-Jae Song Se-Yeon Kim Seung‐Bo Hong Ji-Wan Kim Sulfide-based all-solid-state lithium batteries (ASSLBs) are promising next-generation energy storage systems owing to their high energy density and enhanced safety. However, their practical implementation is hindered by sluggish Li+ transport and oxidative degradation of sulfide solid electrolytes within the composite cathode, which progressively increase interfacial resistance during cycling. Here, we introduce an interfacially compliant and Li+-ion conductive polymer layer (ICPL), composed of poly(1,4-butylene adipate) (PBA) and lithium difluoro(oxalato)borate (LiDFOB), to simultaneously facilitate Li+ transport and stabilize the LiNi0.90Co0.05Mn0.05O2(NCM90)/Li6PS5Cl interface. The PBA matrix promotes the dissociation of LiDFOB while maintaining a viscous, amorphous state, thereby establishing intimate and conformal contact with Li6PS5Cl. Within the ICPL, the mobile Li+ provides additional ion-conduction pathways within the composite cathode, whereas DFOB- preferentially contributes to the formation of a robust B-rich interphase that mitigates the oxidative decomposition of Li6PS5Cl. This synergistic regulation of interfacial chemistry and Li+ transport suppresses impedance growth and enables stable cycling of ASSLBs employing NCM90 composite cathodes at 0.33 C. These findings demonstrate that coupling interfacial compliance with salt-mediated ion conduction and interphase chemistry provides an effective materials-design strategy for stabilizing high-energy sulfide-based ASSLBs."
     },
     {
       "id": "https://openalex.org/W7234504501",
