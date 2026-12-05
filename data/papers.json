@@ -1,8 +1,77 @@
 {
-  "updated_at": "2026-12-04 22:49 UTC",
+  "updated_at": "2026-12-05 22:41 UTC",
   "source": "OpenAlex",
   "count": 41,
   "papers": [
+    {
+      "id": "https://openalex.org/W7242567191",
+      "title": "Anode‐Free Solid‐State Lithium Battery: Interfacial Failure and Countermeasures",
+      "date": "2026-12-04",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/aenm.71919",
+      "url": "https://doi.org/10.1002/aenm.71919",
+      "journal": "Advanced Energy Materials",
+      "authors": [
+        "Yuyang Wang",
+        "Songmei Li",
+        "Rongrong Guo",
+        "Siying Dong",
+        "Shubin Yang"
+      ],
+      "abstract": "Anode‐free solid‐state lithium metal batteries represent a critical pathway for advancing high‐energy‐density storage systems, driven by their near‐theoretical energy densities, high intrinsic safety, and potential cost advantages. However, the practical application of anode‐free architectures is severely hindered by interfacial issues, specifically side reactions and the irreversibility of lithium plating and stripping. These interfacial issues induce the extensive accumulation of dead lithium, ultimately leading to rapid capacity fade. consequently, elucidating the fundamental causes of such interfacial failures is a prerequisite for the realization of long‐term stable cycling. motivated by this critical need, this review focuses on the fundamental nature of solid‐solid interfacial failures in anode‐free systems, systematically elucidating the mechanisms of interfacial degradation and irreversible active lithium loss governed by the multi‐field coupling of thermodynamics, kinetics, and mechanics. To address these failure mechanisms, three interfacial stabilization strategies are highlighted, encompassing solid electrolyte modification, current collector engineering, and multifunctional artificial interlayer design. Finally, to drive the transition of anode‐free systems from fundamental research to large‐scale commercialization, a systematic outlook on future research directions is presented, providing theoretical foundations and engineering insights to overcome technological bottlenecks and accelerate practical implementation.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Anode‐Free Solid‐State Lithium Battery: Interfacial Failure and Countermeasures Advanced Energy Materials Yuyang Wang Songmei Li Rongrong Guo Siying Dong Shubin Yang Anode‐free solid‐state lithium metal batteries represent a critical pathway for advancing high‐energy‐density storage systems, driven by their near‐theoretical energy densities, high intrinsic safety, and potential cost advantages. However, the practical application of anode‐free architectures is severely hindered by interfacial issues, specifically side reactions and the irreversibility of lithium plating and stripping. These interfacial issues induce the extensive accumulation of dead lithium, ultimately leading to rapid capacity fade. consequently, elucidating the fundamental causes of such interfacial failures is a prerequisite for the realization of long‐term stable cycling. motivated by this critical need, this review focuses on the fundamental nature of solid‐solid interfacial failures in anode‐free systems, systematically elucidating the mechanisms of interfacial degradation and irreversible active lithium loss governed by the multi‐field coupling of thermodynamics, kinetics, and mechanics. To address these failure mechanisms, three interfacial stabilization strategies are highlighted, encompassing solid electrolyte modification, current collector engineering, and multifunctional artificial interlayer design. Finally, to drive the transition of anode‐free systems from fundamental research to large‐scale commercialization, a systematic outlook on future research directions is presented, providing theoretical foundations and engineering insights to overcome technological bottlenecks and accelerate practical implementation."
+    },
+    {
+      "id": "https://openalex.org/W7242582084",
+      "title": "Homogeneous Low-Content Gallium Filler-Modified Composite Polymer Electrolytes via Spray Drying for High-Performance Solid-State Batteries",
+      "date": "2026-12-04",
+      "type": "article",
+      "doi": "https://doi.org/10.1021/acsami.6c21121",
+      "url": "https://doi.org/10.1021/acsami.6c21121",
+      "journal": "ACS Applied Materials & Interfaces",
+      "authors": [
+        "Jinhong Liu",
+        "Zhaowei Sun",
+        "Yang Xiao",
+        "Kaizhao Wang",
+        "Jian Wang"
+      ],
+      "abstract": "Solid-state electrolytes (SSEs) are essential for high-performance solid-state batteries (SSBs) but are restricted by poor interfacial compatibility between the SSE and electrodes, as well as issues with inevitable lithium (Li) dendrite penetration. Composite polymer electrolytes (CPEs) with diverse inorganic fillers can somewhat mitigate these issues but at the price of problems induced by excessive content and intrinsic inhomogeneous distribution of fillers. In this work, we reported a spray-drying strategy to construct uniform CPEs with a polyvinylidene fluoride (PVDF) matrix and a low content (10 wt %) of Gallium (Ga) filler (PG10), which helps eliminate the local heterogeneity of CPE and accomplish the ideal synergetic effect. The optimized PG10 electrolyte delivers a high Li+ transference number of 0.53, a wide electrochemical stability window of 5.02 V, and a high critical current density (CCD) value of 4.1 mA cm−2 at room temperature. Further, the Li|PG10|Li symmetric cell outputs stable cycling for 700 h at 0.5 mA cm−2/0.5 mAh cm−2 without performance degradation. Paired with a lithium iron phosphate (LFP) cathode, the Li|PG10|LFP full cell exhibits a high capacity retention of 80.0% after 894 cycles at 2 C, confirming the great potential of low-filler-content and homogeneous CPEs for high-performance SSBs.",
+      "open_access": false,
+      "categories": [
+        "other"
+      ],
+      "relevance": "high",
+      "search_text": "Homogeneous Low-Content Gallium Filler-Modified Composite Polymer Electrolytes via Spray Drying for High-Performance Solid-State Batteries ACS Applied Materials & Interfaces Jinhong Liu Zhaowei Sun Yang Xiao Kaizhao Wang Jian Wang Solid-state electrolytes (SSEs) are essential for high-performance solid-state batteries (SSBs) but are restricted by poor interfacial compatibility between the SSE and electrodes, as well as issues with inevitable lithium (Li) dendrite penetration. Composite polymer electrolytes (CPEs) with diverse inorganic fillers can somewhat mitigate these issues but at the price of problems induced by excessive content and intrinsic inhomogeneous distribution of fillers. In this work, we reported a spray-drying strategy to construct uniform CPEs with a polyvinylidene fluoride (PVDF) matrix and a low content (10 wt %) of Gallium (Ga) filler (PG10), which helps eliminate the local heterogeneity of CPE and accomplish the ideal synergetic effect. The optimized PG10 electrolyte delivers a high Li+ transference number of 0.53, a wide electrochemical stability window of 5.02 V, and a high critical current density (CCD) value of 4.1 mA cm−2 at room temperature. Further, the Li|PG10|Li symmetric cell outputs stable cycling for 700 h at 0.5 mA cm−2/0.5 mAh cm−2 without performance degradation. Paired with a lithium iron phosphate (LFP) cathode, the Li|PG10|LFP full cell exhibits a high capacity retention of 80.0% after 894 cycles at 2 C, confirming the great potential of low-filler-content and homogeneous CPEs for high-performance SSBs."
+    },
+    {
+      "id": "https://openalex.org/W7242607125",
+      "title": "Probing the dual effect of polyfluoroalkanes in fluorinated polymer-based quasi-solid-state electrolytes for high-voltage lithium batteries",
+      "date": "2026-12-04",
+      "type": "article",
+      "doi": "https://doi.org/10.1038/s41467-026-79864-0",
+      "url": "https://doi.org/10.1038/s41467-026-79864-0",
+      "journal": "Nature Communications",
+      "authors": [
+        "Peiying Li",
+        "Wenjing Tang",
+        "Zeyu Zhang",
+        "Jiaheng Hou",
+        "Xue Wang"
+      ],
+      "abstract": "In situ solidified polymer electrolytes are considered a feasible approach for achieving solid-state batteries, but are still limited by their low oxidation voltage and poor conductivity. Here, to enhance the antioxidant capacity and improve the ionic conductivity, we copolymerize carbonate-containing acrylates with polyfluoroalkane-containing acrylate. Polyfluoroalkane is demonstrated to has intramolecular dipole attraction with carbonate-acrylates segments, but show expulsion to solvent and cause local solvent aggregation in quasi-solid-state electrolytes. Polyfluoroalkane-acrylate content is optimized at 30 mol%, which raises the ionic conductivity to 2 and 3.7 times of polyfluoroalkane-free polymers at 25 and −30 o C. The polyfluoroalkane also strengthens the oxidation resistance and passivates the negative electrode. With these copolymer-composed quasi-solid-state electrolytes, both LiNi 0.85 Co 0.075 Mn 0.075 O 2 and LiNi 0.5 Mn 1.5 O 4 with 4.3 V and 4.9 V cutoffs, respectively, show stable cycling, as well as a capacity retention of ⁓70% at −30 o C and 0.1 C, giving a comprehensive understanding of polyfluoroalkane and an effective way to improve the low temperature performance of quasi-solid-state batteries.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Probing the dual effect of polyfluoroalkanes in fluorinated polymer-based quasi-solid-state electrolytes for high-voltage lithium batteries Nature Communications Peiying Li Wenjing Tang Zeyu Zhang Jiaheng Hou Xue Wang In situ solidified polymer electrolytes are considered a feasible approach for achieving solid-state batteries, but are still limited by their low oxidation voltage and poor conductivity. Here, to enhance the antioxidant capacity and improve the ionic conductivity, we copolymerize carbonate-containing acrylates with polyfluoroalkane-containing acrylate. Polyfluoroalkane is demonstrated to has intramolecular dipole attraction with carbonate-acrylates segments, but show expulsion to solvent and cause local solvent aggregation in quasi-solid-state electrolytes. Polyfluoroalkane-acrylate content is optimized at 30 mol%, which raises the ionic conductivity to 2 and 3.7 times of polyfluoroalkane-free polymers at 25 and −30 o C. The polyfluoroalkane also strengthens the oxidation resistance and passivates the negative electrode. With these copolymer-composed quasi-solid-state electrolytes, both LiNi 0.85 Co 0.075 Mn 0.075 O 2 and LiNi 0.5 Mn 1.5 O 4 with 4.3 V and 4.9 V cutoffs, respectively, show stable cycling, as well as a capacity retention of ⁓70% at −30 o C and 0.1 C, giving a comprehensive understanding of polyfluoroalkane and an effective way to improve the low temperature performance of quasi-solid-state batteries."
+    },
     {
       "id": "https://openalex.org/W7242519866",
       "title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
@@ -18,13 +87,13 @@
         "Diancheng Chen",
         "Zhiwei Fang"
       ],
-      "abstract": "The realization of solid-state batteries has been impeded by the lack of solid electrolytes with high ionic conductivity, electrochemical stability, mechanical malleability, and cost-effectiveness. In this study, we report a crystalline lithium bond–mediated metal–organic framework electrolyte that meets these requirements, achieved through the exploration beyond the conventional superconcentrated regime. Although the layered-type pristine crystal shows limited ion transport, we unlocked fast conduction by means of engineering local disorder, guided by ab initio calculations. The resulting disordered electrolyte exhibits a wide electrochemical window of 0 to 5.1 volts, supports stable lithium plating and stripping for more than 3000 hours, and inherits melt-infiltration capability, allowing intimate contact with electrodes. Li||LiCoO 2 solid-state cells made with this electrolyte retain ~80% capacity after 5900 cycles at a cutoff voltage of 4.6 volts under 0.8 megapascal.",
+      "abstract": "The realization of solid-state batteries has been impeded by the lack of solid electrolytes with high ionic conductivity, electrochemical stability, mechanical malleability, and cost-effectiveness. In this study, we report a crystalline lithium bond-mediated metal-organic framework electrolyte that meets these requirements, achieved through the exploration beyond the conventional superconcentrated regime. Although the layered-type pristine crystal shows limited ion transport, we unlocked fast conduction by means of engineering local disorder, guided by ab initio calculations. The resulting disordered electrolyte exhibits a wide electrochemical window of 0 to 5.1 volts, supports stable lithium plating and stripping for more than 3000 hours, and inherits melt-infiltration capability, allowing intimate contact with electrodes. Li||LiCoO2 solid-state cells made with this electrolyte retain ~80% capacity after 5900 cycles at a cutoff voltage of 4.6 volts under 0.8 megapascal.",
       "open_access": false,
       "categories": [
         "other"
       ],
       "relevance": "high",
-      "search_text": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries Science Xudong Wang Byung-Wook Kang Chanwoong Park Diancheng Chen Zhiwei Fang The realization of solid-state batteries has been impeded by the lack of solid electrolytes with high ionic conductivity, electrochemical stability, mechanical malleability, and cost-effectiveness. In this study, we report a crystalline lithium bond–mediated metal–organic framework electrolyte that meets these requirements, achieved through the exploration beyond the conventional superconcentrated regime. Although the layered-type pristine crystal shows limited ion transport, we unlocked fast conduction by means of engineering local disorder, guided by ab initio calculations. The resulting disordered electrolyte exhibits a wide electrochemical window of 0 to 5.1 volts, supports stable lithium plating and stripping for more than 3000 hours, and inherits melt-infiltration capability, allowing intimate contact with electrodes. Li||LiCoO 2 solid-state cells made with this electrolyte retain ~80% capacity after 5900 cycles at a cutoff voltage of 4.6 volts under 0.8 megapascal."
+      "search_text": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries Science Xudong Wang Byung-Wook Kang Chanwoong Park Diancheng Chen Zhiwei Fang The realization of solid-state batteries has been impeded by the lack of solid electrolytes with high ionic conductivity, electrochemical stability, mechanical malleability, and cost-effectiveness. In this study, we report a crystalline lithium bond-mediated metal-organic framework electrolyte that meets these requirements, achieved through the exploration beyond the conventional superconcentrated regime. Although the layered-type pristine crystal shows limited ion transport, we unlocked fast conduction by means of engineering local disorder, guided by ab initio calculations. The resulting disordered electrolyte exhibits a wide electrochemical window of 0 to 5.1 volts, supports stable lithium plating and stripping for more than 3000 hours, and inherits melt-infiltration capability, allowing intimate contact with electrodes. Li||LiCoO2 solid-state cells made with this electrolyte retain ~80% capacity after 5900 cycles at a cutoff voltage of 4.6 volts under 0.8 megapascal."
     },
     {
       "id": "https://openalex.org/W7242095655",
@@ -124,25 +193,6 @@
       "search_text": "Strain-dependent ionic transport in Li 3 YCl 6 solid electrolytes Physical Review Materials Wei-Fan Huang Jin Dai Jiahui Pan Mingjian Wen Solid-state batteries require electrolytes that sustain high ionic conductivity under the mechanical environment of a functioning cell. Lattice strain, arising from stack pressure, lattice mismatch at interfaces, and more importantly electrochemical cycling, can either enhance or suppress Li$^+$ transport in solid electrolytes, yet how it couples to the underlying diffusion mechanism in Li3YCl6 remains poorly understood. Using Li3YCl6 halide superionic conductor, we address this with large-scale molecular dynamics simulations driven by an Atomic Cluster Expansion (ACE) machine learning interatomic potential trained on first-principles data. The ACE model faithfully reproduces experimental and ab initio structural, mechanical, and transport properties of Li3YCl6. Extending the simulations to high temperature reveals a crossover from predominantly one-dimensional hopping at low temperature toward diffusion through a connected three-dimensional pathway network at high temperature. Strain substantially modulates diffusivity: tensile strain enhances it while compressive strain suppresses it. Free-breakpoint model selection resolves two Arrhenius regimes for most strain states, and the fitted $T_c$ varies nonmonotonically with strain. Strain modifies the effective activation energies and the accessibility of diffusion pathways in a temperature-dependent manner. These results quantify the strain sensitivity of ionic conductivity and diffusion pathways in Li3YCl6 solid-state electrolytes."
     },
     {
-      "id": "https://openalex.org/W7241954169",
-      "title": "Disorder-Aware 3D Periodic Bond-Valence Percolation and Physics-MLIP Fusion for Unseen-Prototype Solid-State Battery Electrolytes",
-      "date": "2026-12-01",
-      "type": "preprint",
-      "doi": "https://doi.org/10.5281/zenodo.24733471",
-      "url": "https://doi.org/10.5281/zenodo.24733471",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "authors": [
-        "Chimdindu Denalex Orakwue"
-      ],
-      "abstract": "Discovering air-stable, H2S-free solid-state Li+ electrolytes capable of pairing high room-temperature ionic conductivity with wide electrochemical stability windows remains a foundational bottleneck for all-solid-state lithium-metal batteries. Auditing the official OBELiX dataset reveals that 14/14 (100%) of test canonical structural prototype families overlap the training split across all 599 entries, while 249/321 (77.6%) of experimental crystal structures exhibit crystallographic site disorder that crashes standard ordered BVSE tools. We introduce a pure-Rust, disorder-aware 3D softBV/BVSE engine (rust_bvse) coupled to an exact Z^3 lattice winding-vector periodic Union-Find percolation solver, ionic bottleneck radii, and damped-Wolf electrostatics, fused with prototype-invariant universal MLIP observables (CHGNet v0.3.0, MACE-MP-0). Key verified findings: (1) 100% zero-NaN processing of 321 OBELiX and 534 DFT CIFs with Pearson r = 0.9942 against BVlain; (2) under strict 8-fold Prototype+Chemsys out-of-distribution validation (zero prototype and zero chemical-system overlap, n = 285 uncensored), every pure ML, GNN, and MLIP baseline collapses to negative R² (Magpie -0.539, CGCNN -0.415, MACE-MP-0 -0.150, CHGNet -0.026), whereas 3D transport physics (+0.243, MAE 1.979) and PhysMLIP Invariant Fusion (+0.221, MAE 2.027; paired bootstrap p = 0.0002) retain strong positive generalization and extend to experimental activation energy Ea (MAE 0.182 eV, R² +0.183); (3) blind screening of 534 real public DFT-relaxed H2S-free crystals yields 305 novel DFT-verified air-stable non-sulfide Li+ conductors absent from OBELiX. Open-source Rust/Python code & 305-candidate catalog: https://github.com/ChimdinduDenalexOrakwue/solid-electrolytes",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "high",
-      "search_text": "Disorder-Aware 3D Periodic Bond-Valence Percolation and Physics-MLIP Fusion for Unseen-Prototype Solid-State Battery Electrolytes Zenodo (CERN European Organization for Nuclear Research) Chimdindu Denalex Orakwue Discovering air-stable, H2S-free solid-state Li+ electrolytes capable of pairing high room-temperature ionic conductivity with wide electrochemical stability windows remains a foundational bottleneck for all-solid-state lithium-metal batteries. Auditing the official OBELiX dataset reveals that 14/14 (100%) of test canonical structural prototype families overlap the training split across all 599 entries, while 249/321 (77.6%) of experimental crystal structures exhibit crystallographic site disorder that crashes standard ordered BVSE tools. We introduce a pure-Rust, disorder-aware 3D softBV/BVSE engine (rust_bvse) coupled to an exact Z^3 lattice winding-vector periodic Union-Find percolation solver, ionic bottleneck radii, and damped-Wolf electrostatics, fused with prototype-invariant universal MLIP observables (CHGNet v0.3.0, MACE-MP-0). Key verified findings: (1) 100% zero-NaN processing of 321 OBELiX and 534 DFT CIFs with Pearson r = 0.9942 against BVlain; (2) under strict 8-fold Prototype+Chemsys out-of-distribution validation (zero prototype and zero chemical-system overlap, n = 285 uncensored), every pure ML, GNN, and MLIP baseline collapses to negative R² (Magpie -0.539, CGCNN -0.415, MACE-MP-0 -0.150, CHGNet -0.026), whereas 3D transport physics (+0.243, MAE 1.979) and PhysMLIP Invariant Fusion (+0.221, MAE 2.027; paired bootstrap p = 0.0002) retain strong positive generalization and extend to experimental activation energy Ea (MAE 0.182 eV, R² +0.183); (3) blind screening of 534 real public DFT-relaxed H2S-free crystals yields 305 novel DFT-verified air-stable non-sulfide Li+ conductors absent from OBELiX. Open-source Rust/Python code & 305-candidate catalog: https://github.com/ChimdinduDenalexOrakwue/solid-electrolytes"
-    },
-    {
       "id": "https://openalex.org/W7241966004",
       "title": "Structure-transport relationships in solid-state electrolytes for next-generation lithium batteries",
       "date": "2026-12-01",
@@ -206,26 +256,6 @@
       "search_text": "Reconstructing Bulk/Interphase Lithium-Ion Transport Pathways via Amphiphilic Molecule Engineering in Solid Polymer Electrolytes Green Carbon Jian Ma Wei Cheng Kunling Liu Hao Qin Shuyuan Zou Elaborately designed functional fillers are crucial for synergistically improving ion conductivity and mechanical strength of solid polymer electrolytes (SPEs) toward high-performance and safe solid-state batteries. Here, we couple amphiphilic molecules of cetyltrimethylammonium bromide (CTAB) as a molecular-level organic regulator with MXene as a two-dimensional (2D) inorganic filler to realize both PEO-rich bulk phase and MXene-derived interphase engineering, imparting the composite electrolyte high ion conductivity as well as excellent mechanical property. Specifically, CTAB made of a positively-charged CTA + headgroup with a nearly non-polar C16 alkyl chain dispersing uniformly in PEO bulk phase via CTA + –ether oxygen/TFSI - interactions can effectively promote LiTFSI dissociation, disrupt PEO crystallization and modulate local ether oxygen coordination environment, beneficial for Li + hopping transport in PEO bulk phase. Meanwhile, CTAB molecules electrostatically assembled on the MXene surface (MX@CTAB) not only passivate MXene from electron conductive to electronically inert, but construct a low-coulomb-drag pathway for Li + transport between MX@CTAB and PEO interphase, in addition to their unique 2D outstretched architecture against dendrite penetration. Consequently, the optimized PL-MX@CTAB electrolyte operating at 60 °C exhibits a high ionic conductivity (0.561 mS cm −1 ), a critical current density (4.0 mA cm −2 ) with stable operation (over 6000 h at 0.1 mA cm −2 ) in Li||Li symmetric cells, as well as remarkable rate capability (at 2 C) and a long-term cycling stability (up to 1000 cycles at 0.5 C) with a high capacity-retention (89.0%) in Li||LiFePO 4 full cells. This work establishes a molecular-scale strategy integrating Li + pathway reconstruction and dendrite resistance for advanced solid-state lithium batteries."
     },
     {
-      "id": "https://openalex.org/W7240932487",
-      "title": "Exact Non-Equilibrium String-Parity Theorem, Carrier-Multiplicity Shot Noise, Floquet Grain-Boundary Unjamming, and Nanopore Observability in Concerted Solid Electrolytes",
-      "date": "2026-11-29",
-      "type": "article",
-      "doi": "https://doi.org/10.5281/zenodo.24651457",
-      "url": "https://doi.org/10.5281/zenodo.24651457",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "authors": [
-        "Clayton Conway"
-      ],
-      "abstract": "Plain-Language Summary. Next-generation solid-state batteries replace flammable liquid electrolytes with ceramic crystals through which lithium ions hop from site to site. In the fastest superionic ceramics, several ions slide forward together like linked train cars (m = 2, 3, 4) rather than hopping one by one (m = 1), yet standard alternating-current impedance tests cannot tell the two mechanisms apart. While naive direct-current shot-noise tests on millimeter-thick battery pellets fail due to resistive crystal grain-boundary traffic pile-ups and per-hop voltage dilution (permanently recorded as retracted claim CLM-WS01-RET-01), we prove mathematically and verify in computer simulations that driving an ultrathin nanoscale crystal (15 to 30 nm thick) with a fast, zero-average alternating voltage unjams the grain-boundary pile-up and causes high-frequency current noise to count the exact number of linked ions in milliseconds without overheating the crystal. Technical Summary & Reproducibility. Establishes an exact multi-lane cyclic string-boundary parity theorem (W 1 = 0 for arbitrary affinities), hypergeometric string expectations, flat equilibrium bond noise, the asymptotic MacDonald carrier-multiplicity plateau (lim F_HF = m_max), 55-digit mpmath cumulants cross-checked against 524,288-trajectory Gillespie KMC at matched linear diffusivity D_sigma = 5/9, screened soft-Coulomb survival, self-consistent Gauss-Poisson Floquet grain-boundary unjamming (+819.3% square-wave excess vs. -44.7% DC quenching), and an exact 3D Kohlrausch elliptic supertemperature bound (<= 37.1 mK at 0.35 V) across LGPS, Li6PS5Cl, and LLZO nanopores and flared nanovias. Attached files include the 19-page standalone PDF technical report and the complete MIT-licensed executable verification capsule (.zip).",
-      "open_access": true,
-      "categories": [
-        "sulfide",
-        "interface"
-      ],
-      "relevance": "screened",
-      "search_text": "Exact Non-Equilibrium String-Parity Theorem, Carrier-Multiplicity Shot Noise, Floquet Grain-Boundary Unjamming, and Nanopore Observability in Concerted Solid Electrolytes Zenodo (CERN European Organization for Nuclear Research) Clayton Conway Plain-Language Summary. Next-generation solid-state batteries replace flammable liquid electrolytes with ceramic crystals through which lithium ions hop from site to site. In the fastest superionic ceramics, several ions slide forward together like linked train cars (m = 2, 3, 4) rather than hopping one by one (m = 1), yet standard alternating-current impedance tests cannot tell the two mechanisms apart. While naive direct-current shot-noise tests on millimeter-thick battery pellets fail due to resistive crystal grain-boundary traffic pile-ups and per-hop voltage dilution (permanently recorded as retracted claim CLM-WS01-RET-01), we prove mathematically and verify in computer simulations that driving an ultrathin nanoscale crystal (15 to 30 nm thick) with a fast, zero-average alternating voltage unjams the grain-boundary pile-up and causes high-frequency current noise to count the exact number of linked ions in milliseconds without overheating the crystal. Technical Summary & Reproducibility. Establishes an exact multi-lane cyclic string-boundary parity theorem (W 1 = 0 for arbitrary affinities), hypergeometric string expectations, flat equilibrium bond noise, the asymptotic MacDonald carrier-multiplicity plateau (lim F_HF = m_max), 55-digit mpmath cumulants cross-checked against 524,288-trajectory Gillespie KMC at matched linear diffusivity D_sigma = 5/9, screened soft-Coulomb survival, self-consistent Gauss-Poisson Floquet grain-boundary unjamming (+819.3% square-wave excess vs. -44.7% DC quenching), and an exact 3D Kohlrausch elliptic supertemperature bound (<= 37.1 mK at 0.35 V) across LGPS, Li6PS5Cl, and LLZO nanopores and flared nanovias. Attached files include the 19-page standalone PDF technical report and the complete MIT-licensed executable verification capsule (.zip)."
-    },
-    {
       "id": "https://openalex.org/W7241602980",
       "title": "Fluorinated Composite Solid Electrolyte Containing Functionalized 2D‐Boron Nitride for High‐Performance Solid‐State Lithium Batteries",
       "date": "2026-11-29",
@@ -269,6 +299,26 @@
       ],
       "relevance": "high",
       "search_text": "Boundary Interphases in Solid‐State Batteries: From Structural Defects to Design Elements Advanced Energy Materials Yuhao Wang Yang Shao‐Horn Ju Li Weiran Zhang Solid‐state batteries offer enhanced safety and higher energy density. Despite remarkable advances in solid electrolytes, with ionic conductivities approaching those of liquid, their practical implementation remains hindered by interfacial instability, lithium penetration, mechanical degradation, and limited manufacturability. Unlike liquid systems, solid electrochemical materials contain numerous internal interfaces and structural heterogeneities. Among these, grain and particle boundaries are particularly influential. Rather than simple geometric discontinuities, these boundaries can evolve through kinetically controlled segregation, interfacial reactions, deformation, cracking, and phase growth into variable‐thickness boundary interphases (BIs). Many interfacial phenomena can therefore be reinterpreted as BIs. For example, cracking, lithium dendrites, and side reaction products can be understood as void/vapor, metal, and reaction‐product BIs, respectively. Consequently, BIs govern localized ion transport, electrochemical reactions, stress evolution, and battery degradation. While most naturally formed BIs impede ion transport and promote degradation, deliberately engineered BIs can instead enable rapid ion transport together with electrochemical and mechanical stabilization. In this review, we establish BI as a unified framework for understanding and engineering diverse interfaces in solid‐state batteries. By viewing BIs as dynamic interphases rather than passive structural features, this review provides a perspective for understanding and regulating localized processes that govern battery performance, reliability, and scalability."
+    },
+    {
+      "id": "https://openalex.org/W7240932487",
+      "title": "Exact Non-Equilibrium String-Parity Theorem, Carrier-Multiplicity Shot Noise, Floquet Grain-Boundary Unjamming, and Nanopore Observability in Concerted Solid Electrolytes",
+      "date": "2026-11-29",
+      "type": "article",
+      "doi": "https://doi.org/10.5281/zenodo.24651457",
+      "url": "https://doi.org/10.5281/zenodo.24651457",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "authors": [
+        "Clayton Conway"
+      ],
+      "abstract": "Plain-Language Summary. Next-generation solid-state batteries replace flammable liquid electrolytes with ceramic crystals through which lithium ions hop from site to site. In the fastest superionic ceramics, several ions slide forward together like linked train cars (m = 2, 3, 4) rather than hopping one by one (m = 1), yet standard alternating-current impedance tests cannot tell the two mechanisms apart. While naive direct-current shot-noise tests on millimeter-thick battery pellets fail due to resistive crystal grain-boundary traffic pile-ups and per-hop voltage dilution (permanently recorded as retracted claim CLM-WS01-RET-01), we prove mathematically and verify in computer simulations that driving an ultrathin nanoscale crystal (15 to 30 nm thick) with a fast, zero-average alternating voltage unjams the grain-boundary pile-up and causes high-frequency current noise to count the exact number of linked ions in milliseconds without overheating the crystal. Technical Summary & Reproducibility. Establishes an exact multi-lane cyclic string-boundary parity theorem (W 1 = 0 for arbitrary affinities), hypergeometric string expectations, flat equilibrium bond noise, the asymptotic MacDonald carrier-multiplicity plateau (lim F_HF = m_max), 55-digit mpmath cumulants cross-checked against 524,288-trajectory Gillespie KMC at matched linear diffusivity D_sigma = 5/9, screened soft-Coulomb survival, self-consistent Gauss-Poisson Floquet grain-boundary unjamming (+819.3% square-wave excess vs. -44.7% DC quenching), and an exact 3D Kohlrausch elliptic supertemperature bound (<= 37.1 mK at 0.35 V) across LGPS, Li6PS5Cl, and LLZO nanopores and flared nanovias. Attached files include the 19-page standalone PDF technical report and the complete MIT-licensed executable verification capsule (.zip).",
+      "open_access": true,
+      "categories": [
+        "sulfide",
+        "interface"
+      ],
+      "relevance": "screened",
+      "search_text": "Exact Non-Equilibrium String-Parity Theorem, Carrier-Multiplicity Shot Noise, Floquet Grain-Boundary Unjamming, and Nanopore Observability in Concerted Solid Electrolytes Zenodo (CERN European Organization for Nuclear Research) Clayton Conway Plain-Language Summary. Next-generation solid-state batteries replace flammable liquid electrolytes with ceramic crystals through which lithium ions hop from site to site. In the fastest superionic ceramics, several ions slide forward together like linked train cars (m = 2, 3, 4) rather than hopping one by one (m = 1), yet standard alternating-current impedance tests cannot tell the two mechanisms apart. While naive direct-current shot-noise tests on millimeter-thick battery pellets fail due to resistive crystal grain-boundary traffic pile-ups and per-hop voltage dilution (permanently recorded as retracted claim CLM-WS01-RET-01), we prove mathematically and verify in computer simulations that driving an ultrathin nanoscale crystal (15 to 30 nm thick) with a fast, zero-average alternating voltage unjams the grain-boundary pile-up and causes high-frequency current noise to count the exact number of linked ions in milliseconds without overheating the crystal. Technical Summary & Reproducibility. Establishes an exact multi-lane cyclic string-boundary parity theorem (W 1 = 0 for arbitrary affinities), hypergeometric string expectations, flat equilibrium bond noise, the asymptotic MacDonald carrier-multiplicity plateau (lim F_HF = m_max), 55-digit mpmath cumulants cross-checked against 524,288-trajectory Gillespie KMC at matched linear diffusivity D_sigma = 5/9, screened soft-Coulomb survival, self-consistent Gauss-Poisson Floquet grain-boundary unjamming (+819.3% square-wave excess vs. -44.7% DC quenching), and an exact 3D Kohlrausch elliptic supertemperature bound (<= 37.1 mK at 0.35 V) across LGPS, Li6PS5Cl, and LLZO nanopores and flared nanovias. Attached files include the 19-page standalone PDF technical report and the complete MIT-licensed executable verification capsule (.zip)."
     },
     {
       "id": "https://openalex.org/W7240925781",
@@ -341,25 +391,6 @@
       ],
       "relevance": "screened",
       "search_text": "Uncovering Non‑Monotonic Mechanism for Durable Si–In Anodes in All‑Solid‑State Lithium‐Ion Batteries Advanced Functional Materials Zhifa Zhang Jiaxun Jiang Jianming Tao Huinan Lin Xinyi Lin Silicon (Si) anodes, with the highest theoretical capacity, are pivotal for achieving high‐energy all‐solid‐state lithium‐ion batteries (ASSLBs), yet their practical deployment is crippled by the intrinsic volume expansion that fractures particles and severs interfacial contact with rigid sulfide electrolytes. To buffer this strain, blending with ductile soft metals has become the dominant strategy, guided by an untested “higher soft metal content, better performance” assumption. Here, using the model Si‐In system, we systematically overturn this doctrine, revealing that excessive indium (In) triggers expansion‐stress‐driven self‐agglomeration and macroscopic phase separation that accelerate, rather than suppress, capacity decay. Through multiscale characterization across five Six‐In compositions, we identify an optimal Si/In ratio of ≈6.85–7.0, where In forms a continuous interlocked flexible network. The optimized Si7‐In electrode delivers 1099.4 mAh g −1 after 100 cycles at 0.5 A g −1, and prelithiated full batteries with a negative to positive ratio of 1.1 deliver a capacity retention of 63.57% after 100 cycles under 10 MPa. Machine‐learning predictions corroborate this narrow window. We conclude that the topological stability of the interpenetrating two‐phase architecture, rather than compositional maximization, is the essential design criterion, establishing a new paradigm for durable Si‐based anodes in ASSLBs."
-    },
-    {
-      "id": "https://openalex.org/W7240212560",
-      "title": "ENVIRONMENTAL PROFILES OF KEY MATERIALS FOR ALL-SOLID-STATE LITHIUM-ION BATTERIES – EARLY INSIGHTS FROM THE AM4BAT PROJECT",
-      "date": "2026-11-27",
-      "type": "article",
-      "doi": "https://doi.org/10.5281/zenodo.24592970",
-      "url": "https://doi.org/10.5281/zenodo.24592970",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "authors": [
-        "Leitat Technological Center"
-      ],
-      "abstract": "",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "ENVIRONMENTAL PROFILES OF KEY MATERIALS FOR ALL-SOLID-STATE LITHIUM-ION BATTERIES – EARLY INSIGHTS FROM THE AM4BAT PROJECT Zenodo (CERN European Organization for Nuclear Research) Leitat Technological Center "
     },
     {
       "id": "https://openalex.org/W7240078697",
@@ -928,29 +959,6 @@
       ],
       "relevance": "high",
       "search_text": "Warm Isostatic vs. Cold Uniaxial Pressing in All-Solid-State Battery Cathodes: Linking Microstructure, Transport, and Mechano-Electrochemical Response ChemRxiv Siwar Ben Hadj Ali Lei Qin Pempa Tshering Bhutia Luca Guido Weckelmann Luc H.J. Raijmakers Lithium-based all-solid-state batteries (ASSBs) are attracting increasing attention as nextgeneration energy storage systems. However, maintaining intimate solid–solid contact within NMC-based composite cathodes during repeated lithium extraction and insertion remains a major challenge. Because the stability of these contacts is largely determined by the electrode microstructure established during manufacturing, advanced pressing strategies are increasingly being explored to reduce residual porosity and promote homogeneous particle packing. Here, we compare warm isostatic pressing with conventional cold uniaxial pressing and investigate how the two processing routes affect electrochemical performance and the spatial distribution of mechanical stresses through a combined experimental and numerical approach based on 3Dresolved electrode manufacturing simulations and a fully coupled mechano-electrochemical model. Warm isostatically pressed cathode produces a denser and thinner cathode with reduced porosity, enhanced active material-solid electrolyte contact, improved ionic and electronic transport, and lower geometric. While both cathodes show comparable behavior at C/10, WIP maintains higher accessible capacity and more homogeneous active material utilization at C/2, supported by a more spatially distributed ionic current network. In contrast, hydrostatic-stress differences between WIP and CUP remain comparatively modest. These results establish a"
-    },
-    {
-      "id": "https://openalex.org/W7225341730",
-      "title": "Creation of high-performance ionized solid-state electrolyte by dissolving Li10SnP2S12 in poly(vinylene carbonate): A breakthrough from filler effect to ion effect",
-      "date": "2026-11-01",
-      "type": "article",
-      "doi": "https://doi.org/10.1016/j.esci.2026.100670",
-      "url": "https://doi.org/10.1016/j.esci.2026.100670",
-      "journal": "eScience",
-      "authors": [
-        "Lingjie Luo",
-        "Yuxuan Liu",
-        "Han Lin",
-        "Rui Wu",
-        "Jun Liu"
-      ],
-      "abstract": "Polymer-based composite solid-state electrolytes hold great application prospects for solid-state lithium-ion batteries (SSLIBs). Sulfide electrolytes are commonly adopted as inorganic fillers for composite electrolytes owing to their exceptionally high ionic conductivity. However, conventional inorganic-filler doping strategies aim to preserve particle integrity and prevent reactions between sulfides and high-polarity solvents, which severely restricts the selection of compatible polymer matrices. Most currently available candidates suffer from intrinsically low ionic conductivity. In this work, poly(vinylene carbonate) (PVC), Li 10 SnP 2 S 12 (LSPS), and N,N-dimethylformamide (DMF) were employed as primary raw materials. Taking advantage of the reaction between the high-polarity solvent DMF and LSPS, ionic fillers (Sn 2+ / ) were successfully incorporated into the PVC polymer matrix to fabricate a novel solid-state electrolyte (SSE), termed ionized polymer SSE (IPSSE). The IPSSE overturns the conventional concept of fillers in composite electrolytes, delivering a high ionic conductivity of 1.5 mS cm −1 at 30 °C that is attributed to the introduction of Sn 2+ ions. Furthermore, ions facilitate the formation of a more stable solid electrolyte interphase, thereby guaranteeing overall battery safety. These improvements originate from the dual ion effect induced by dissolved Sn 2+ / originating from LSPS. The Li||IPSSE||LiFePO 4 coin cell assembled with IPSSE exhibits outstanding cycling stability, maintaining stable performance over 5200 cycles at 2 C and 30 °C, with a capacity retention of approximately 70.3%. The Li||IPSSE||LiNi 0.8 Co 0.1 Mn 0.1 O 2 coin cell exhibits a capacity retention of 95% after 500 cycles at 1 C and 30 °C. The Li||IPSSE||Li symmetric cell can operate stably for over 1600 h at a current density of 0.5 mA cm −2 and achieves a cycling lifespan exceeding 8000 h at 0.1 mA cm −2 . The IPSSE thus offers a viable pathway toward high-performance and high-safety solid-state batteries.",
-      "open_access": true,
-      "categories": [
-        "sulfide"
-      ],
-      "relevance": "screened",
-      "search_text": "Creation of high-performance ionized solid-state electrolyte by dissolving Li10SnP2S12 in poly(vinylene carbonate): A breakthrough from filler effect to ion effect eScience Lingjie Luo Yuxuan Liu Han Lin Rui Wu Jun Liu Polymer-based composite solid-state electrolytes hold great application prospects for solid-state lithium-ion batteries (SSLIBs). Sulfide electrolytes are commonly adopted as inorganic fillers for composite electrolytes owing to their exceptionally high ionic conductivity. However, conventional inorganic-filler doping strategies aim to preserve particle integrity and prevent reactions between sulfides and high-polarity solvents, which severely restricts the selection of compatible polymer matrices. Most currently available candidates suffer from intrinsically low ionic conductivity. In this work, poly(vinylene carbonate) (PVC), Li 10 SnP 2 S 12 (LSPS), and N,N-dimethylformamide (DMF) were employed as primary raw materials. Taking advantage of the reaction between the high-polarity solvent DMF and LSPS, ionic fillers (Sn 2+ / ) were successfully incorporated into the PVC polymer matrix to fabricate a novel solid-state electrolyte (SSE), termed ionized polymer SSE (IPSSE). The IPSSE overturns the conventional concept of fillers in composite electrolytes, delivering a high ionic conductivity of 1.5 mS cm −1 at 30 °C that is attributed to the introduction of Sn 2+ ions. Furthermore, ions facilitate the formation of a more stable solid electrolyte interphase, thereby guaranteeing overall battery safety. These improvements originate from the dual ion effect induced by dissolved Sn 2+ / originating from LSPS. The Li||IPSSE||LiFePO 4 coin cell assembled with IPSSE exhibits outstanding cycling stability, maintaining stable performance over 5200 cycles at 2 C and 30 °C, with a capacity retention of approximately 70.3%. The Li||IPSSE||LiNi 0.8 Co 0.1 Mn 0.1 O 2 coin cell exhibits a capacity retention of 95% after 500 cycles at 1 C and 30 °C. The Li||IPSSE||Li symmetric cell can operate stably for over 1600 h at a current density of 0.5 mA cm −2 and achieves a cycling lifespan exceeding 8000 h at 0.1 mA cm −2 . The IPSSE thus offers a viable pathway toward high-performance and high-safety solid-state batteries."
     }
   ]
 }
