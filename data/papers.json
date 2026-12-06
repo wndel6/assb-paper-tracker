@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05 22:41 UTC",
+  "updated_at": "2026-12-06 22:41 UTC",
   "source": "OpenAlex",
-  "count": 41,
+  "count": 38,
   "papers": [
     {
       "id": "https://openalex.org/W7242567191",
@@ -41,13 +41,13 @@
         "Kaizhao Wang",
         "Jian Wang"
       ],
-      "abstract": "Solid-state electrolytes (SSEs) are essential for high-performance solid-state batteries (SSBs) but are restricted by poor interfacial compatibility between the SSE and electrodes, as well as issues with inevitable lithium (Li) dendrite penetration. Composite polymer electrolytes (CPEs) with diverse inorganic fillers can somewhat mitigate these issues but at the price of problems induced by excessive content and intrinsic inhomogeneous distribution of fillers. In this work, we reported a spray-drying strategy to construct uniform CPEs with a polyvinylidene fluoride (PVDF) matrix and a low content (10 wt %) of Gallium (Ga) filler (PG10), which helps eliminate the local heterogeneity of CPE and accomplish the ideal synergetic effect. The optimized PG10 electrolyte delivers a high Li+ transference number of 0.53, a wide electrochemical stability window of 5.02 V, and a high critical current density (CCD) value of 4.1 mA cm−2 at room temperature. Further, the Li|PG10|Li symmetric cell outputs stable cycling for 700 h at 0.5 mA cm−2/0.5 mAh cm−2 without performance degradation. Paired with a lithium iron phosphate (LFP) cathode, the Li|PG10|LFP full cell exhibits a high capacity retention of 80.0% after 894 cycles at 2 C, confirming the great potential of low-filler-content and homogeneous CPEs for high-performance SSBs.",
+      "abstract": "Solid-state electrolytes (SSEs) are essential for high-performance solid-state batteries (SSBs) but are restricted by poor interfacial compatibility between the SSE and electrodes, as well as issues with inevitable lithium (Li) dendrite penetration. Composite polymer electrolytes (CPEs) with diverse inorganic fillers can somewhat mitigate these issues but at the price of problems induced by excessive content and intrinsic inhomogeneous distribution of fillers. In this work, we reported a spray-drying strategy to construct uniform CPEs with a polyvinylidene fluoride (PVDF) matrix and a low content (10 wt %) of Gallium (Ga) filler (PG10), which helps eliminate the local heterogeneity of CPE and accomplish the ideal synergetic effect. The optimized PG10 electrolyte delivers a high Li+ transference number of 0.53, a wide electrochemical stability window of 5.02 V, and a high critical current density (CCD) value of 4.1 mA cm-2 at room temperature. Further, the Li|PG10|Li symmetric cell outputs stable cycling for 700 h at 0.5 mA cm-2/0.5 mAh cm-2 without performance degradation. Paired with a lithium iron phosphate (LFP) cathode, the Li|PG10|LFP full cell exhibits a high capacity retention of 80.0% after 894 cycles at 2 C, confirming the great potential of low-filler-content and homogeneous CPEs for high-performance SSBs.",
       "open_access": false,
       "categories": [
         "other"
       ],
       "relevance": "high",
-      "search_text": "Homogeneous Low-Content Gallium Filler-Modified Composite Polymer Electrolytes via Spray Drying for High-Performance Solid-State Batteries ACS Applied Materials & Interfaces Jinhong Liu Zhaowei Sun Yang Xiao Kaizhao Wang Jian Wang Solid-state electrolytes (SSEs) are essential for high-performance solid-state batteries (SSBs) but are restricted by poor interfacial compatibility between the SSE and electrodes, as well as issues with inevitable lithium (Li) dendrite penetration. Composite polymer electrolytes (CPEs) with diverse inorganic fillers can somewhat mitigate these issues but at the price of problems induced by excessive content and intrinsic inhomogeneous distribution of fillers. In this work, we reported a spray-drying strategy to construct uniform CPEs with a polyvinylidene fluoride (PVDF) matrix and a low content (10 wt %) of Gallium (Ga) filler (PG10), which helps eliminate the local heterogeneity of CPE and accomplish the ideal synergetic effect. The optimized PG10 electrolyte delivers a high Li+ transference number of 0.53, a wide electrochemical stability window of 5.02 V, and a high critical current density (CCD) value of 4.1 mA cm−2 at room temperature. Further, the Li|PG10|Li symmetric cell outputs stable cycling for 700 h at 0.5 mA cm−2/0.5 mAh cm−2 without performance degradation. Paired with a lithium iron phosphate (LFP) cathode, the Li|PG10|LFP full cell exhibits a high capacity retention of 80.0% after 894 cycles at 2 C, confirming the great potential of low-filler-content and homogeneous CPEs for high-performance SSBs."
+      "search_text": "Homogeneous Low-Content Gallium Filler-Modified Composite Polymer Electrolytes via Spray Drying for High-Performance Solid-State Batteries ACS Applied Materials & Interfaces Jinhong Liu Zhaowei Sun Yang Xiao Kaizhao Wang Jian Wang Solid-state electrolytes (SSEs) are essential for high-performance solid-state batteries (SSBs) but are restricted by poor interfacial compatibility between the SSE and electrodes, as well as issues with inevitable lithium (Li) dendrite penetration. Composite polymer electrolytes (CPEs) with diverse inorganic fillers can somewhat mitigate these issues but at the price of problems induced by excessive content and intrinsic inhomogeneous distribution of fillers. In this work, we reported a spray-drying strategy to construct uniform CPEs with a polyvinylidene fluoride (PVDF) matrix and a low content (10 wt %) of Gallium (Ga) filler (PG10), which helps eliminate the local heterogeneity of CPE and accomplish the ideal synergetic effect. The optimized PG10 electrolyte delivers a high Li+ transference number of 0.53, a wide electrochemical stability window of 5.02 V, and a high critical current density (CCD) value of 4.1 mA cm-2 at room temperature. Further, the Li|PG10|Li symmetric cell outputs stable cycling for 700 h at 0.5 mA cm-2/0.5 mAh cm-2 without performance degradation. Paired with a lithium iron phosphate (LFP) cathode, the Li|PG10|LFP full cell exhibits a high capacity retention of 80.0% after 894 cycles at 2 C, confirming the great potential of low-filler-content and homogeneous CPEs for high-performance SSBs."
     },
     {
       "id": "https://openalex.org/W7242607125",
@@ -94,6 +94,30 @@
       ],
       "relevance": "high",
       "search_text": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries Science Xudong Wang Byung-Wook Kang Chanwoong Park Diancheng Chen Zhiwei Fang The realization of solid-state batteries has been impeded by the lack of solid electrolytes with high ionic conductivity, electrochemical stability, mechanical malleability, and cost-effectiveness. In this study, we report a crystalline lithium bond-mediated metal-organic framework electrolyte that meets these requirements, achieved through the exploration beyond the conventional superconcentrated regime. Although the layered-type pristine crystal shows limited ion transport, we unlocked fast conduction by means of engineering local disorder, guided by ab initio calculations. The resulting disordered electrolyte exhibits a wide electrochemical window of 0 to 5.1 volts, supports stable lithium plating and stripping for more than 3000 hours, and inherits melt-infiltration capability, allowing intimate contact with electrodes. Li||LiCoO2 solid-state cells made with this electrolyte retain ~80% capacity after 5900 cycles at a cutoff voltage of 4.6 volts under 0.8 megapascal."
+    },
+    {
+      "id": "https://openalex.org/W7242602999",
+      "title": "Synergistic Dual‐Phase Li‐Ga/LiI Interphase Decouples Ionic and Electronic Transport in Sulfide‐Based All‐Solid‐State Lithium Batteries",
+      "date": "2026-12-03",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/smll.76829",
+      "url": "https://doi.org/10.1002/smll.76829",
+      "journal": "Small",
+      "authors": [
+        "Bo Pang",
+        "Menglu Lu",
+        "Tianqi Yang",
+        "Zhan Wu",
+        "Haiyuan Zhang"
+      ],
+      "abstract": "Sulfide-based all-solid-state lithium batteries (ASSLBs) hold immense promise for next-generation energy storage. However, their practical deployment is severely bottlenecked by unstable parasitic reactions and uncontrollable dendrite penetration at the lithium metal interphase. To resolve these challenges, we report a GaI3-modified strategy for building a stable Li-Ga/LiI hybrid solid electrolyte interphase (SEI) at the Li/Li5.5PS4.5Cl1.5 interphase, confirmed through X-ray photoelectron spectroscopy and high-resolution transmission electron microscopy. Furthermore, density functional theory calculations verify that the hybrid SEI exhibits not only fast Li+ transport properties but also excellent electron-insulating properties. Moreover, this robust dual-phase SEI homogenizes the localized electric field and acts as a mechanical shield, resulting in uniform and dendrite-free Li plating/stripping behaviors. Consequently, the symmetric cells achieve an exceptional critical current density of 7.5 mA cm-2. Moreover, the full cells demonstrate a remarkably high specific capacity of about 60 mAh g-1 at 10 C. This work establishes an ion/electron transport decoupling strategy to guide the rational design of high-power, long-lifespan sulfide-based all-solid-state lithium batteries.",
+      "open_access": false,
+      "categories": [
+        "sulfide",
+        "anode"
+      ],
+      "relevance": "screened",
+      "search_text": "Synergistic Dual‐Phase Li‐Ga/LiI Interphase Decouples Ionic and Electronic Transport in Sulfide‐Based All‐Solid‐State Lithium Batteries Small Bo Pang Menglu Lu Tianqi Yang Zhan Wu Haiyuan Zhang Sulfide-based all-solid-state lithium batteries (ASSLBs) hold immense promise for next-generation energy storage. However, their practical deployment is severely bottlenecked by unstable parasitic reactions and uncontrollable dendrite penetration at the lithium metal interphase. To resolve these challenges, we report a GaI3-modified strategy for building a stable Li-Ga/LiI hybrid solid electrolyte interphase (SEI) at the Li/Li5.5PS4.5Cl1.5 interphase, confirmed through X-ray photoelectron spectroscopy and high-resolution transmission electron microscopy. Furthermore, density functional theory calculations verify that the hybrid SEI exhibits not only fast Li+ transport properties but also excellent electron-insulating properties. Moreover, this robust dual-phase SEI homogenizes the localized electric field and acts as a mechanical shield, resulting in uniform and dendrite-free Li plating/stripping behaviors. Consequently, the symmetric cells achieve an exceptional critical current density of 7.5 mA cm-2. Moreover, the full cells demonstrate a remarkably high specific capacity of about 60 mAh g-1 at 10 C. This work establishes an ion/electron transport decoupling strategy to guide the rational design of high-power, long-lifespan sulfide-based all-solid-state lithium batteries."
     },
     {
       "id": "https://openalex.org/W7242095655",
@@ -391,29 +415,6 @@
       ],
       "relevance": "screened",
       "search_text": "Uncovering Non‑Monotonic Mechanism for Durable Si–In Anodes in All‑Solid‑State Lithium‐Ion Batteries Advanced Functional Materials Zhifa Zhang Jiaxun Jiang Jianming Tao Huinan Lin Xinyi Lin Silicon (Si) anodes, with the highest theoretical capacity, are pivotal for achieving high‐energy all‐solid‐state lithium‐ion batteries (ASSLBs), yet their practical deployment is crippled by the intrinsic volume expansion that fractures particles and severs interfacial contact with rigid sulfide electrolytes. To buffer this strain, blending with ductile soft metals has become the dominant strategy, guided by an untested “higher soft metal content, better performance” assumption. Here, using the model Si‐In system, we systematically overturn this doctrine, revealing that excessive indium (In) triggers expansion‐stress‐driven self‐agglomeration and macroscopic phase separation that accelerate, rather than suppress, capacity decay. Through multiscale characterization across five Six‐In compositions, we identify an optimal Si/In ratio of ≈6.85–7.0, where In forms a continuous interlocked flexible network. The optimized Si7‐In electrode delivers 1099.4 mAh g −1 after 100 cycles at 0.5 A g −1, and prelithiated full batteries with a negative to positive ratio of 1.1 deliver a capacity retention of 63.57% after 100 cycles under 10 MPa. Machine‐learning predictions corroborate this narrow window. We conclude that the topological stability of the interpenetrating two‐phase architecture, rather than compositional maximization, is the essential design criterion, establishing a new paradigm for durable Si‐based anodes in ASSLBs."
-    },
-    {
-      "id": "https://openalex.org/W7240078697",
-      "title": "Physics-guided surrogate modeling of injection-driven transport in LLZO solid electrolytes: contact-dependent injection and space-charge effects",
-      "date": "2026-11-26",
-      "type": "article",
-      "doi": "https://doi.org/10.1038/s41598-026-82406-9",
-      "url": "https://doi.org/10.1038/s41598-026-82406-9",
-      "journal": "Scientific Reports",
-      "authors": [
-        "Samira Boumous",
-        "Zouhir Boumous",
-        "Rayane Yasmine Mahfoudi",
-        "Hamou Nouri",
-        "Rashed O. Abu Hammour"
-      ],
-      "abstract": "Understanding injection-driven current in solid electrolytes is important for assessing the reliability of all-solid-state batteries. This study investigates charge transport in Li₇La₃Zr₂O₁₂ (LLZO) using a bipolar charge transport (BCT) model coupled with a Gaussian Process Regression (GPR) surrogate. The model employs extracting contacts and a thermionic-emission-diffusion injection boundary condition. The associated barrier heights and contact-state densities are assumed rather than calibrated, and the model represents only excess injected carriers on top of a neutral background, not the intrinsic Li⁺ population of LLZO. On an independent hold-out set of 60 new BCT simulations, 39 admissible cases are retained. The GPR reproduces the numerical model with R² = 0.99998, an RMSE of 0.0023 decades and a median absolute relative error of 0.27%, but does not extrapolate reliably in voltage. In batch evaluation, the prediction cost is approximately 6.1 µs per point, compared with 16.3 s per BCT run. The current density of the admissible simulations spans approximately 6 × 10⁻⁶ to 1.5 × 10⁻³ A·m⁻². Global sensitivity analysis over the full prescribed parameter space gives total Sobol indices of 0.82 for lithium-ion mobility and 0.14 for applied voltage, while all trap-related indices are below 10⁻⁴. These indices characterize the surrogate over the full parameter space and are not restricted to admissible BCT configurations. In an extended trap-stress test, the maximum absolute relative current change among admissible non-reference configurations is 5.14%. For the reference contact, the local current-voltage exponent remains between 1.25 and 1.29, whereas the fitted exponent ranges from 1.16 to 1.99 across eight assumed contact configurations with admissible voltages, out of nine tested. This indicates that the transport regime depends on the assumed interfacial injection conditions, rather than on a universal transition voltage. Direct simulations in a device-like voltage range of 0.5–5 V yield seven admissible cases out of 18, with current densities between 6.3 × 10⁻⁷ and 7.2 × 10⁻⁶ A·m⁻². These findings are model-dependent numerical predictions, not experimental validation of LLZO transport, and further experimental investigation is required.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Physics-guided surrogate modeling of injection-driven transport in LLZO solid electrolytes: contact-dependent injection and space-charge effects Scientific Reports Samira Boumous Zouhir Boumous Rayane Yasmine Mahfoudi Hamou Nouri Rashed O. Abu Hammour Understanding injection-driven current in solid electrolytes is important for assessing the reliability of all-solid-state batteries. This study investigates charge transport in Li₇La₃Zr₂O₁₂ (LLZO) using a bipolar charge transport (BCT) model coupled with a Gaussian Process Regression (GPR) surrogate. The model employs extracting contacts and a thermionic-emission-diffusion injection boundary condition. The associated barrier heights and contact-state densities are assumed rather than calibrated, and the model represents only excess injected carriers on top of a neutral background, not the intrinsic Li⁺ population of LLZO. On an independent hold-out set of 60 new BCT simulations, 39 admissible cases are retained. The GPR reproduces the numerical model with R² = 0.99998, an RMSE of 0.0023 decades and a median absolute relative error of 0.27%, but does not extrapolate reliably in voltage. In batch evaluation, the prediction cost is approximately 6.1 µs per point, compared with 16.3 s per BCT run. The current density of the admissible simulations spans approximately 6 × 10⁻⁶ to 1.5 × 10⁻³ A·m⁻². Global sensitivity analysis over the full prescribed parameter space gives total Sobol indices of 0.82 for lithium-ion mobility and 0.14 for applied voltage, while all trap-related indices are below 10⁻⁴. These indices characterize the surrogate over the full parameter space and are not restricted to admissible BCT configurations. In an extended trap-stress test, the maximum absolute relative current change among admissible non-reference configurations is 5.14%. For the reference contact, the local current-voltage exponent remains between 1.25 and 1.29, whereas the fitted exponent ranges from 1.16 to 1.99 across eight assumed contact configurations with admissible voltages, out of nine tested. This indicates that the transport regime depends on the assumed interfacial injection conditions, rather than on a universal transition voltage. Direct simulations in a device-like voltage range of 0.5–5 V yield seven admissible cases out of 18, with current densities between 6.3 × 10⁻⁷ and 7.2 × 10⁻⁶ A·m⁻². These findings are model-dependent numerical predictions, not experimental validation of LLZO transport, and further experimental investigation is required."
     },
     {
       "id": "https://openalex.org/W7221687997",
@@ -884,81 +885,6 @@
       ],
       "relevance": "screened",
       "search_text": "Turning Insulators into Accelerators: Deciphering the Interfacial Ionic Conductivity Boost in Composite Solid-State Electrolytes through Machine Learning Molecular Dynamics Simulations ACS Nano Boyuan Xu Chen Qian Liyi Bai Chenlu Wang Feng Ding Halide solid-state electrolytes have emerged as promising candidates for all-solid-state lithium batteries due to their high oxidative stability and deformability, yet their moderate ionic conductivity remains a bottleneck. While incorporating ionically insulating ZrO2 nanoparticles has been experimentally shown to enhance the ionic conductivity of Li2ZrCl6, the atomistic origin governing this interfacial phenomenon remains unclear. Here, we bridge the spatiotemporal gap in modeling complex heterostructures by developing an accurate machine-learned force field based on the neuroevolution potential, enabling large-scale molecular dynamics simulations of ZrO2/Li2ZrCl6 heterostructures. By systematically investigating four representative low-lattice-mismatch ZrO2/Li2ZrCl6 interfaces, we identify spontaneous interfacial amorphization driven by space-charge effects upon surface cleavage, trapping Li+ and leading to under-coordinated Li+ polyhedra with pronounced geometric distortion. These distorted amorphous interfacial regions exhibit markedly enhanced Li+ hopping activity, significantly outperforming the bulk lattice, provided that the local mobile Li+ density is not depleted by surface charge redistribution. This work establishes a computational framework for training validated machine-learned force fields for interfaces and provides one plausible origin for the experimentally observed conductivity boost in the insulator-conductor composites, guiding the rational design of electrolytes toward next-generation solid-state batteries."
-    },
-    {
-      "id": "https://openalex.org/W7225096325",
-      "title": "High‐Conductivity Active Interface Layer for Active Lithium Reservoir in Micro‐Silicon‐Based All‐Solid‐State Batteries",
-      "date": "2026-11-02",
-      "type": "article",
-      "doi": "https://doi.org/10.1002/advs.78198",
-      "url": "https://doi.org/10.1002/advs.78198",
-      "journal": "Advanced Science",
-      "authors": [
-        "Ziqing Wang",
-        "Xinxin Zhu",
-        "Ruichen Zhu",
-        "Wendi Dou",
-        "Qian Zhang"
-      ],
-      "abstract": "Sulfide-based all-solid-state lithium-ion batteries (ASSLIBs) employing fully active, carbon-free micro-silicon (µSi) anodes present significant potential for high energy density, enhanced safety, and reduced cost. However, their practical application is challenged by inherent issues such as sluggish reaction kinetics, substantial volume expansion, and low Coulombic efficiency, which collectively degrade overall electrochemical performance. Herein, an interfacial engineering strategy is developed to construct an active interface layer on µSi particles via a mechanochemical cold-pressing method. The resulting Li─Si alloy layer acts as an active lithium reservoir, which enables active lithium reservoir. Furthermore, this spontaneously formed active layer exhibits high ionic/electronic conductivities and accommodates volume changes due to its favorable mechanical properties, thereby improving electrode reaction kinetics and structural stability. ASSLIBs fabricated with LiNi0.83Co0.12Mn0.05O2 cathode and modified µSi anode deliver a high initial specific capacity of 182.55 mAh g-1 and retain a capacity retention of 89.2% after 200 cycles at 0.1 C. This work offers a facile interfacial engineering technique for constructing self-compensating lithium reservoirs and promotes the development of high-energy-density silicon-based solid-state batteries.",
-      "open_access": true,
-      "categories": [
-        "sulfide",
-        "cathode",
-        "interface",
-        "anode"
-      ],
-      "relevance": "high",
-      "search_text": "High‐Conductivity Active Interface Layer for Active Lithium Reservoir in Micro‐Silicon‐Based All‐Solid‐State Batteries Advanced Science Ziqing Wang Xinxin Zhu Ruichen Zhu Wendi Dou Qian Zhang Sulfide-based all-solid-state lithium-ion batteries (ASSLIBs) employing fully active, carbon-free micro-silicon (µSi) anodes present significant potential for high energy density, enhanced safety, and reduced cost. However, their practical application is challenged by inherent issues such as sluggish reaction kinetics, substantial volume expansion, and low Coulombic efficiency, which collectively degrade overall electrochemical performance. Herein, an interfacial engineering strategy is developed to construct an active interface layer on µSi particles via a mechanochemical cold-pressing method. The resulting Li─Si alloy layer acts as an active lithium reservoir, which enables active lithium reservoir. Furthermore, this spontaneously formed active layer exhibits high ionic/electronic conductivities and accommodates volume changes due to its favorable mechanical properties, thereby improving electrode reaction kinetics and structural stability. ASSLIBs fabricated with LiNi0.83Co0.12Mn0.05O2 cathode and modified µSi anode deliver a high initial specific capacity of 182.55 mAh g-1 and retain a capacity retention of 89.2% after 200 cycles at 0.1 C. This work offers a facile interfacial engineering technique for constructing self-compensating lithium reservoirs and promotes the development of high-energy-density silicon-based solid-state batteries."
-    },
-    {
-      "id": "https://openalex.org/W7225105108",
-      "title": "Colossal-dielectric cathode interface engineering enables interfacial stability in dry-processed Li6PS5Cl solid-state batteries",
-      "date": "2026-11-02",
-      "type": "article",
-      "doi": "https://doi.org/10.1016/j.jcis.2026.141891",
-      "url": "https://doi.org/10.1016/j.jcis.2026.141891",
-      "journal": "Journal of Colloid and Interface Science",
-      "authors": [
-        "Liequan Liu",
-        "Zhilin Wu",
-        "Delong Xu",
-        "Yaohui Qu",
-        "Jianxin Cai"
-      ],
-      "abstract": "Dry-processed electrolytes have emerged as a leading direction for the commercialization of solid-state batteries, enabling the fabrication of rigid Li6PS5Cl (LPSC) into flexible electrolyte membranes while maintaining a high ionic conductivity on the order of 10-3 S cm-1. However, the practical application of this approach remains severely constrained by the intrinsic instability of LPSC, which renders it incompatible with conventional wet processed cathodes and leads to undesirable side reactions at the cathode interface. Herein, a colossal-dielectric cathode interfacial engineering strategy induced by calcium copper titanate (CCTO) is proposed. This approach fundamentally achieves interfacial isolation between LPSC electrolyte, cathode active materials, and conductive carbon, which effectively suppresses the detrimental interfacial reactions and parasitic processes triggered by their direct contact, and consequently prevents the anomalous capacity originating from interfacial parasitic oxidation (ACIPO) behavior that commonly plagues conventionally dry processed electrolyte based cells. Thereby, the high-voltage tolerance of dry-processed LPSC electrolyte membranes on the cathode side is markedly enhanced. Meanwhile, the colossal-dielectric effect together with the anchoring interaction toward TFSI- effectively regulates the lithium-ion coordination environment at the cathode interface. As a result, the electrochemical stability window of the system is fundamentally extended to 4.62 V while preserving a high ionic conductivity of 1.44 mS cm-1. Benefiting from this improvement, full cells coupling an LiFePO4 (LFP) cathode with a lithium-metal anode exhibit outstanding cycling stability, delivering 89.2% capacity retention after 1100 cycles at 1C and room temperature. Moreover, NCM811/Li cells operated up to 4.4 V maintain stable cycling over 150 cycles. Small-format pouch cells further demonstrate remarkable mechanical robustness under bending, folding, and puncture conditions, highlighting an alternative and initially feasible pathway toward the practical commercialization of dry-processed solid-state electrolytes. To our knowledge, this work pioneers the integration of colossal dielectric CCTO into solid-state electrolytes (SSE).",
-      "open_access": true,
-      "categories": [
-        "sulfide",
-        "cathode",
-        "interface",
-        "anode"
-      ],
-      "relevance": "high",
-      "search_text": "Colossal-dielectric cathode interface engineering enables interfacial stability in dry-processed Li6PS5Cl solid-state batteries Journal of Colloid and Interface Science Liequan Liu Zhilin Wu Delong Xu Yaohui Qu Jianxin Cai Dry-processed electrolytes have emerged as a leading direction for the commercialization of solid-state batteries, enabling the fabrication of rigid Li6PS5Cl (LPSC) into flexible electrolyte membranes while maintaining a high ionic conductivity on the order of 10-3 S cm-1. However, the practical application of this approach remains severely constrained by the intrinsic instability of LPSC, which renders it incompatible with conventional wet processed cathodes and leads to undesirable side reactions at the cathode interface. Herein, a colossal-dielectric cathode interfacial engineering strategy induced by calcium copper titanate (CCTO) is proposed. This approach fundamentally achieves interfacial isolation between LPSC electrolyte, cathode active materials, and conductive carbon, which effectively suppresses the detrimental interfacial reactions and parasitic processes triggered by their direct contact, and consequently prevents the anomalous capacity originating from interfacial parasitic oxidation (ACIPO) behavior that commonly plagues conventionally dry processed electrolyte based cells. Thereby, the high-voltage tolerance of dry-processed LPSC electrolyte membranes on the cathode side is markedly enhanced. Meanwhile, the colossal-dielectric effect together with the anchoring interaction toward TFSI- effectively regulates the lithium-ion coordination environment at the cathode interface. As a result, the electrochemical stability window of the system is fundamentally extended to 4.62 V while preserving a high ionic conductivity of 1.44 mS cm-1. Benefiting from this improvement, full cells coupling an LiFePO4 (LFP) cathode with a lithium-metal anode exhibit outstanding cycling stability, delivering 89.2% capacity retention after 1100 cycles at 1C and room temperature. Moreover, NCM811/Li cells operated up to 4.4 V maintain stable cycling over 150 cycles. Small-format pouch cells further demonstrate remarkable mechanical robustness under bending, folding, and puncture conditions, highlighting an alternative and initially feasible pathway toward the practical commercialization of dry-processed solid-state electrolytes. To our knowledge, this work pioneers the integration of colossal dielectric CCTO into solid-state electrolytes (SSE)."
-    },
-    {
-      "id": "https://openalex.org/W7225196384",
-      "title": "Warm Isostatic vs. Cold Uniaxial Pressing in All-Solid-State Battery Cathodes: Linking Microstructure, Transport, and Mechano-Electrochemical Response",
-      "date": "2026-11-02",
-      "type": "preprint",
-      "doi": "https://doi.org/10.26434/chemrxiv.15011566/v1",
-      "url": "https://doi.org/10.26434/chemrxiv.15011566/v1",
-      "journal": "ChemRxiv",
-      "authors": [
-        "Siwar Ben Hadj Ali",
-        "Lei Qin",
-        "Pempa Tshering Bhutia",
-        "Luca Guido Weckelmann",
-        "Luc H.J. Raijmakers"
-      ],
-      "abstract": "Lithium-based all-solid-state batteries (ASSBs) are attracting increasing attention as nextgeneration energy storage systems. However, maintaining intimate solid–solid contact within NMC-based composite cathodes during repeated lithium extraction and insertion remains a major challenge. Because the stability of these contacts is largely determined by the electrode microstructure established during manufacturing, advanced pressing strategies are increasingly being explored to reduce residual porosity and promote homogeneous particle packing. Here, we compare warm isostatic pressing with conventional cold uniaxial pressing and investigate how the two processing routes affect electrochemical performance and the spatial distribution of mechanical stresses through a combined experimental and numerical approach based on 3Dresolved electrode manufacturing simulations and a fully coupled mechano-electrochemical model. Warm isostatically pressed cathode produces a denser and thinner cathode with reduced porosity, enhanced active material-solid electrolyte contact, improved ionic and electronic transport, and lower geometric. While both cathodes show comparable behavior at C/10, WIP maintains higher accessible capacity and more homogeneous active material utilization at C/2, supported by a more spatially distributed ionic current network. In contrast, hydrostatic-stress differences between WIP and CUP remain comparatively modest. These results establish a",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "high",
-      "search_text": "Warm Isostatic vs. Cold Uniaxial Pressing in All-Solid-State Battery Cathodes: Linking Microstructure, Transport, and Mechano-Electrochemical Response ChemRxiv Siwar Ben Hadj Ali Lei Qin Pempa Tshering Bhutia Luca Guido Weckelmann Luc H.J. Raijmakers Lithium-based all-solid-state batteries (ASSBs) are attracting increasing attention as nextgeneration energy storage systems. However, maintaining intimate solid–solid contact within NMC-based composite cathodes during repeated lithium extraction and insertion remains a major challenge. Because the stability of these contacts is largely determined by the electrode microstructure established during manufacturing, advanced pressing strategies are increasingly being explored to reduce residual porosity and promote homogeneous particle packing. Here, we compare warm isostatic pressing with conventional cold uniaxial pressing and investigate how the two processing routes affect electrochemical performance and the spatial distribution of mechanical stresses through a combined experimental and numerical approach based on 3Dresolved electrode manufacturing simulations and a fully coupled mechano-electrochemical model. Warm isostatically pressed cathode produces a denser and thinner cathode with reduced porosity, enhanced active material-solid electrolyte contact, improved ionic and electronic transport, and lower geometric. While both cathodes show comparable behavior at C/10, WIP maintains higher accessible capacity and more homogeneous active material utilization at C/2, supported by a more spatially distributed ionic current network. In contrast, hydrostatic-stress differences between WIP and CUP remain comparatively modest. These results establish a"
     }
   ]
 }
