@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06 22:41 UTC",
+  "updated_at": "2026-12-07 22:56 UTC",
   "source": "OpenAlex",
-  "count": 38,
+  "count": 37,
   "papers": [
     {
       "id": "https://openalex.org/W7242567191",
@@ -862,29 +862,6 @@
       ],
       "relevance": "screened",
       "search_text": "From order to disorder: A crystalline-amorphous core-shell structure enables superior ionic conductivity and interfacial stability in halide electrolytes Nano Energy Mengyu Fu Yuxin Gong Yingmin Jin Yumeng Li Ruifan Lin Halide solid-state electrolytes are critical for developing high-safety, high-energy-density all-solid-state lithium batteries. However, most existing synthesis methods for halide electrolytes rely on non-equilibrium strategies, which struggle to simultaneously achieve high ionic conductivity and good stability. Here, we propose a facile one-step solid-state route that constructs a highly conductive and structurally robust crystalline-amorphous core-shell heterostructure by aliovalent doping of Hf 4+ /Zr 4+ into Li 3 YCl 6 . In this heterostructure, the ordered crystalline core serves as a robust scaffold, while nanocrystallites that simultaneously promote structural integrity and ion transport are embedded within the continuous, highly conductive amorphous shell. These structural features synergistically establish a three-dimensional ion migration network with low transport barriers and high connectivity, enabling Li 2.6 Y 0.6 Hf 0.4 Cl 6 to achieve a room-temperature ionic conductivity of 1.4 mS·cm −1 , a 37-fold enhancement over the pristine phase, and an activation energy of 0.30 eV. Benefiting from its excellent interfacial stability against Li–In anode, all-solid-state batteries employing the LiNi 0.8 Mn 0.1 Co 0.1 O 2 cathode operate stably without a sulfide interlayer, achieving 80.8% capacity retention after 200 cycles at room temperature and 73.8% retention after 100 high-rate cycles at elevated temperature. With an additional sulfide interlayer to further optimize the interface, the cell delivers a prolonged cycle life with 87.2% capacity retention over 580 cycles. Through a straightforward solid-state doping approach, this work designs a highly conductive and structurally stable halide electrolyte, offering a new design paradigm for halide electrolytes."
-    },
-    {
-      "id": "https://openalex.org/W7127119592",
-      "title": "Turning Insulators into Accelerators: Deciphering the Interfacial Ionic Conductivity Boost in Composite Solid-State Electrolytes through Machine Learning Molecular Dynamics Simulations",
-      "date": "2026-11-02",
-      "type": "article",
-      "doi": "https://doi.org/10.1021/acsnano.6c16367",
-      "url": "https://doi.org/10.1021/acsnano.6c16367",
-      "journal": "ACS Nano",
-      "authors": [
-        "Boyuan Xu",
-        "Chen Qian",
-        "Liyi Bai",
-        "Chenlu Wang",
-        "Feng Ding"
-      ],
-      "abstract": "Halide solid-state electrolytes have emerged as promising candidates for all-solid-state lithium batteries due to their high oxidative stability and deformability, yet their moderate ionic conductivity remains a bottleneck. While incorporating ionically insulating ZrO2 nanoparticles has been experimentally shown to enhance the ionic conductivity of Li2ZrCl6, the atomistic origin governing this interfacial phenomenon remains unclear. Here, we bridge the spatiotemporal gap in modeling complex heterostructures by developing an accurate machine-learned force field based on the neuroevolution potential, enabling large-scale molecular dynamics simulations of ZrO2/Li2ZrCl6 heterostructures. By systematically investigating four representative low-lattice-mismatch ZrO2/Li2ZrCl6 interfaces, we identify spontaneous interfacial amorphization driven by space-charge effects upon surface cleavage, trapping Li+ and leading to under-coordinated Li+ polyhedra with pronounced geometric distortion. These distorted amorphous interfacial regions exhibit markedly enhanced Li+ hopping activity, significantly outperforming the bulk lattice, provided that the local mobile Li+ density is not depleted by surface charge redistribution. This work establishes a computational framework for training validated machine-learned force fields for interfaces and provides one plausible origin for the experimentally observed conductivity boost in the insulator-conductor composites, guiding the rational design of electrolytes toward next-generation solid-state batteries.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Turning Insulators into Accelerators: Deciphering the Interfacial Ionic Conductivity Boost in Composite Solid-State Electrolytes through Machine Learning Molecular Dynamics Simulations ACS Nano Boyuan Xu Chen Qian Liyi Bai Chenlu Wang Feng Ding Halide solid-state electrolytes have emerged as promising candidates for all-solid-state lithium batteries due to their high oxidative stability and deformability, yet their moderate ionic conductivity remains a bottleneck. While incorporating ionically insulating ZrO2 nanoparticles has been experimentally shown to enhance the ionic conductivity of Li2ZrCl6, the atomistic origin governing this interfacial phenomenon remains unclear. Here, we bridge the spatiotemporal gap in modeling complex heterostructures by developing an accurate machine-learned force field based on the neuroevolution potential, enabling large-scale molecular dynamics simulations of ZrO2/Li2ZrCl6 heterostructures. By systematically investigating four representative low-lattice-mismatch ZrO2/Li2ZrCl6 interfaces, we identify spontaneous interfacial amorphization driven by space-charge effects upon surface cleavage, trapping Li+ and leading to under-coordinated Li+ polyhedra with pronounced geometric distortion. These distorted amorphous interfacial regions exhibit markedly enhanced Li+ hopping activity, significantly outperforming the bulk lattice, provided that the local mobile Li+ density is not depleted by surface charge redistribution. This work establishes a computational framework for training validated machine-learned force fields for interfaces and provides one plausible origin for the experimentally observed conductivity boost in the insulator-conductor composites, guiding the rational design of electrolytes toward next-generation solid-state batteries."
     }
   ]
 }
