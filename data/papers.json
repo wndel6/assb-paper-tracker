@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12 22:57 UTC",
+  "updated_at": "2026-12-13 22:58 UTC",
   "source": "OpenAlex",
-  "count": 37,
+  "count": 38,
   "papers": [
     {
       "id": "https://openalex.org/W7250354202",
@@ -48,6 +48,27 @@
       ],
       "relevance": "screened",
       "search_text": "The edge growth trend of Li whiskers on ZnO-coated solid state electrolytes Functional Materials Letters Yimin Zhang Fan Zhang Jichao Liu Yang Liu Huixin Huo Lithium dendrite is not only ubiquitous in cells with liquid electrolyte but also in all solid-state batteries. The slender lithium dendrite is considered as one of the most menacing security risks which may pierce the separator or electrolyte and cause short circuit. In this work, a unique edge growth trend of lithium whiskers on the ZnO-coated Li 7 La 3 Zr 2 O 12 was observed. Multi-morphologic hybrids of lithium whisker and coating particles were detected, meanwhile, the whisker elongated to a length of 150 um was found in the edge of the coating layer. The interconnection of these long whiskers on the side face can cause external short circuits, giving rise to voltage drops or fluctuations. The lack of effective interparticle interaction among ZnO-based agglomerates at the edge region is proposed as the primary underlying factor."
+    },
+    {
+      "id": "https://openalex.org/W7250226592",
+      "title": "Unraveling the ion transport, temperature-dependent electronic and thermal behavior of Li1+xAlxGe2−x(PO4)3 solid electrolytes: insights from universal machine-learning potentials and density functional theory",
+      "date": "2026-12-10",
+      "type": "article",
+      "doi": "https://doi.org/10.1016/j.rineng.2026.114664",
+      "url": "https://doi.org/10.1016/j.rineng.2026.114664",
+      "journal": "Results in Engineering",
+      "authors": [
+        "Saeedeh Mohammadi",
+        "Aliasghar Shokri",
+        "Mohammad Javad Mahmoodi"
+      ],
+      "abstract": "All-solid-state batteries, which integrate solid electrolytes with solid electrodes, are regarded as promising candidates for next-generation energy storage owing to their high energy density, enhanced safety, superior rate capability, and compatibility with fast charging. Herein, the temperature-dependent ionic conductivity, quantum capacitance, and electronic heat capacity of Li 1 + x Al x Ge 2 − x (PO 4 ) 3 (LAGP) are systematically investigated by combining density functional theory (GGA+ U and TB-mBJ), phonon analysis, and universal machine-learning potentials-based molecular dynamics. Cohesive and formation energies, together with phonon spectra, indicate that compositions with 1.2–1.8 are thermodynamically and dynamically stable. The composition with 1.5 exhibits the highest Li + ionic conductivity at room temperature, whereas at elevated temperatures (600 and 900 K) the 1.8 composition surpasses all other structures. All investigated compositions, namely LGP and LAGP (1.2–1.8), possess wide bandgaps (2.77–4.54 eV), which are favorable for electrolyte applications. At low temperature (10 4 K), the peak quantum capacitance of LAGP-1.4, LAGP-1.5, LAGP-1.6, and LAGP-1.8 reaches approximately 7.5 F m − 2 . The increase in capacitance at higher temperatures is attributed to enhanced carrier mobility and a greater charge-carrier density at the electrode–electrolyte interface. The heat capacity increases with temperature owing to the growing population of thermally excited phonons, approaching the Dulong–Petit limit at high temperature; LAGP-1.5, LAGP-1.6, and LAGP-1.8 exhibit the largest heat capacities in the high-temperature regime. Collectively, these findings demonstrate that LAGP couples favorable electronic and thermal properties with excellent charge-storage capability, advancing the understanding of its temperature-dependent behavior and underscoring its potential for solid-state batteries.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Unraveling the ion transport, temperature-dependent electronic and thermal behavior of Li1+xAlxGe2−x(PO4)3 solid electrolytes: insights from universal machine-learning potentials and density functional theory Results in Engineering Saeedeh Mohammadi Aliasghar Shokri Mohammad Javad Mahmoodi All-solid-state batteries, which integrate solid electrolytes with solid electrodes, are regarded as promising candidates for next-generation energy storage owing to their high energy density, enhanced safety, superior rate capability, and compatibility with fast charging. Herein, the temperature-dependent ionic conductivity, quantum capacitance, and electronic heat capacity of Li 1 + x Al x Ge 2 − x (PO 4 ) 3 (LAGP) are systematically investigated by combining density functional theory (GGA+ U and TB-mBJ), phonon analysis, and universal machine-learning potentials-based molecular dynamics. Cohesive and formation energies, together with phonon spectra, indicate that compositions with 1.2–1.8 are thermodynamically and dynamically stable. The composition with 1.5 exhibits the highest Li + ionic conductivity at room temperature, whereas at elevated temperatures (600 and 900 K) the 1.8 composition surpasses all other structures. All investigated compositions, namely LGP and LAGP (1.2–1.8), possess wide bandgaps (2.77–4.54 eV), which are favorable for electrolyte applications. At low temperature (10 4 K), the peak quantum capacitance of LAGP-1.4, LAGP-1.5, LAGP-1.6, and LAGP-1.8 reaches approximately 7.5 F m − 2 . The increase in capacitance at higher temperatures is attributed to enhanced carrier mobility and a greater charge-carrier density at the electrode–electrolyte interface. The heat capacity increases with temperature owing to the growing population of thermally excited phonons, approaching the Dulong–Petit limit at high temperature; LAGP-1.5, LAGP-1.6, and LAGP-1.8 exhibit the largest heat capacities in the high-temperature regime. Collectively, these findings demonstrate that LAGP couples favorable electronic and thermal properties with excellent charge-storage capability, advancing the understanding of its temperature-dependent behavior and underscoring its potential for solid-state batteries."
     },
     {
       "id": "https://openalex.org/W7250243191",
