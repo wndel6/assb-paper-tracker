@@ -1,8 +1,31 @@
 {
-  "updated_at": "2026-12-13 22:58 UTC",
+  "updated_at": "2026-12-14 23:14 UTC",
   "source": "OpenAlex",
-  "count": 38,
+  "count": 39,
   "papers": [
+    {
+      "id": "https://openalex.org/W7251034665",
+      "title": "High-performance solid-state lithium batteries with P(VDF-TrFE-CFE)-MIL101-ZrO2 composite electrolytes featuring ordered ion channels",
+      "date": "2026-12-13",
+      "type": "article",
+      "doi": "https://doi.org/10.1016/j.est.2026.126109",
+      "url": "https://doi.org/10.1016/j.est.2026.126109",
+      "journal": "Journal of Energy Storage",
+      "authors": [
+        "Bohan Li",
+        "Jiaqi Zhang",
+        "Yilin Wang",
+        "Jiayi Zhang",
+        "Shufang Fu"
+      ],
+      "abstract": "",
+      "open_access": false,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "High-performance solid-state lithium batteries with P(VDF-TrFE-CFE)-MIL101-ZrO2 composite electrolytes featuring ordered ion channels Journal of Energy Storage Bohan Li Jiaqi Zhang Yilin Wang Jiayi Zhang Shufang Fu "
+    },
     {
       "id": "https://openalex.org/W7250354202",
       "title": "La and Nb Co-doping: tailoring structure and interfaces of Ni-rich cathodes for halide all-solid-state batteries",
@@ -374,29 +397,6 @@
       "search_text": "Lattice‐Oxygen‐Regulated Dual‐Conductive Coating Layer for 4.5 V Ni‐Rich Cathodes toward Sulfide‐Based All‐Solid‐State Batteries Small Ruojian Ma Ruyi Fang Zhen Xiao Yaning Liu Tianqi Yang High-voltage Ni-rich layered oxide cathode (LiNi0.8Co0.1Mn0.1O2, NCM811) promises high energy density in sulfide-based all-solid-state lithium batteries (ASSLBs), whereas the practical longevity remains limited by the reactive-oxygen-induced cathodic interface failure. Herein, we propose an interfacial oxygen regulation strategy: harnessing oxygen vacancy (VÖ)-rich indium tin oxide (ITO) to reorganize the NCM811 surface (NCM811@ITO). In this regard, an ITO-derived coating layer with high Li+/e- dual-conductivity is in situ transformed on NCM811 particles via scalable mechanofusion to facilitate interfacial charge transport. More importantly, this VÖ-rich ITO-derived layer not only downshifts the O 2p band centre to thermodynamically restrain the lattice oxygen activation, but also potentially interacts with reactive oxygen species through oxygen vacancies, thereby mitigating oxygen-related interfacial degradation during high-voltage operation. By virtue of this rationally designed lattice-oxygen-regulated dual-conductive coating layer, the 4.5 V-class NCM811@ITO cathode delivers 604 Wh kg- 1 in the carbon-free ASSLBs and retains 90% of initial capacity after 1000 cycles at 60°C with no additional externally applied stack pressure. This work deliberately modulates interfacial oxygen activity with electronically conductive materials, providing a novel strategy for unlocking durable, high-energy-density ASSLBs."
     },
     {
-      "id": "https://openalex.org/W7242210087",
-      "title": "Fabrication and Characterization of Electrospun PAN/LLZTO Composite Polymer Electrolytes for Solid-State Lithium-Ion Batteries",
-      "date": "2026-12-02",
-      "type": "article",
-      "doi": "https://doi.org/10.18321/cpc24(4)551-565",
-      "url": "https://doi.org/10.18321/cpc24(4)551-565",
-      "journal": "Горение и Плазмохимия",
-      "authors": [
-        "G. Dauylbaikyzy",
-        "Nazerke Zhumasheva",
-        "Gaukhar Tazhkenova",
-        "B.A. Myrzakhmetov",
-        "E.K. Nurgaziyeva"
-      ],
-      "abstract": "In this work, Ta-doped lithium lanthanum zirconate (LLZTO, Li6.4La3Zr1.4Ta0.6O12) ceramic electrolyte powder and electrospun polyacrylonitrile/LLZTO/LiClO4 (PAN/LLZTO/LiClO4) composite polymer electrolytes containing lithium salt were fabricated and systematically characterized for potential application in solid-state lithium-ion batteries. The synthesized LLZTO powder exhibited an agglomerated and partially porous morphology with incompletely densified grains, indicating the need for further optimization of the ceramic processing and sintering conditions. Energy-dispersive X-ray spectroscopy (EDS) confirmed the presence and relatively uniform distribution of the constituent elements, including O, La, Zr, and Ta, while X-ray diffraction (XRD) verified the formation of the cubic garnet-type LLZTO phase. Electrospinning produced PAN/LLZTO/LiClO4 composite polymer electrolytes with a continuous and interconnected fibrous morphology. SEM revealed heterogeneous fiber dimensions spanning the submicrometer-to-micrometer range and LLZTO-containing features of different sizes, including localized ceramic agglomerates. EIS revealed a room-temperature ionic conductivity of 7.7·10-4 S·cm-1 for the PAN/LLZTO/LiClO4 composite polymer electrolyte. LSV indicated the onset of anodic current at approximately 3.3-3.5 V vs. Li/Li+. Furthermore, Li plating/stripping tests demonstrated a stable voltage response during prolonged cycling without voltage signatures indicative of apparent short-circuit formation under the investigated conditions. Overall, the results demonstrate the feasibility of directly using electrospun PAN/LLZTO/LiClO4 membranes as composite polymer electrolytes and provide a basis for further optimization of their structural and electrochemical properties.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Fabrication and Characterization of Electrospun PAN/LLZTO Composite Polymer Electrolytes for Solid-State Lithium-Ion Batteries Горение и Плазмохимия G. Dauylbaikyzy Nazerke Zhumasheva Gaukhar Tazhkenova B.A. Myrzakhmetov E.K. Nurgaziyeva In this work, Ta-doped lithium lanthanum zirconate (LLZTO, Li6.4La3Zr1.4Ta0.6O12) ceramic electrolyte powder and electrospun polyacrylonitrile/LLZTO/LiClO4 (PAN/LLZTO/LiClO4) composite polymer electrolytes containing lithium salt were fabricated and systematically characterized for potential application in solid-state lithium-ion batteries. The synthesized LLZTO powder exhibited an agglomerated and partially porous morphology with incompletely densified grains, indicating the need for further optimization of the ceramic processing and sintering conditions. Energy-dispersive X-ray spectroscopy (EDS) confirmed the presence and relatively uniform distribution of the constituent elements, including O, La, Zr, and Ta, while X-ray diffraction (XRD) verified the formation of the cubic garnet-type LLZTO phase. Electrospinning produced PAN/LLZTO/LiClO4 composite polymer electrolytes with a continuous and interconnected fibrous morphology. SEM revealed heterogeneous fiber dimensions spanning the submicrometer-to-micrometer range and LLZTO-containing features of different sizes, including localized ceramic agglomerates. EIS revealed a room-temperature ionic conductivity of 7.7·10-4 S·cm-1 for the PAN/LLZTO/LiClO4 composite polymer electrolyte. LSV indicated the onset of anodic current at approximately 3.3-3.5 V vs. Li/Li+. Furthermore, Li plating/stripping tests demonstrated a stable voltage response during prolonged cycling without voltage signatures indicative of apparent short-circuit formation under the investigated conditions. Overall, the results demonstrate the feasibility of directly using electrospun PAN/LLZTO/LiClO4 membranes as composite polymer electrolytes and provide a basis for further optimization of their structural and electrochemical properties."
-    },
-    {
       "id": "https://openalex.org/W7241966004",
       "title": "Structure-transport relationships in solid-state electrolytes for next-generation lithium batteries",
       "date": "2026-12-01",
@@ -698,6 +698,27 @@
       ],
       "relevance": "screened",
       "search_text": "Self-consistent heterogeneous cathodes for all-solid-state lithium batteries Journal of Power Sources Jia Li Shiwei Chen Chengyin Yang Huamei Li Chunya Lou "
+    },
+    {
+      "id": "https://openalex.org/W7234578672",
+      "title": "Thermal conductivity and diffusivity of all-solid-state battery electrode composites: Distinct thermal transport behaviors of cathode and anode composites",
+      "date": "2026-11-16",
+      "type": "article",
+      "doi": "https://doi.org/10.1016/j.est.2026.125758",
+      "url": "https://doi.org/10.1016/j.est.2026.125758",
+      "journal": "Journal of Energy Storage",
+      "authors": [
+        "Hayoung Lee",
+        "川上航輝",
+        "Manabu Kodama"
+      ],
+      "abstract": "All-solid-state batteries (ASSLiBs) offer superior flame resistance and thermal stability compared with conventional lithium-ion batteries, potentially reducing cooling-system requirements and increasing practical energy density. However, thermal issues during high-rate operation under limited cooling conditions remain a challenge. Therefore, understanding the thermal transport properties of electrode composites is essential. In this study, the thermal conductivity and diffusivity of cathode (LiCoO 2 –Li 6 PS 5 Cl) and anode (hard carbon–Li 5.5 PS 4.5 Br 1.5 ) composites were investigated as functions of the active-material volume ratio. The measured thermal conductivities were consistently lower than the model predictions, indicating that imperfect particle contacts introduced significant thermal resistance. A comparison of thermal conductivities and diffusivities revealed fundamentally different thermal transport behaviors between the cathode and anode composites. In the cathode composites, increasing the LiCoO 2 content markedly improved the thermal conductivity but only slightly increased the thermal diffusivity because the volumetric heat capacity also increased. In contrast, in the anode composites, the thermal conductivity and diffusivity increased together because the volumetric heat capacity changed only slightly. These findings reveal fundamentally different thermal transport mechanisms in cathode and anode composites, indicating that different thermal design guidelines are required for the two electrode systems.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "high",
+      "search_text": "Thermal conductivity and diffusivity of all-solid-state battery electrode composites: Distinct thermal transport behaviors of cathode and anode composites Journal of Energy Storage Hayoung Lee 川上航輝 Manabu Kodama All-solid-state batteries (ASSLiBs) offer superior flame resistance and thermal stability compared with conventional lithium-ion batteries, potentially reducing cooling-system requirements and increasing practical energy density. However, thermal issues during high-rate operation under limited cooling conditions remain a challenge. Therefore, understanding the thermal transport properties of electrode composites is essential. In this study, the thermal conductivity and diffusivity of cathode (LiCoO 2 –Li 6 PS 5 Cl) and anode (hard carbon–Li 5.5 PS 4.5 Br 1.5 ) composites were investigated as functions of the active-material volume ratio. The measured thermal conductivities were consistently lower than the model predictions, indicating that imperfect particle contacts introduced significant thermal resistance. A comparison of thermal conductivities and diffusivities revealed fundamentally different thermal transport behaviors between the cathode and anode composites. In the cathode composites, increasing the LiCoO 2 content markedly improved the thermal conductivity but only slightly increased the thermal diffusivity because the volumetric heat capacity also increased. In contrast, in the anode composites, the thermal conductivity and diffusivity increased together because the volumetric heat capacity changed only slightly. These findings reveal fundamentally different thermal transport mechanisms in cathode and anode composites, indicating that different thermal design guidelines are required for the two electrode systems."
     },
     {
       "id": "https://openalex.org/W7233981688",
