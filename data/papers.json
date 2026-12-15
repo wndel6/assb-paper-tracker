@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14 23:14 UTC",
+  "updated_at": "2026-12-15 23:09 UTC",
   "source": "OpenAlex",
-  "count": 39,
+  "count": 35,
   "papers": [
     {
       "id": "https://openalex.org/W7251034665",
@@ -442,28 +442,6 @@
       "search_text": "Formation Mechanism and Electrochemical Function of Reaction‐Induced Interphases in LiI‐Containing Li 2 S‍‐‍Based Composite Positive Electrodes for All‍‐‍Solid‍‐‍State Batteries Batteries & Supercaps Yushi Fujita Misae Otoyama Tomonari Takeuchi 馨太郎 今井 Hiroe Kowada All‐solid‐state batteries employing sulfide‐active materials (AMs) are promising because of their high capacities. Owing to their insulating nature, sulfide AMs are typically combined with sulfide solid electrolytes and conductive carbons. In particular, the addition of iodine compounds, such as LiI, is effective for enhancing battery performance because it activates the redox kinetics of sulfide AMs at the electrode/electrolyte interface. However, the precise roles and underlying mechanisms remain unclear. Furthermore, achieving a high energy density requires composite electrodes that can efficiently utilize high loadings of sulfide AMs while minimizing conductive additives. In this study, the formation mechanism and electrochemical function of the reaction interphases were systematically investigated in LiI‐containing Li 2 S‐based composite positive electrodes. Comprehensive structural, spectroscopic, and electrochemical analyses suggested that the interphase was most likely composed of Li 3 PS 4 –I 2. Electrochemical characterization of Li 3 PS 4 –I 2 revealed that the reaction‐induced interphase functioned as an electrochemically active phase that promoted the charge–discharge reactions of the sulfide AMs. Despite its lower intrinsic ionic conductivity than that of pristine Li 3 PS 4, Li 3 PS 4 –I 2 significantly enhanced the electrochemical utilization of Li 2 S. This result highlights the importance of lithium transport and reaction kinetics within the composite electrodes, in addition to the bulk ionic conductivity."
     },
     {
-      "id": "https://openalex.org/W7160630111",
-      "title": "Strain-dependent ionic transport in Li 3 YCl 6 solid electrolytes",
-      "date": "2026-12-01",
-      "type": "article",
-      "doi": "https://doi.org/10.1103/zdtx-fvdl",
-      "url": "https://doi.org/10.1103/zdtx-fvdl",
-      "journal": "Physical Review Materials",
-      "authors": [
-        "Wei-Fan Huang",
-        "Jin Dai",
-        "Jiahui Pan",
-        "Mingjian Wen"
-      ],
-      "abstract": "Solid-state batteries require electrolytes that sustain high ionic conductivity under the mechanical environment of a functioning cell. Lattice strain, arising from stack pressure, lattice mismatch at interfaces, and more importantly electrochemical cycling, can either enhance or suppress Li$^+$ transport in solid electrolytes, yet how it couples to the underlying diffusion mechanism in Li3YCl6 remains poorly understood. Using Li3YCl6 halide superionic conductor, we address this with large-scale molecular dynamics simulations driven by an Atomic Cluster Expansion (ACE) machine learning interatomic potential trained on first-principles data. The ACE model faithfully reproduces experimental and ab initio structural, mechanical, and transport properties of Li3YCl6. Extending the simulations to high temperature reveals a crossover from predominantly one-dimensional hopping at low temperature toward diffusion through a connected three-dimensional pathway network at high temperature. Strain substantially modulates diffusivity: tensile strain enhances it while compressive strain suppresses it. Free-breakpoint model selection resolves two Arrhenius regimes for most strain states, and the fitted $T_c$ varies nonmonotonically with strain. Strain modifies the effective activation energies and the accessibility of diffusion pathways in a temperature-dependent manner. These results quantify the strain sensitivity of ionic conductivity and diffusion pathways in Li3YCl6 solid-state electrolytes.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Strain-dependent ionic transport in Li 3 YCl 6 solid electrolytes Physical Review Materials Wei-Fan Huang Jin Dai Jiahui Pan Mingjian Wen Solid-state batteries require electrolytes that sustain high ionic conductivity under the mechanical environment of a functioning cell. Lattice strain, arising from stack pressure, lattice mismatch at interfaces, and more importantly electrochemical cycling, can either enhance or suppress Li$^+$ transport in solid electrolytes, yet how it couples to the underlying diffusion mechanism in Li3YCl6 remains poorly understood. Using Li3YCl6 halide superionic conductor, we address this with large-scale molecular dynamics simulations driven by an Atomic Cluster Expansion (ACE) machine learning interatomic potential trained on first-principles data. The ACE model faithfully reproduces experimental and ab initio structural, mechanical, and transport properties of Li3YCl6. Extending the simulations to high temperature reveals a crossover from predominantly one-dimensional hopping at low temperature toward diffusion through a connected three-dimensional pathway network at high temperature. Strain substantially modulates diffusivity: tensile strain enhances it while compressive strain suppresses it. Free-breakpoint model selection resolves two Arrhenius regimes for most strain states, and the fitted $T_c$ varies nonmonotonically with strain. Strain modifies the effective activation energies and the accessibility of diffusion pathways in a temperature-dependent manner. These results quantify the strain sensitivity of ionic conductivity and diffusion pathways in Li3YCl6 solid-state electrolytes."
-    },
-    {
       "id": "https://openalex.org/W7241602980",
       "title": "Fluorinated Composite Solid Electrolyte Containing Functionalized 2D‐Boron Nitride for High‐Performance Solid‐State Lithium Batteries",
       "date": "2026-11-29",
@@ -840,73 +818,6 @@
       ],
       "relevance": "screened",
       "search_text": "Assessing the Safety of Solid-State Technologies: What Can We Learn from a Coin Cell ACS Applied Energy Materials Massimo Emiliano D’Elia Paul Chassagne Thomas Grossetete Ander Orue Pedro López‐Aranguren All-solid-state lithium batteries equipped with lithium metal anodes offer a promising energy density potential critical for next-generation electric vehicles. Despite notable advancements in the performance of these emerging battery technologies, safety assessment remains a major challenge due to the lack of effective diagnostic techniques. This original study introduces a recently developed experimental setup designed to trigger thermal runaway in cells with very low capacity (10 mA h). A UV–Vis spectrometer is employed to analyze the light emitted by the flame, enabling the determination of flame temperature and the emission peaks of elements involved in the reaction. By comparing garnet-type and sulfide-based electrolytes, this work provides valuable insights into the reaction pathways leading to thermal runaway in both solid-state battery technologies and contributes to a comparative evaluation of their mutual safety potential."
-    },
-    {
-      "id": "https://openalex.org/W7213774753",
-      "title": "Pre-fibrillated PTFE-assisted dry processing of flexible Li6PS5Cl solid electrolyte membranes for all-solid-state lithium batteries",
-      "date": "2026-11-11",
-      "type": "article",
-      "doi": "https://doi.org/10.1016/j.jpowsour.2026.241954",
-      "url": "https://doi.org/10.1016/j.jpowsour.2026.241954",
-      "journal": "Journal of Power Sources",
-      "authors": [
-        "Junbing Li",
-        "Xiwen Wang"
-      ],
-      "abstract": "",
-      "open_access": true,
-      "categories": [
-        "sulfide"
-      ],
-      "relevance": "screened",
-      "search_text": "Pre-fibrillated PTFE-assisted dry processing of flexible Li6PS5Cl solid electrolyte membranes for all-solid-state lithium batteries Journal of Power Sources Junbing Li Xiwen Wang "
-    },
-    {
-      "id": "https://openalex.org/W7223706829",
-      "title": "Sm/O Co-doped zirconium chloride electrolytes for solid-state Li batteries",
-      "date": "2026-11-11",
-      "type": "article",
-      "doi": "https://doi.org/10.1039/d6ra07721h",
-      "url": "https://doi.org/10.1039/d6ra07721h",
-      "journal": "RSC Advances",
-      "authors": [
-        "Sicheng Ou",
-        "Zhipeng Xia",
-        "Ke Wang",
-        "Ling Wang",
-        "Wei Liu"
-      ],
-      "abstract": "The development of solid-state batteries with high safety and energy density is critical for next-generation storage. However, conventional halide electrolytes like Li2ZrCl6 suffer from low room-temperature ionic conductivity. We propose a synergistic Sm3+ and O2- co-doping strategy and synthesize a novel oxychloride LSZCO via ball milling. Sm3+ expands Li+ migration channels, while O2- induces local disorder to build an isotropic fast-ion network. The optimized LSZCO-1.250 achieves 1.204 mS cm-1 conductivity, 0.296 eV activation energy. Assembled all-solid-state batteries with Li6PS5Cl buffer, Li-In anode, and NCM811@LNO or LCO cathodes show at 0.1 A g-1 an initial discharge capacity of 171 mAh g-1 for NCM811, with 50.3% retention after 250 cycles, and 86.2% retention after 70 cycles for LCO. Rate tests confirm capacity recovery after high currents, indicating good interfacial stability. This work provides an effective doping strategy for high-conductivity oxyhalide electrolytes.",
-      "open_access": true,
-      "categories": [
-        "sulfide",
-        "interface",
-        "anode"
-      ],
-      "relevance": "screened",
-      "search_text": "Sm/O Co-doped zirconium chloride electrolytes for solid-state Li batteries RSC Advances Sicheng Ou Zhipeng Xia Ke Wang Ling Wang Wei Liu The development of solid-state batteries with high safety and energy density is critical for next-generation storage. However, conventional halide electrolytes like Li2ZrCl6 suffer from low room-temperature ionic conductivity. We propose a synergistic Sm3+ and O2- co-doping strategy and synthesize a novel oxychloride LSZCO via ball milling. Sm3+ expands Li+ migration channels, while O2- induces local disorder to build an isotropic fast-ion network. The optimized LSZCO-1.250 achieves 1.204 mS cm-1 conductivity, 0.296 eV activation energy. Assembled all-solid-state batteries with Li6PS5Cl buffer, Li-In anode, and NCM811@LNO or LCO cathodes show at 0.1 A g-1 an initial discharge capacity of 171 mAh g-1 for NCM811, with 50.3% retention after 250 cycles, and 86.2% retention after 70 cycles for LCO. Rate tests confirm capacity recovery after high currents, indicating good interfacial stability. This work provides an effective doping strategy for high-conductivity oxyhalide electrolytes."
-    },
-    {
-      "id": "https://openalex.org/W7225802194",
-      "title": "Symmetry Breaking in Argyrodite-Type Li6PS5X Solid Electrolytes and Its Implications for Thermodynamic Modeling",
-      "date": "2026-11-11",
-      "type": "preprint",
-      "doi": "https://doi.org/10.26434/chemrxiv.15011981/v1",
-      "url": "https://doi.org/10.26434/chemrxiv.15011981/v1",
-      "journal": "ChemRxiv",
-      "authors": [
-        "Zhong-Lun Li",
-        "Liang‐Ting Wu",
-        "Bing‐Joe Hwang",
-        "Jyh‐Chiang Jiang"
-      ],
-      "abstract": "Argyrodite Li 6 PS 5 X (LPSX; X = Cl, Br, and I) solid electrolytes are highly promising for all-solid-state lithium batteries. While defect engineering in these materials is commonly investigated via computational methods, ideal high-symmetry crystal structures are typically selected as representative models without critically assessing their suitability as thermodynamic references. Here, density functional theory calculations combined with machine-learning-accelerated phonon analyses are employed to examine structural symmetry breaking in the LPSX series and its consequences for thermodynamic modeling. Structural relaxation lowers the energy of all three argyrodites, yielding a maximum stabilization of 0.86 eV f.u. -1 for LPSC. Phonon calculations confirm that this distorted LPSX (d-LPSX) configuration represents a dynamically stable local minimum, with the distortion-induced stabilization originating from the formation of additional Li–X interactions. Importantly, replacing the ideal high-symmetry LPSC reference with the true relaxed d-LPSC qualitatively alters the predicted energetics in two representative cases: In/O co-doping and S/O compositional mixing. Furthermore, utilizing d-LPSX as the energetic reference significantly improves the accuracy of the constructed quaternary phase diagrams. These results demonstrate that selecting the correct structural reference is a critical prerequisite for the reliable first-principles prediction of defect, compositional, and phase stability in argyrodite solid electrolytes.",
-      "open_access": true,
-      "categories": [
-        "sulfide"
-      ],
-      "relevance": "screened",
-      "search_text": "Symmetry Breaking in Argyrodite-Type Li6PS5X Solid Electrolytes and Its Implications for Thermodynamic Modeling ChemRxiv Zhong-Lun Li Liang‐Ting Wu Bing‐Joe Hwang Jyh‐Chiang Jiang Argyrodite Li 6 PS 5 X (LPSX; X = Cl, Br, and I) solid electrolytes are highly promising for all-solid-state lithium batteries. While defect engineering in these materials is commonly investigated via computational methods, ideal high-symmetry crystal structures are typically selected as representative models without critically assessing their suitability as thermodynamic references. Here, density functional theory calculations combined with machine-learning-accelerated phonon analyses are employed to examine structural symmetry breaking in the LPSX series and its consequences for thermodynamic modeling. Structural relaxation lowers the energy of all three argyrodites, yielding a maximum stabilization of 0.86 eV f.u. -1 for LPSC. Phonon calculations confirm that this distorted LPSX (d-LPSX) configuration represents a dynamically stable local minimum, with the distortion-induced stabilization originating from the formation of additional Li–X interactions. Importantly, replacing the ideal high-symmetry LPSC reference with the true relaxed d-LPSC qualitatively alters the predicted energetics in two representative cases: In/O co-doping and S/O compositional mixing. Furthermore, utilizing d-LPSX as the energetic reference significantly improves the accuracy of the constructed quaternary phase diagrams. These results demonstrate that selecting the correct structural reference is a critical prerequisite for the reliable first-principles prediction of defect, compositional, and phase stability in argyrodite solid electrolytes."
     }
   ]
 }
