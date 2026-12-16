@@ -1,8 +1,101 @@
 {
-  "updated_at": "2026-12-15 23:09 UTC",
+  "updated_at": "2026-12-16 22:28 UTC",
   "source": "OpenAlex",
-  "count": 35,
+  "count": 36,
   "papers": [
+    {
+      "id": "https://openalex.org/W7252411467",
+      "title": "Broadening Lithium Migration Pathways for Lithiated/Delithiated FeCl3 Cathodes Towards Practical Low-Stack-Pressure All-Solid-State Batteries",
+      "date": "2026-12-16",
+      "type": "article",
+      "doi": "https://doi.org/10.1021/acsami.6c15077",
+      "url": "https://doi.org/10.1021/acsami.6c15077",
+      "journal": "ACS Applied Materials & Interfaces",
+      "authors": [
+        "Han-Song Yang",
+        "Kang-Ning Gao",
+        "Pei-Yuan Su",
+        "Fan Bai",
+        "Qingyu Kong"
+      ],
+      "abstract": "FeCl3 has recently attracted attention as a low-cost, high-voltage chloride cathode for all-solid-state batteries, yet its operation under a low stack pressure of 1 MPa is severely constrained by sluggish Li+ transport within the cathode bulk, particularly at deep lithiation. Here, we report a Ga3+/F– coregulated FeCl3 derivative, Ga0.1Fe0.9Cl2.7F0.3 (GFCF), synthesized by a facile mechanochemical route, to overcome this intrinsic kinetic limitation. Unlike conventional interfacial engineering or single-ion tuning strategies, this design does not alter the fundamental FeCl3 redox chemistry, but instead reconfigures the local coordination environment and lattice framework to regulate Li+ migration across different structural states. Comparative GITT and BVSE analyses reveal pronounced Li+-transport-related kinetic limitations in pristine FeCl3, while operando EIS/DRT measurements on GFCF identify mass transport as the dominant impedance contribution during deep lithiation. Ga/F coregulation effectively relieves the interlayer bottleneck in the pristine phase and preserves migration-network connectivity after the lithiation-induced phase transformation from hexagonal FeCl3 to orthorhombic Li2FeCl4. Consequently, GFCF delivers accelerated discharge kinetics, reduced polarization, and markedly improved rate and cycling performance under a low stack pressure of 1 MPa, highlighting transport-bottleneck regulation across phase evolution as an effective design principle for chloride cathodes.",
+      "open_access": false,
+      "categories": [
+        "other"
+      ],
+      "relevance": "high",
+      "search_text": "Broadening Lithium Migration Pathways for Lithiated/Delithiated FeCl3 Cathodes Towards Practical Low-Stack-Pressure All-Solid-State Batteries ACS Applied Materials & Interfaces Han-Song Yang Kang-Ning Gao Pei-Yuan Su Fan Bai Qingyu Kong FeCl3 has recently attracted attention as a low-cost, high-voltage chloride cathode for all-solid-state batteries, yet its operation under a low stack pressure of 1 MPa is severely constrained by sluggish Li+ transport within the cathode bulk, particularly at deep lithiation. Here, we report a Ga3+/F– coregulated FeCl3 derivative, Ga0.1Fe0.9Cl2.7F0.3 (GFCF), synthesized by a facile mechanochemical route, to overcome this intrinsic kinetic limitation. Unlike conventional interfacial engineering or single-ion tuning strategies, this design does not alter the fundamental FeCl3 redox chemistry, but instead reconfigures the local coordination environment and lattice framework to regulate Li+ migration across different structural states. Comparative GITT and BVSE analyses reveal pronounced Li+-transport-related kinetic limitations in pristine FeCl3, while operando EIS/DRT measurements on GFCF identify mass transport as the dominant impedance contribution during deep lithiation. Ga/F coregulation effectively relieves the interlayer bottleneck in the pristine phase and preserves migration-network connectivity after the lithiation-induced phase transformation from hexagonal FeCl3 to orthorhombic Li2FeCl4. Consequently, GFCF delivers accelerated discharge kinetics, reduced polarization, and markedly improved rate and cycling performance under a low stack pressure of 1 MPa, highlighting transport-bottleneck regulation across phase evolution as an effective design principle for chloride cathodes."
+    },
+    {
+      "id": "https://openalex.org/W7237021777",
+      "title": "Improving the electrochemical performance of Zr-based halide solid-state electrolytes through the synergistic regulation of anions and cations",
+      "date": "2026-12-15",
+      "type": "article",
+      "doi": "https://doi.org/10.1039/d6cc06232f",
+      "url": "https://doi.org/10.1039/d6cc06232f",
+      "journal": "Chemical Communications",
+      "authors": [
+        "Guangjie Gao",
+        "Xin Ao",
+        "Yongqi Zhu",
+        "Naigen Zhou",
+        "Guang Ran"
+      ],
+      "abstract": "Synergistic cationic (Al3+) and anionic (O2-) co-substitution in Li2ZrCl6 was achieved by ball milling. The resulting solid electrolyte (SE) exhibits high ionic conductivity, a wide electrochemical window and good compatibility with high-voltage cathodes. An all-solid-state battery using this SE and a single-crystal NCM811 cathode retained 87.4% of its initial capacity after 1000 cycles at 2C.",
+      "open_access": false,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Improving the electrochemical performance of Zr-based halide solid-state electrolytes through the synergistic regulation of anions and cations Chemical Communications Guangjie Gao Xin Ao Yongqi Zhu Naigen Zhou Guang Ran Synergistic cationic (Al3+) and anionic (O2-) co-substitution in Li2ZrCl6 was achieved by ball milling. The resulting solid electrolyte (SE) exhibits high ionic conductivity, a wide electrochemical window and good compatibility with high-voltage cathodes. An all-solid-state battery using this SE and a single-crystal NCM811 cathode retained 87.4% of its initial capacity after 1000 cycles at 2C."
+    },
+    {
+      "id": "https://openalex.org/W7252125216",
+      "title": "Assessing the Synergy Between Zinc‐Based Metal‐Organic Frameworks and Ionic Liquids as Hybrid Electrolytes in Solid‐State Lithium Batteries",
+      "date": "2026-12-14",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/bte2.70164",
+      "url": "https://doi.org/10.1002/bte2.70164",
+      "journal": "Battery energy",
+      "authors": [
+        "Alexander Mirandona-Olaeta",
+        "Jon Otegi",
+        "Saloa Vaquero-Vílchez",
+        "Eider Goikolea",
+        "Senentxu Lanceros-Méndez"
+      ],
+      "abstract": "Hybrid solid‐state electrolytes based on metal‐organic frameworks (MOFs) and ionic liquids (ILs) have emerged as promising candidates for safer and higher‐performance lithium batteries. Herein, Zn‐MOF‐74 was combined with LiTFSI‐enriched 1‐ethyl‐3‐methylimidazolium bis(trifluoromethanesulfonyl)imide ([EMIm][TFSI]) to develop IL@MOF electrolytes with enhanced ionic transport properties. Structural, thermal, and electrochemical characterization confirmed the successful incorporation of the ionic liquid within the one‐dimensional channels of Zn‐MOF‐74 while preserving the crystalline framework. Among the investigated compositions, the IL‐1@MOF (IL:MOF mass ratio 1:1) electrolyte exhibited the highest ionic conductivity, reaching 6.6 10 −4 S cm −1 at 25°C and 2.06 10 −3 S cm −1 at 60°C, together with a lithium‐ion transference number of 0.47 and an electrochemical stability window extending up to 5 V versus Li + /Li. Molecular dynamics simulations revealed that Li + ions remain predominantly coordinated to TFSI ‐ anions and that confinement within the MOF nanochannels significantly modifies the local ionic organization, providing atomistic insight into the transport mechanism. The optimized electrolyte displayed stable lithium stripping/plating for over 1000 h and enabled binder‐free all‐solid‐state Li|IL‐1@MOF|LiFePO 4 cells delivering an initial discharge capacity of 143 mAh g −1 and reversible operation over 500 cycles. These results demonstrate that confinement‐engineered IL@MOF architectures constitute a viable strategy for advanced solid‐state lithium batteries.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Assessing the Synergy Between Zinc‐Based Metal‐Organic Frameworks and Ionic Liquids as Hybrid Electrolytes in Solid‐State Lithium Batteries Battery energy Alexander Mirandona-Olaeta Jon Otegi Saloa Vaquero-Vílchez Eider Goikolea Senentxu Lanceros-Méndez Hybrid solid‐state electrolytes based on metal‐organic frameworks (MOFs) and ionic liquids (ILs) have emerged as promising candidates for safer and higher‐performance lithium batteries. Herein, Zn‐MOF‐74 was combined with LiTFSI‐enriched 1‐ethyl‐3‐methylimidazolium bis(trifluoromethanesulfonyl)imide ([EMIm][TFSI]) to develop IL@MOF electrolytes with enhanced ionic transport properties. Structural, thermal, and electrochemical characterization confirmed the successful incorporation of the ionic liquid within the one‐dimensional channels of Zn‐MOF‐74 while preserving the crystalline framework. Among the investigated compositions, the IL‐1@MOF (IL:MOF mass ratio 1:1) electrolyte exhibited the highest ionic conductivity, reaching 6.6 10 −4 S cm −1 at 25°C and 2.06 10 −3 S cm −1 at 60°C, together with a lithium‐ion transference number of 0.47 and an electrochemical stability window extending up to 5 V versus Li + /Li. Molecular dynamics simulations revealed that Li + ions remain predominantly coordinated to TFSI ‐ anions and that confinement within the MOF nanochannels significantly modifies the local ionic organization, providing atomistic insight into the transport mechanism. The optimized electrolyte displayed stable lithium stripping/plating for over 1000 h and enabled binder‐free all‐solid‐state Li|IL‐1@MOF|LiFePO 4 cells delivering an initial discharge capacity of 143 mAh g −1 and reversible operation over 500 cycles. These results demonstrate that confinement‐engineered IL@MOF architectures constitute a viable strategy for advanced solid‐state lithium batteries."
+    },
+    {
+      "id": "https://openalex.org/W7252420313",
+      "title": "Compositionally Engineered Low‐Cost Sulfide Electrolytes With Enhanced Moisture and Interfacial Stability for Long‐Life All‐Solid‐State Lithium Batteries",
+      "date": "2026-12-14",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/smll.77147",
+      "url": "https://doi.org/10.1002/smll.77147",
+      "journal": "Small",
+      "authors": [
+        "Shijie Han",
+        "Kun Zeng",
+        "Xuebao Li",
+        "Chao Zhao",
+        "Zekai Zhang"
+      ],
+      "abstract": "Sulfide solid-state electrolytes (SSEs) are promising for all-solid-state lithium batteries (ASSLBs), but their high raw materials cost, moisture sensitivity, and incompatibility with high-voltage cathodes remain major barriers. Herein, low-cost precursors replace expensive Li2S, with sintering and preliminary compositional screening followed by phase-analysis-guided optimization. Rietveld quantitative phase analysis, main-phase composition estimation, and elemental-balance constraints guide precursor-ratio adjustment to obtain a composite electrolyte with a nominal composition of Li4.4PS2.5O1.8Cl0.8 (O-LPSOC). The main-phase fraction increases from 60.4% to 78.3%, accompanied by substantial reductions in residual LiCl and Li2S. Compared with conventional LPSC, O-LPSOC reduces raw-material costs by 82.4%, exhibits improved apparent oxidative stability and higher critical current density, and suppresses H2S release. Its structure remains intact after 1 h at 80% relative humidity, with improved moisture tolerance further supported by DFT calculations and hard-soft acid-base theory. NCM811|O-LPSOC|Li-In full cells retain 95.6% of their initial capacity after 900 cycles at 0.5 C without pronounced interfacial impedance growth. This work demonstrates a viable strategy integrating low-cost precursor substitution and compositional engineering for high-performance sulfide composite electrolytes.",
+      "open_access": false,
+      "categories": [
+        "sulfide",
+        "interface"
+      ],
+      "relevance": "screened",
+      "search_text": "Compositionally Engineered Low‐Cost Sulfide Electrolytes With Enhanced Moisture and Interfacial Stability for Long‐Life All‐Solid‐State Lithium Batteries Small Shijie Han Kun Zeng Xuebao Li Chao Zhao Zekai Zhang Sulfide solid-state electrolytes (SSEs) are promising for all-solid-state lithium batteries (ASSLBs), but their high raw materials cost, moisture sensitivity, and incompatibility with high-voltage cathodes remain major barriers. Herein, low-cost precursors replace expensive Li2S, with sintering and preliminary compositional screening followed by phase-analysis-guided optimization. Rietveld quantitative phase analysis, main-phase composition estimation, and elemental-balance constraints guide precursor-ratio adjustment to obtain a composite electrolyte with a nominal composition of Li4.4PS2.5O1.8Cl0.8 (O-LPSOC). The main-phase fraction increases from 60.4% to 78.3%, accompanied by substantial reductions in residual LiCl and Li2S. Compared with conventional LPSC, O-LPSOC reduces raw-material costs by 82.4%, exhibits improved apparent oxidative stability and higher critical current density, and suppresses H2S release. Its structure remains intact after 1 h at 80% relative humidity, with improved moisture tolerance further supported by DFT calculations and hard-soft acid-base theory. NCM811|O-LPSOC|Li-In full cells retain 95.6% of their initial capacity after 900 cycles at 0.5 C without pronounced interfacial impedance growth. This work demonstrates a viable strategy integrating low-cost precursor substitution and compositional engineering for high-performance sulfide composite electrolytes."
+    },
     {
       "id": "https://openalex.org/W7251034665",
       "title": "High-performance solid-state lithium batteries with P(VDF-TrFE-CFE)-MIL101-ZrO2 composite electrolytes featuring ordered ion channels",
@@ -135,6 +228,29 @@
       ],
       "relevance": "high",
       "search_text": "NMR evidence of Li-ion exchange across a chemically stable halide–sulfide interface for solid-state batteries Journal of Power Sources Pedram Ghorbanzade Pierre Lannelongue Nico Zamperlin Vladimir Ouspenski Pedro López‐Aranguren "
+    },
+    {
+      "id": "https://openalex.org/W7249923045",
+      "title": "Fluorinated epoxide copolymerization modulates Li+ solvation and stabilizes the lithium-metal interphase for durable quasi-solid-state batteries",
+      "date": "2026-12-09",
+      "type": "article",
+      "doi": "https://doi.org/10.1016/j.cej.2026.185189",
+      "url": "https://doi.org/10.1016/j.cej.2026.185189",
+      "journal": "Chemical Engineering Journal",
+      "authors": [
+        "Wang Liao",
+        "Youliang Wang",
+        "Xingtao Qi",
+        "Ningrui Zhan",
+        "Bin Wang"
+      ],
+      "abstract": "",
+      "open_access": false,
+      "categories": [
+        "other"
+      ],
+      "relevance": "high",
+      "search_text": "Fluorinated epoxide copolymerization modulates Li+ solvation and stabilizes the lithium-metal interphase for durable quasi-solid-state batteries Chemical Engineering Journal Wang Liao Youliang Wang Xingtao Qi Ningrui Zhan Bin Wang "
     },
     {
       "id": "https://openalex.org/W7250234624",
@@ -322,29 +438,6 @@
       "search_text": "Synergistic Dual‐Phase Li‐Ga/LiI Interphase Decouples Ionic and Electronic Transport in Sulfide‐Based All‐Solid‐State Lithium Batteries Small Bo Pang Menglu Lu Tianqi Yang Zhan Wu Haiyuan Zhang Sulfide-based all-solid-state lithium batteries (ASSLBs) hold immense promise for next-generation energy storage. However, their practical deployment is severely bottlenecked by unstable parasitic reactions and uncontrollable dendrite penetration at the lithium metal interphase. To resolve these challenges, we report a GaI3-modified strategy for building a stable Li-Ga/LiI hybrid solid electrolyte interphase (SEI) at the Li/Li5.5PS4.5Cl1.5 interphase, confirmed through X-ray photoelectron spectroscopy and high-resolution transmission electron microscopy. Furthermore, density functional theory calculations verify that the hybrid SEI exhibits not only fast Li+ transport properties but also excellent electron-insulating properties. Moreover, this robust dual-phase SEI homogenizes the localized electric field and acts as a mechanical shield, resulting in uniform and dendrite-free Li plating/stripping behaviors. Consequently, the symmetric cells achieve an exceptional critical current density of 7.5 mA cm-2. Moreover, the full cells demonstrate a remarkably high specific capacity of about 60 mAh g-1 at 10 C. This work establishes an ion/electron transport decoupling strategy to guide the rational design of high-power, long-lifespan sulfide-based all-solid-state lithium batteries."
     },
     {
-      "id": "https://openalex.org/W7242519866",
-      "title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
-      "date": "2026-12-03",
-      "type": "article",
-      "doi": "https://doi.org/10.1126/science.aei8355",
-      "url": "https://doi.org/10.1126/science.aei8355",
-      "journal": "Science",
-      "authors": [
-        "Xudong Wang",
-        "Byung-Wook Kang",
-        "Chanwoong Park",
-        "Diancheng Chen",
-        "Zhiwei Fang"
-      ],
-      "abstract": "The realization of solid-state batteries has been impeded by the lack of solid electrolytes with high ionic conductivity, electrochemical stability, mechanical malleability, and cost-effectiveness. In this study, we report a crystalline lithium bond-mediated metal-organic framework electrolyte that meets these requirements, achieved through the exploration beyond the conventional superconcentrated regime. Although the layered-type pristine crystal shows limited ion transport, we unlocked fast conduction by means of engineering local disorder, guided by ab initio calculations. The resulting disordered electrolyte exhibits a wide electrochemical window of 0 to 5.1 volts, supports stable lithium plating and stripping for more than 3000 hours, and inherits melt-infiltration capability, allowing intimate contact with electrodes. Li||LiCoO2 solid-state cells made with this electrolyte retain ~80% capacity after 5900 cycles at a cutoff voltage of 4.6 volts under 0.8 megapascal.",
-      "open_access": false,
-      "categories": [
-        "other"
-      ],
-      "relevance": "high",
-      "search_text": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries Science Xudong Wang Byung-Wook Kang Chanwoong Park Diancheng Chen Zhiwei Fang The realization of solid-state batteries has been impeded by the lack of solid electrolytes with high ionic conductivity, electrochemical stability, mechanical malleability, and cost-effectiveness. In this study, we report a crystalline lithium bond-mediated metal-organic framework electrolyte that meets these requirements, achieved through the exploration beyond the conventional superconcentrated regime. Although the layered-type pristine crystal shows limited ion transport, we unlocked fast conduction by means of engineering local disorder, guided by ab initio calculations. The resulting disordered electrolyte exhibits a wide electrochemical window of 0 to 5.1 volts, supports stable lithium plating and stripping for more than 3000 hours, and inherits melt-infiltration capability, allowing intimate contact with electrodes. Li||LiCoO2 solid-state cells made with this electrolyte retain ~80% capacity after 5900 cycles at a cutoff voltage of 4.6 volts under 0.8 megapascal."
-    },
-    {
       "id": "https://openalex.org/W7242106153",
       "title": "Electronic Spatial Confinement Stabilizing Lithium Metal Interfaces in Low‐Pressure Sulfide‐Based Solid‐State Batteries",
       "date": "2026-12-02",
@@ -369,32 +462,6 @@
       ],
       "relevance": "high",
       "search_text": "Electronic Spatial Confinement Stabilizing Lithium Metal Interfaces in Low‐Pressure Sulfide‐Based Solid‐State Batteries Advanced Materials Zhenqi Song Xin Pu Shen Yanjiao Ma Ke Wang Chiyu Zhang Employing lithium metal anodes in sulfide solid-state batteries under low pressure requires overcoming interfacial electron delocalization, charge-transport mismatch, and electro-chemo-mechanical incompatibility with sulfide solid electrolytes, collectively driving parasitic reactions and dendritic growth. Here, we propose an electronic spatial confinement strategy that regulates interfacial electrochemistry through reconstruction of carbon conjugation networks and electron-withdrawing functionalities. The resulting carbonaceous interlayer localizes electrons while preserving rapid Li+ transport, enabling decoupled ion/electron transport, homogeneous Li deposition, and a stable lithiated phase. Simultaneously, structural disorder generates a compliant framework that improves interfacial contact and accommodates stress fluctuations. Together, these effects enhance electro-chemo-mechanical compatibility and reduce dependence on external pressure. As a result, symmetric cells operate for over 2500 h at 2 mA cm-2. Under a low pressure (∼1.5 MPa) and high cathode loading, LiCoO2-based solid-state lithium metal batteries maintain ∼150 mAh g-1 with ∼100% capacity retention over 800 cycles, outperforming previously reported systems. These findings establish electronic spatial confinement as a general design principle for stabilizing lithium metal interfaces and enabling practical low-pressure solid-state batteries."
-    },
-    {
-      "id": "https://openalex.org/W7242095655",
-      "title": "Lattice‐Oxygen‐Regulated Dual‐Conductive Coating Layer for 4.5 V Ni‐Rich Cathodes toward Sulfide‐Based All‐Solid‐State Batteries",
-      "date": "2026-12-02",
-      "type": "article",
-      "doi": "https://doi.org/10.1002/smll.76983",
-      "url": "https://doi.org/10.1002/smll.76983",
-      "journal": "Small",
-      "authors": [
-        "Ruojian Ma",
-        "Ruyi Fang",
-        "Zhen Xiao",
-        "Yaning Liu",
-        "Tianqi Yang"
-      ],
-      "abstract": "High-voltage Ni-rich layered oxide cathode (LiNi0.8Co0.1Mn0.1O2, NCM811) promises high energy density in sulfide-based all-solid-state lithium batteries (ASSLBs), whereas the practical longevity remains limited by the reactive-oxygen-induced cathodic interface failure. Herein, we propose an interfacial oxygen regulation strategy: harnessing oxygen vacancy (VÖ)-rich indium tin oxide (ITO) to reorganize the NCM811 surface (NCM811@ITO). In this regard, an ITO-derived coating layer with high Li+/e- dual-conductivity is in situ transformed on NCM811 particles via scalable mechanofusion to facilitate interfacial charge transport. More importantly, this VÖ-rich ITO-derived layer not only downshifts the O 2p band centre to thermodynamically restrain the lattice oxygen activation, but also potentially interacts with reactive oxygen species through oxygen vacancies, thereby mitigating oxygen-related interfacial degradation during high-voltage operation. By virtue of this rationally designed lattice-oxygen-regulated dual-conductive coating layer, the 4.5 V-class NCM811@ITO cathode delivers 604 Wh kg- 1 in the carbon-free ASSLBs and retains 90% of initial capacity after 1000 cycles at 60°C with no additional externally applied stack pressure. This work deliberately modulates interfacial oxygen activity with electronically conductive materials, providing a novel strategy for unlocking durable, high-energy-density ASSLBs.",
-      "open_access": false,
-      "categories": [
-        "sulfide",
-        "cathode",
-        "interface",
-        "process"
-      ],
-      "relevance": "high",
-      "search_text": "Lattice‐Oxygen‐Regulated Dual‐Conductive Coating Layer for 4.5 V Ni‐Rich Cathodes toward Sulfide‐Based All‐Solid‐State Batteries Small Ruojian Ma Ruyi Fang Zhen Xiao Yaning Liu Tianqi Yang High-voltage Ni-rich layered oxide cathode (LiNi0.8Co0.1Mn0.1O2, NCM811) promises high energy density in sulfide-based all-solid-state lithium batteries (ASSLBs), whereas the practical longevity remains limited by the reactive-oxygen-induced cathodic interface failure. Herein, we propose an interfacial oxygen regulation strategy: harnessing oxygen vacancy (VÖ)-rich indium tin oxide (ITO) to reorganize the NCM811 surface (NCM811@ITO). In this regard, an ITO-derived coating layer with high Li+/e- dual-conductivity is in situ transformed on NCM811 particles via scalable mechanofusion to facilitate interfacial charge transport. More importantly, this VÖ-rich ITO-derived layer not only downshifts the O 2p band centre to thermodynamically restrain the lattice oxygen activation, but also potentially interacts with reactive oxygen species through oxygen vacancies, thereby mitigating oxygen-related interfacial degradation during high-voltage operation. By virtue of this rationally designed lattice-oxygen-regulated dual-conductive coating layer, the 4.5 V-class NCM811@ITO cathode delivers 604 Wh kg- 1 in the carbon-free ASSLBs and retains 90% of initial capacity after 1000 cycles at 60°C with no additional externally applied stack pressure. This work deliberately modulates interfacial oxygen activity with electronically conductive materials, providing a novel strategy for unlocking durable, high-energy-density ASSLBs."
     },
     {
       "id": "https://openalex.org/W7241966004",
@@ -772,52 +839,6 @@
       ],
       "relevance": "high",
       "search_text": "Modulating Electronic Structure of Li 10.2 SnP 1.9 In 0.1 S 12 Electrolyte via Partial In 3+ Substitution Enables Long Cycling All‐Solid‐State Batteries Advanced Functional Materials Dongxu Liu Deli Li Ranlin Dong Heng Zhou Changqing Min Li 10 SnP 2 S 12 (LSPS) has attracted increasing interest as a low‐cost, Ge‐free sulfide solid electrolyte for all‐solid‐state batteries (ASSBs). However, its application remains limited due to poor compatibility with Li metal and interfacial degradation. Structural characterization and theoretical calculations confirm that partial substitution of P 5+ by In 3+ in LSPS regulates local electronic structure. The substitution increases local electron density around sulfur anions in the framework of Li 10.2 SnP 1.9 In 0.1 S 12 (LSPS‐In), reduces electron transfer from Li metal to the electrolyte, and contributes to mitigating interfacial decomposition. The Li + conduction activation energy decreases from 0.242 to 0.227 eV, and the ionic conductivity reaches 4.06 × 10 −3 S cm −1. Li/LSPS‐In/Li symmetric cells cycle stably for over 1100 h, with reduced formation of interfacial reduction products. B 2 O 3 ‐coated LiNi 0.83 Co 0.11 Mn 0.06 O 2 (NCM83@B 2 O 3)/LSPS‐In/Li‐In ASSBs deliver an initial discharge capacity of 200.4 mAh g −1 at 0.1 C and achieve 95.2% capacity retention (129.6 mAh g −1) after 2000 cycles at 5 C. Moreover, all‐solid‐state lithium metal batteries employing NCM83@B 2 O 3 as cathode and LSPS‐In as electrolyte sustain 500 cycles at 0.5 C with 75.4% capacity retention (133.32 mAh g −1). This study demonstrates that local electronic structure regulation via partial In 3+ substitution improves reductive stability of LSPS, providing an effective strategy for LSPS‐based ASSBs with long‐cycling performance."
-    },
-    {
-      "id": "https://openalex.org/W7228874779",
-      "title": "Electrostatically Engineered Soft Interphases Enable Fast Ion Transport in High‐Loading Solid‐State Cathodes",
-      "date": "2026-11-13",
-      "type": "article",
-      "doi": "https://doi.org/10.1002/adfm.79619",
-      "url": "https://doi.org/10.1002/adfm.79619",
-      "journal": "Advanced Functional Materials",
-      "authors": [
-        "Guangzeng Cheng",
-        "Jing Zhuo Shi",
-        "Jingwei Chen",
-        "Weiqian Tian",
-        "Yue Zhu"
-      ],
-      "abstract": "High‐energy density solid‐state batteries are constrained by sluggish ion transport in thick composite cathodes, where increasing active material loading amplifies ionic transport limitations. Incorporating fast ion conductors into cathode architectures offers a promising approach to accelerate lithium‐ion diffusion. However, severe interparticle ionic resistance between conductor particles remains a major obstacle to achieving practical high mass loadings. Here, we propose a soft interface strategy based on the electrostatic self‐assembly of carboxymethyl chitosan onto Li 0.33 La 0.56 TiO 3 nanoparticles to construct a compliant ion‐conducting interfacial layer. This interfacial architecture simultaneously strengthens interparticle contact, and establishes continuous ion transport pathways, thereby effectively overcoming the ion transport bottlenecks that limit high‐loading cathodes. The LiNi 0.6 Co 0.2 Mn 0.2 O 2 composite cathodes (20 mg cm −2) deliver an areal capacity of 2.2 mAh cm −2 at 2 C (7.2 Ma cm −2) at room temperature, and the strategy is successfully extended to lean lithium and anode‐free solid‐state batteries. This work establishes a soft interface design strategy for overcoming interfacial ion transport limitations and provides an effective route toward practical high‐energy density and fast‐charging solid‐state batteries.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Electrostatically Engineered Soft Interphases Enable Fast Ion Transport in High‐Loading Solid‐State Cathodes Advanced Functional Materials Guangzeng Cheng Jing Zhuo Shi Jingwei Chen Weiqian Tian Yue Zhu High‐energy density solid‐state batteries are constrained by sluggish ion transport in thick composite cathodes, where increasing active material loading amplifies ionic transport limitations. Incorporating fast ion conductors into cathode architectures offers a promising approach to accelerate lithium‐ion diffusion. However, severe interparticle ionic resistance between conductor particles remains a major obstacle to achieving practical high mass loadings. Here, we propose a soft interface strategy based on the electrostatic self‐assembly of carboxymethyl chitosan onto Li 0.33 La 0.56 TiO 3 nanoparticles to construct a compliant ion‐conducting interfacial layer. This interfacial architecture simultaneously strengthens interparticle contact, and establishes continuous ion transport pathways, thereby effectively overcoming the ion transport bottlenecks that limit high‐loading cathodes. The LiNi 0.6 Co 0.2 Mn 0.2 O 2 composite cathodes (20 mg cm −2) deliver an areal capacity of 2.2 mAh cm −2 at 2 C (7.2 Ma cm −2) at room temperature, and the strategy is successfully extended to lean lithium and anode‐free solid‐state batteries. This work establishes a soft interface design strategy for overcoming interfacial ion transport limitations and provides an effective route toward practical high‐energy density and fast‐charging solid‐state batteries."
-    },
-    {
-      "id": "https://openalex.org/W4415768892",
-      "title": "Assessing the Safety of Solid-State Technologies: What Can We Learn from a Coin Cell",
-      "date": "2026-11-11",
-      "type": "article",
-      "doi": "https://doi.org/10.1021/acsaem.6c02064",
-      "url": "https://doi.org/10.1021/acsaem.6c02064",
-      "journal": "ACS Applied Energy Materials",
-      "authors": [
-        "Massimo Emiliano D’Elia",
-        "Paul Chassagne",
-        "Thomas Grossetete",
-        "Ander Orue",
-        "Pedro López‐Aranguren"
-      ],
-      "abstract": "All-solid-state lithium batteries equipped with lithium metal anodes offer a promising energy density potential critical for next-generation electric vehicles. Despite notable advancements in the performance of these emerging battery technologies, safety assessment remains a major challenge due to the lack of effective diagnostic techniques. This original study introduces a recently developed experimental setup designed to trigger thermal runaway in cells with very low capacity (10 mA h). A UV–Vis spectrometer is employed to analyze the light emitted by the flame, enabling the determination of flame temperature and the emission peaks of elements involved in the reaction. By comparing garnet-type and sulfide-based electrolytes, this work provides valuable insights into the reaction pathways leading to thermal runaway in both solid-state battery technologies and contributes to a comparative evaluation of their mutual safety potential.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Assessing the Safety of Solid-State Technologies: What Can We Learn from a Coin Cell ACS Applied Energy Materials Massimo Emiliano D’Elia Paul Chassagne Thomas Grossetete Ander Orue Pedro López‐Aranguren All-solid-state lithium batteries equipped with lithium metal anodes offer a promising energy density potential critical for next-generation electric vehicles. Despite notable advancements in the performance of these emerging battery technologies, safety assessment remains a major challenge due to the lack of effective diagnostic techniques. This original study introduces a recently developed experimental setup designed to trigger thermal runaway in cells with very low capacity (10 mA h). A UV–Vis spectrometer is employed to analyze the light emitted by the flame, enabling the determination of flame temperature and the emission peaks of elements involved in the reaction. By comparing garnet-type and sulfide-based electrolytes, this work provides valuable insights into the reaction pathways leading to thermal runaway in both solid-state battery technologies and contributes to a comparative evaluation of their mutual safety potential."
     }
   ]
 }
