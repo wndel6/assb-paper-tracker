@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20 22:39 UTC",
+  "updated_at": "2026-12-21 22:32 UTC",
   "source": "OpenAlex",
-  "count": 39,
+  "count": 37,
   "papers": [
     {
       "id": "https://openalex.org/W7252894476",
@@ -522,29 +522,6 @@
       "search_text": "Enabling Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12 Reference Electrodes for Solid‐State Battery Applications by Tetrahydrofuran‐Based Slurry Coating Advanced Materials Interfaces Mervyn Soans Christoffer Karlsson Michael Schöll Maider Zarrabeitia Jianneng Liang Three‐electrode (3E) cell configurations aided by reference electrodes (REs) play a vital role in assessing the individual positive and negative electrode contribution to the overall cell performance by enabling the deconvolution of their respective potential profiles and electrochemical impedance spectroscopy (EIS) contributions. Two‐phase mixtures based on Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12, are good candidates to serve as RE materials for lithium battery applications, since they possess a flat potential plateau at ∼1.55–1.57 vs. Li + /Li. The miniaturization of these materials, however, requires careful consideration, particularly when slurry coatings of the two‐phase mixture in intermediate lithiation states are applied onto metal substrates such as a wire or a mesh. In this work, we identified and resolved the issue of slurry gelation observed during the preparation of the slurry containing partially lithiated Li 4 Ti 5 O 12 while using polyvinylidene fluoride (PVDF) as binder with N ‐methyl‐2‐pyrrolidone (NMP) as solvent. We propose an alternative binder‐solvent combination, namely poly(isobutylene) in tetrahydrofuran (THF), which prevents gelation and enables improved slurry handling. The RE material was further characterized using physicochemical and electrochemical techniques. In addition, the miniaturized RE was also implemented in a 3E all‐solid‐state cell to evaluate the contributions of individual electrodes."
     },
     {
-      "id": "https://openalex.org/W7248820651",
-      "title": "POSS Nanocage‐Crosslinked Gel Polymer Electrolyte for High‐Temperature Lithium Metal Batteries",
-      "date": "2026-12-07",
-      "type": "article",
-      "doi": "https://doi.org/10.1002/smtd.71288",
-      "url": "https://doi.org/10.1002/smtd.71288",
-      "journal": "Small Methods",
-      "authors": [
-        "Hang Zhou",
-        "Yang Zheng",
-        "Yulei Zhang",
-        "Jinhu Wang",
-        "Yuhan Zhang"
-      ],
-      "abstract": "High-temperature operation of solid-state polymer-electrolyte batteries remains severely hindered by uncontrolled interfacial degradation. Herein, we report a gel polymer electrolyte (ANAPOSS 25%) synthesized via in situ copolymerization of acrylonitrile with acryloxy-functionalized polyhedral oligomeric silsesquioxane (APOSS). The APOSS nanocages engage in strong binding with FSI- anions, effectively restricting anion mobility and promoting lithium-ion dissociation; this synergistic effect concurrently enhances ionic conductivity and lithium-ion transference number. Notably, the nanocages direct the in-situ formation of a lithium-silicate-rich solid electrolyte interphase that is uniformly distributed across the entire interfacial depth. Such an interphase architecture imparts outstanding thermal resilience, enabling Li||LiFePO4 cells to retain 65% of the initial capacity after 1000 cycles at 0.5 C at 60 °C and 88.5% over 100 cycles at 90 °C. The practical viability of this electrolyte is further evidenced in high-energy NCM622 pouch cells, which withstand rigorous nail-penetration testing without thermal runaway. These findings demonstrate the viability of this electrolyte design across multiple cathode chemistries and extreme operating conditions, providing a rational strategy for safe and durable solid‑state batteries.",
-      "open_access": false,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "POSS Nanocage‐Crosslinked Gel Polymer Electrolyte for High‐Temperature Lithium Metal Batteries Small Methods Hang Zhou Yang Zheng Yulei Zhang Jinhu Wang Yuhan Zhang High-temperature operation of solid-state polymer-electrolyte batteries remains severely hindered by uncontrolled interfacial degradation. Herein, we report a gel polymer electrolyte (ANAPOSS 25%) synthesized via in situ copolymerization of acrylonitrile with acryloxy-functionalized polyhedral oligomeric silsesquioxane (APOSS). The APOSS nanocages engage in strong binding with FSI- anions, effectively restricting anion mobility and promoting lithium-ion dissociation; this synergistic effect concurrently enhances ionic conductivity and lithium-ion transference number. Notably, the nanocages direct the in-situ formation of a lithium-silicate-rich solid electrolyte interphase that is uniformly distributed across the entire interfacial depth. Such an interphase architecture imparts outstanding thermal resilience, enabling Li||LiFePO4 cells to retain 65% of the initial capacity after 1000 cycles at 0.5 C at 60 °C and 88.5% over 100 cycles at 90 °C. The practical viability of this electrolyte is further evidenced in high-energy NCM622 pouch cells, which withstand rigorous nail-penetration testing without thermal runaway. These findings demonstrate the viability of this electrolyte design across multiple cathode chemistries and extreme operating conditions, providing a rational strategy for safe and durable solid‑state batteries."
-    },
-    {
       "id": "https://openalex.org/W7242567191",
       "title": "Anode‐Free Solid‐State Lithium Battery: Interfacial Failure and Countermeasures",
       "date": "2026-12-04",
@@ -820,13 +797,15 @@
         "Dominic Spencer-Jolly",
         "Xiangwen Gao"
       ],
-      "abstract": "Interfacial void formation during discharge limits the practical performance of lithium metal solid-state batteries. Here we show that introducing an egg-box topography at the Li/Li 6 PS 5 Cl interface increases the discharge current at which voiding commences tenfold, from 0.2 to 2 mA cm −2 at 2 MPa and 30 °C. The contoured interface also sustains pulsed currents up to 3 mA cm −2 at 30 °C and 8 mA cm −2 at 60 °C without cell failure. Under these conditions, it does not completely eliminate void formation but suppresses void growth and associated voltage polarization. Consequently, it sustains discharge profiles derived from the Worldwide Harmonized Light Vehicles Test Procedure, representing realistic electric vehicle driving demands, whereas non-contoured interfaces fail rapidly. A full cell with a thin contoured solid electrolyte retains this advantage over its non-contoured counterpart. Contouring the Li/solid electrolyte interface is therefore an effective strategy for enabling practically relevant discharge rates in solid-state batteries.",
+      "abstract": "Interfacial void formation during discharge limits the practical performance of lithium metal solid-state batteries. Here we show that introducing an egg-box topography at the Li/Li6PS5Cl interface increases the discharge current at which voiding commences tenfold, from 0.2 to 2 mA cm-2 at 2 MPa and 30 °C. The contoured interface also sustains pulsed currents up to 3 mA cm-2 at 30 °C and 8 mA cm-2 at 60 °C without cell failure. Under these conditions, it does not completely eliminate void formation but suppresses void growth and associated voltage polarization. Consequently, it sustains discharge profiles derived from the Worldwide Harmonized Light Vehicles Test Procedure, representing realistic electric vehicle driving demands, whereas non-contoured interfaces fail rapidly. A full cell with a thin contoured solid electrolyte retains this advantage over its non-contoured counterpart. Contouring the Li/solid electrolyte interface is therefore an effective strategy for enabling practically relevant discharge rates in solid-state batteries.",
       "open_access": true,
       "categories": [
-        "other"
+        "sulfide",
+        "interface",
+        "anode"
       ],
       "relevance": "high",
-      "search_text": "Contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries Nature Energy S Y Zhang Bingkun Hu Dominic L. R. Melvin Dominic Spencer-Jolly Xiangwen Gao Interfacial void formation during discharge limits the practical performance of lithium metal solid-state batteries. Here we show that introducing an egg-box topography at the Li/Li 6 PS 5 Cl interface increases the discharge current at which voiding commences tenfold, from 0.2 to 2 mA cm −2 at 2 MPa and 30 °C. The contoured interface also sustains pulsed currents up to 3 mA cm −2 at 30 °C and 8 mA cm −2 at 60 °C without cell failure. Under these conditions, it does not completely eliminate void formation but suppresses void growth and associated voltage polarization. Consequently, it sustains discharge profiles derived from the Worldwide Harmonized Light Vehicles Test Procedure, representing realistic electric vehicle driving demands, whereas non-contoured interfaces fail rapidly. A full cell with a thin contoured solid electrolyte retains this advantage over its non-contoured counterpart. Contouring the Li/solid electrolyte interface is therefore an effective strategy for enabling practically relevant discharge rates in solid-state batteries."
+      "search_text": "Contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries Nature Energy S Y Zhang Bingkun Hu Dominic L. R. Melvin Dominic Spencer-Jolly Xiangwen Gao Interfacial void formation during discharge limits the practical performance of lithium metal solid-state batteries. Here we show that introducing an egg-box topography at the Li/Li6PS5Cl interface increases the discharge current at which voiding commences tenfold, from 0.2 to 2 mA cm-2 at 2 MPa and 30 °C. The contoured interface also sustains pulsed currents up to 3 mA cm-2 at 30 °C and 8 mA cm-2 at 60 °C without cell failure. Under these conditions, it does not completely eliminate void formation but suppresses void growth and associated voltage polarization. Consequently, it sustains discharge profiles derived from the Worldwide Harmonized Light Vehicles Test Procedure, representing realistic electric vehicle driving demands, whereas non-contoured interfaces fail rapidly. A full cell with a thin contoured solid electrolyte retains this advantage over its non-contoured counterpart. Contouring the Li/solid electrolyte interface is therefore an effective strategy for enabling practically relevant discharge rates in solid-state batteries."
     },
     {
       "id": "https://openalex.org/W7213603752",
@@ -873,31 +852,6 @@
       ],
       "relevance": "screened",
       "search_text": "Low-temperature operation of Ag—C based anodeless all-solid-state pouch cells Nature Communications Hwiho Kim Sebastian Kunze Kyungho Yoon Sooseong Hwang Yujeong Hwang Anodeless all-solid-state batteries with Ag-C interlayers offer high energy density and long cycle life, yet their operation in cold environments remains limited by poorly understood failure mechanisms. Using operando X-ray absorption spectroscopy, cryogenic-cross-section electron microscopy, and X-ray diffraction, we discover that Li-Ag alloying dynamics are highly temperature-dependent: rapid at 45 °C but kinetically suppressed at 5 °C. At low temperatures, suppressed alloying leads to sluggish lithium transport, internal lithium extrusion, interlayer delamination, and rapid capacity decay. We demonstrate that a brief initial charge at 45 °C permanently activates the interlayer via Li-Ag alloy formation, enabling efficient Li transport even at 5 °C. Full pouch cells following this activation protocol retain 87% of their initial capacity after 250 completed cycles following one formation cycle at 5 °C. After 250 cycles at 5 °C, AAP-treated cells delivered approximately three times the discharge capacity of cells cycled with the fixed-temperature protocol. Such in situ electrochemical alloy activation offers a practical and scalable approach to extend anodeless all-solid-state battery performance to sub-ambient temperatures without material redesign."
-    },
-    {
-      "id": "https://openalex.org/W7236403431",
-      "title": "Interfacially Compliant Li+-Ion Conductive Polymer Layer for Stabilizing Composite Cathode in Sulfide-Based All-Solid-State Batteries",
-      "date": "2026-11-18",
-      "type": "article",
-      "doi": "https://doi.org/10.1021/acsami.6c16971",
-      "url": "https://doi.org/10.1021/acsami.6c16971",
-      "journal": "ACS Applied Materials & Interfaces",
-      "authors": [
-        "Young-Jun Lee",
-        "Won-Jae Song",
-        "Se-Yeon Kim",
-        "Seung‐Bo Hong",
-        "Ji-Wan Kim"
-      ],
-      "abstract": "Sulfide-based all-solid-state lithium batteries (ASSLBs) are promising next-generation energy storage systems owing to their high energy density and enhanced safety. However, their practical implementation is hindered by sluggish Li+ transport and oxidative degradation of sulfide solid electrolytes within the composite cathode, which progressively increase interfacial resistance during cycling. Here, we introduce an interfacially compliant and Li+-ion conductive polymer layer (ICPL), composed of poly(1,4-butylene adipate) (PBA) and lithium difluoro(oxalato)borate (LiDFOB), to simultaneously facilitate Li+ transport and stabilize the LiNi0.90Co0.05Mn0.05O2(NCM90)/Li6PS5Cl interface. The PBA matrix promotes the dissociation of LiDFOB while maintaining a viscous, amorphous state, thereby establishing intimate and conformal contact with Li6PS5Cl. Within the ICPL, the mobile Li+ provides additional ion-conduction pathways within the composite cathode, whereas DFOB- preferentially contributes to the formation of a robust B-rich interphase that mitigates the oxidative decomposition of Li6PS5Cl. This synergistic regulation of interfacial chemistry and Li+ transport suppresses impedance growth and enables stable cycling of ASSLBs employing NCM90 composite cathodes at 0.33 C. These findings demonstrate that coupling interfacial compliance with salt-mediated ion conduction and interphase chemistry provides an effective materials-design strategy for stabilizing high-energy sulfide-based ASSLBs.",
-      "open_access": false,
-      "categories": [
-        "sulfide",
-        "cathode",
-        "interface"
-      ],
-      "relevance": "high",
-      "search_text": "Interfacially Compliant Li+-Ion Conductive Polymer Layer for Stabilizing Composite Cathode in Sulfide-Based All-Solid-State Batteries ACS Applied Materials & Interfaces Young-Jun Lee Won-Jae Song Se-Yeon Kim Seung‐Bo Hong Ji-Wan Kim Sulfide-based all-solid-state lithium batteries (ASSLBs) are promising next-generation energy storage systems owing to their high energy density and enhanced safety. However, their practical implementation is hindered by sluggish Li+ transport and oxidative degradation of sulfide solid electrolytes within the composite cathode, which progressively increase interfacial resistance during cycling. Here, we introduce an interfacially compliant and Li+-ion conductive polymer layer (ICPL), composed of poly(1,4-butylene adipate) (PBA) and lithium difluoro(oxalato)borate (LiDFOB), to simultaneously facilitate Li+ transport and stabilize the LiNi0.90Co0.05Mn0.05O2(NCM90)/Li6PS5Cl interface. The PBA matrix promotes the dissociation of LiDFOB while maintaining a viscous, amorphous state, thereby establishing intimate and conformal contact with Li6PS5Cl. Within the ICPL, the mobile Li+ provides additional ion-conduction pathways within the composite cathode, whereas DFOB- preferentially contributes to the formation of a robust B-rich interphase that mitigates the oxidative decomposition of Li6PS5Cl. This synergistic regulation of interfacial chemistry and Li+ transport suppresses impedance growth and enables stable cycling of ASSLBs employing NCM90 composite cathodes at 0.33 C. These findings demonstrate that coupling interfacial compliance with salt-mediated ion conduction and interphase chemistry provides an effective materials-design strategy for stabilizing high-energy sulfide-based ASSLBs."
     }
   ]
 }
