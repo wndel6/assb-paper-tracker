@@ -1,8 +1,30 @@
 {
-  "updated_at": "2026-12-22 22:33 UTC",
+  "updated_at": "2026-12-23 22:33 UTC",
   "source": "OpenAlex",
-  "count": 41,
+  "count": 45,
   "papers": [
+    {
+      "id": "https://openalex.org/W7225802194",
+      "title": "Symmetry Breaking in Argyrodite-Type Li6PS5X Solid Electrolytes and Its Implications for Thermodynamic Modeling",
+      "date": "2026-12-22",
+      "type": "article",
+      "doi": "https://doi.org/10.1021/acsmaterialsau.6c00256",
+      "url": "https://doi.org/10.1021/acsmaterialsau.6c00256",
+      "journal": "ACS Materials Au",
+      "authors": [
+        "Zhong-Lun Li",
+        "Liang‐Ting Wu",
+        "Bing‐Joe Hwang",
+        "Jyh‐Chiang Jiang"
+      ],
+      "abstract": "Argyrodite Li6PS5X (LPSX; X = Cl, Br, and I) solid electrolytes are highly promising for all-solid-state lithium batteries. While defect engineering in these materials is commonly investigated via computational methods, symmetric crystal structures are typically selected as representative models without critically assessing their suitability as thermodynamic references. Here, density functional theory calculations combined with machine-learning-accelerated phonon analyses are employed to examine structural symmetry breaking in the LPSX series and its consequences for thermodynamic modeling. Structural relaxation lowers the energy of all three argyrodites, yielding a maximum energy reduction of 0.91 eV f.u.−1 for LPSC. Phonon calculations confirm that these distorted LPSX (d-LPSX) configurations represent local energy minima, with the distortion-induced energy reduction originating primarily from the formation of additional Li−X interactions. Importantly, replacing the symmetric LPSC (s-LPSC) reference with the relaxed d-LPSC qualitatively alters the predicted energetics in two representative cases: In/O co-doping and S/O compositional mixing. Furthermore, utilizing d-LPSX as the energetic reference substantially alters the convex hull energetics in the constructed quaternary phase diagrams. These results demonstrate that selecting the structural reference is a critical prerequisite for the reliable first-principles prediction of defect, compositional, and phase stability in argyrodite solid electrolytes.",
+      "open_access": true,
+      "categories": [
+        "sulfide"
+      ],
+      "relevance": "screened",
+      "search_text": "Symmetry Breaking in Argyrodite-Type Li6PS5X Solid Electrolytes and Its Implications for Thermodynamic Modeling ACS Materials Au Zhong-Lun Li Liang‐Ting Wu Bing‐Joe Hwang Jyh‐Chiang Jiang Argyrodite Li6PS5X (LPSX; X = Cl, Br, and I) solid electrolytes are highly promising for all-solid-state lithium batteries. While defect engineering in these materials is commonly investigated via computational methods, symmetric crystal structures are typically selected as representative models without critically assessing their suitability as thermodynamic references. Here, density functional theory calculations combined with machine-learning-accelerated phonon analyses are employed to examine structural symmetry breaking in the LPSX series and its consequences for thermodynamic modeling. Structural relaxation lowers the energy of all three argyrodites, yielding a maximum energy reduction of 0.91 eV f.u.−1 for LPSC. Phonon calculations confirm that these distorted LPSX (d-LPSX) configurations represent local energy minima, with the distortion-induced energy reduction originating primarily from the formation of additional Li−X interactions. Importantly, replacing the symmetric LPSC (s-LPSC) reference with the relaxed d-LPSC qualitatively alters the predicted energetics in two representative cases: In/O co-doping and S/O compositional mixing. Furthermore, utilizing d-LPSX as the energetic reference substantially alters the convex hull energetics in the constructed quaternary phase diagrams. These results demonstrate that selecting the structural reference is a critical prerequisite for the reliable first-principles prediction of defect, compositional, and phase stability in argyrodite solid electrolytes."
+    },
     {
       "id": "https://openalex.org/W7253852326",
       "title": "Synergistic Engineering of Rare-Earth Doping and Pulsed Electric Current Enables Perovskite-Type Oxide Electrolytes to Achieve Interface-Stable Lithium Batteries",
@@ -25,6 +47,76 @@
       ],
       "relevance": "screened",
       "search_text": "Synergistic Engineering of Rare-Earth Doping and Pulsed Electric Current Enables Perovskite-Type Oxide Electrolytes to Achieve Interface-Stable Lithium Batteries ACS Sustainable Chemistry & Engineering Wenwen Yu Danyang Liu Muyuan Zhang Aoxue Yuan Jingang Qi Poor ionic conductivity and interfacial incompatibility with lithium metal limit the practical application of perovskite-type Li3xLa2/3−xTiO3 (LLTO) solid electrolytes. Herein, the rare-earth element Gd was utilized to investigate its effect on the structure and properties of LLTO. The optimized LLTO-0.05Gd sample exhibits an ionic conductivity of 2.46 × 10−4 S cm−1. Furthermore, highly electronegative Gd3+ promotes vacancy formation, enabling the lithium symmetric cell to cycle stably for over 7000 h at 0.5 mA cm−2. Density functional theory calculations reveal the mechanism of Gd doping in reducing the formation energies of oxygen and lithium vacancies, as well as its suppressing effect on interfacial electron transport. Meanwhile, pulsed-electric-current rapid heat treatment was introduced to further enhance the overall electrochemical performance of the electrolyte. To verify the practicality of the modified electrolyte, a composite electrolyte (CPE) was prepared for performance testing in full batteries. The LiFePO4||CPE||Li cell maintains an 81.2% capacity retention rate after 500 cycles at 0.5 C, while the cell employing LiNi0.8Co0.1Mn0.1O2 delivers an 81.76% capacity utilization rate at 1 C (vs 0.1 C). The full cells demonstrated excellent high-rate performance and long-term cycling stability, confirming the application potential of the CPE in all-solid-state batteries."
+    },
+    {
+      "id": "https://openalex.org/W7254009213",
+      "title": "Molecular Bridging Enabled Interfacial Reconstruction for High‐Performance Composite Solid Electrolytes",
+      "date": "2026-12-22",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/smll.77387",
+      "url": "https://doi.org/10.1002/smll.77387",
+      "journal": "Small",
+      "authors": [
+        "Wang Rukai",
+        "Chen Jiajun",
+        "Lulu Tian",
+        "Zhenxin Zhao",
+        "Li Huijun"
+      ],
+      "abstract": "Solid-state batteries hold great promise for next-generation energy storage, yet their practical application is largely hindered by the inherent incompatibility at inorganic/organic interfaces in composite solid electrolytes (CSEs). Here, we report a molecular-bridging strategy to reconstruct the interfacial structure of garnet-type LLZTO by introducing phytic acid (PA) as a multifunctional interfacial modifier. The abundant phosphate groups in PA establish strong coordination interactions with surface metal sites, effectively removing the Li2CO3 contamination layer and enhancing particle dispersion within the polymer matrix. The reconstructed interface regulates local Li+ coordination environments, accelerates interfacial ion migration, and establishes continuous Li+ conduction pathways across inorganic/organic boundaries. Consequently, the optimized P-PAL CSEs achieves an enhanced ionic conductivity of 0.31 mS cm-1 at 25°C with a high Li+ transference number of 0.52. The Li||NCM811 full cell delivers a specific capacity of 135 mAh g-1 even at 5C, demonstrating excellent rate performance. This work provides a conceptually distinct interface engineering paradigm that transforms the passive ceramic/polymer boundary into an active ion-conducting and stress-adaptive interphase, offering new insights into the rational design of high-performance composite solid electrolytes.",
+      "open_access": false,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Molecular Bridging Enabled Interfacial Reconstruction for High‐Performance Composite Solid Electrolytes Small Wang Rukai Chen Jiajun Lulu Tian Zhenxin Zhao Li Huijun Solid-state batteries hold great promise for next-generation energy storage, yet their practical application is largely hindered by the inherent incompatibility at inorganic/organic interfaces in composite solid electrolytes (CSEs). Here, we report a molecular-bridging strategy to reconstruct the interfacial structure of garnet-type LLZTO by introducing phytic acid (PA) as a multifunctional interfacial modifier. The abundant phosphate groups in PA establish strong coordination interactions with surface metal sites, effectively removing the Li2CO3 contamination layer and enhancing particle dispersion within the polymer matrix. The reconstructed interface regulates local Li+ coordination environments, accelerates interfacial ion migration, and establishes continuous Li+ conduction pathways across inorganic/organic boundaries. Consequently, the optimized P-PAL CSEs achieves an enhanced ionic conductivity of 0.31 mS cm-1 at 25°C with a high Li+ transference number of 0.52. The Li||NCM811 full cell delivers a specific capacity of 135 mAh g-1 even at 5C, demonstrating excellent rate performance. This work provides a conceptually distinct interface engineering paradigm that transforms the passive ceramic/polymer boundary into an active ion-conducting and stress-adaptive interphase, offering new insights into the rational design of high-performance composite solid electrolytes."
+    },
+    {
+      "id": "https://openalex.org/W7254013719",
+      "title": "Role of Solid Polymer Electrolyte Matrix in Electrochemical Energy Storage Devices",
+      "date": "2026-12-22",
+      "type": "article",
+      "doi": "https://doi.org/10.1021/acsaenm.6c01179",
+      "url": "https://doi.org/10.1021/acsaenm.6c01179",
+      "journal": "ACS Applied Engineering Materials",
+      "authors": [
+        "Bharath Reddy Alandur Ramesh",
+        "Daewoong Park",
+        "Jisoo Jeong",
+        "Hyunsang Lee",
+        "Jae Young Seok"
+      ],
+      "abstract": "The major objective is to develop multifunctional solid polymer electrolyte membranes (PEM) for high-energy, high-power supercapacitor based on a polysulfide−co−polyoxide (PS−co−PO) co-network, synthesized via UV-assisted thiol−ene click chemistry between the 3-arm “Thioplast” polysulfide and trimethylolpropane ethoxylate triacrylate (TMPETA) polyoxide precursors. Recently, the solid-state lithium−metal batteries based on the above PS−co−PO PEM have been shown to exhibit higher specific capacity beyond the theoretical value of the conventional cathode active materials such as lithium iron phosphate or nickel manganese cobalt oxide (NMC622). This capacity enhancement was attributed to the PS−co−PO PEM, which not only expedites the ion transport but also provides extra reversible faradaic storage capacity through Li+ complexation with the covalently bonded sulfur and oxygen sites. The present work extends this platform from battery operation to electric double-layer capacitor (EDLC) applications–a transition that has remained largely unexplored. PS−co−PO co-network PEMs based on short-chain (Thioplast G4) and long-chain (Thioplast G1) polysulfide architectures are systematically evaluated through plasticizer chemistry, lithium salt content, and chain length of the polysulfides as the primary design variables. Of particular interest is that the present PS−co−PO PEM exhibits efficient ion transport as well as extra ion storage capability, exhibiting stable EDLC supercapacitor behavior. Together, these results position the present PS−co−PO PEM as a versatile solid electrolyte platform bridging lithium−metal solid-state battery and supercapacitor applications.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Role of Solid Polymer Electrolyte Matrix in Electrochemical Energy Storage Devices ACS Applied Engineering Materials Bharath Reddy Alandur Ramesh Daewoong Park Jisoo Jeong Hyunsang Lee Jae Young Seok The major objective is to develop multifunctional solid polymer electrolyte membranes (PEM) for high-energy, high-power supercapacitor based on a polysulfide−co−polyoxide (PS−co−PO) co-network, synthesized via UV-assisted thiol−ene click chemistry between the 3-arm “Thioplast” polysulfide and trimethylolpropane ethoxylate triacrylate (TMPETA) polyoxide precursors. Recently, the solid-state lithium−metal batteries based on the above PS−co−PO PEM have been shown to exhibit higher specific capacity beyond the theoretical value of the conventional cathode active materials such as lithium iron phosphate or nickel manganese cobalt oxide (NMC622). This capacity enhancement was attributed to the PS−co−PO PEM, which not only expedites the ion transport but also provides extra reversible faradaic storage capacity through Li+ complexation with the covalently bonded sulfur and oxygen sites. The present work extends this platform from battery operation to electric double-layer capacitor (EDLC) applications–a transition that has remained largely unexplored. PS−co−PO co-network PEMs based on short-chain (Thioplast G4) and long-chain (Thioplast G1) polysulfide architectures are systematically evaluated through plasticizer chemistry, lithium salt content, and chain length of the polysulfides as the primary design variables. Of particular interest is that the present PS−co−PO PEM exhibits efficient ion transport as well as extra ion storage capability, exhibiting stable EDLC supercapacitor behavior. Together, these results position the present PS−co−PO PEM as a versatile solid electrolyte platform bridging lithium−metal solid-state battery and supercapacitor applications."
+    },
+    {
+      "id": "https://openalex.org/W7253841637",
+      "title": "A dual-functional Si-graphene interfacial architecture enabling stable Li metal interfaces in sulfide-based all-solid-state batteries",
+      "date": "2026-12-21",
+      "type": "article",
+      "doi": "https://doi.org/10.1016/j.ensm.2026.105747",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105747",
+      "journal": "Energy storage materials",
+      "authors": [
+        "Byeong Guk Kim",
+        "So‐Jeong Im",
+        "Young-Oh Kim",
+        "Chul-Ho Lee",
+        "Ji-Hyun Yu"
+      ],
+      "abstract": "",
+      "open_access": false,
+      "categories": [
+        "sulfide",
+        "interface"
+      ],
+      "relevance": "high",
+      "search_text": "A dual-functional Si-graphene interfacial architecture enabling stable Li metal interfaces in sulfide-based all-solid-state batteries Energy storage materials Byeong Guk Kim So‐Jeong Im Young-Oh Kim Chul-Ho Lee Ji-Hyun Yu "
     },
     {
       "id": "https://openalex.org/W7253855592",
@@ -72,6 +164,29 @@
       ],
       "relevance": "high",
       "search_text": "Operando Impedance Reveals Nonequilibrium Interfacial Evolution of Li–In Counter Electrodes during Cathode Evaluation in Sulfide All-Solid-State Batteries ACS Applied Energy Materials Se-Jin Park Soyoung Joo Heon‐Cheol Shin Reliable cathode evaluation in sulfide-based all-solid-state batteries (ASSBs) requires counter electrodes (CEs) that do not introduce additional polarization or capacity bias. Lithium–indium alloy (LIA) is widely used for this purpose, yet how its interfacial resistance evolves during actual half-cell operation remains insufficiently resolved. Here, we investigate the kinetic behavior of LIA CEs using galvanostatic pulse tests, temperature-dependent cycling of NCM811 half-cells, and electrode-resolved static and operando impedance measurements. Compared with lithium metal (LM), LIA exhibits pronounced time-dependent nonlinear polarization during dealloying, which becomes more severe at higher current density and lower temperature. Consistently, two-electrode NCM811 half-cells using LIA show a pronounced apparent capacity loss at 10 °C, whereas the capacity and voltage profile are largely restored upon returning to 30 °C, supporting a reversible CE kinetic limitation rather than irreversible cathode degradation. To identify the origin of this reversible CE limitation, we further examined the interfacial behavior of LIA under static and operando conditions. Static impedance measurements show similar apparent activation energies for LM and LIA and only limited variation in LIA interfacial resistance over the Li-composition range relevant to NCM811 discharge. In contrast, operando impedance reveals a two-stage interfacial evolution during continuous LIA dealloying: Rint initially increases while the LIA CE potential remains nearly unchanged (Stage 1), followed at higher current by a rapid resistance escalation accompanied by a pronounced CE potential rise and premature cut-off (Stage 2). In addition to resolving the dynamic resistance evolution of the LIA CE under operating conditions, the operando impedance response provides electrochemical evidence consistent with a progressive reduction in the effective electrochemically active interface during dealloying. These findings highlight the importance of LIA CE kinetics in reliable cathode evaluation under demanding operating conditions."
+    },
+    {
+      "id": "https://openalex.org/W7253981433",
+      "title": "Polymer Electrolytes for Rechargeable Lithium Batteries: Synthesis, Ion Transport, Properties, Challenges and Emerging Strategies",
+      "date": "2026-12-21",
+      "type": "article",
+      "doi": "https://doi.org/10.17721/fujcv14i2p170-202",
+      "url": "https://doi.org/10.17721/fujcv14i2p170-202",
+      "journal": "French-Ukrainian Journal of Chemistry (Taras Shevchenko National University of Kyiv)",
+      "authors": [
+        "Frank Agyekum",
+        "Daniel Asafori Adu-Boadu",
+        "Yakubu Kamaldeen Zahrrah",
+        "Victor Dominion Osei",
+        "Amos Osei Antwi"
+      ],
+      "abstract": "Polymer electrolytes are promising materials for rechargeable lithium batteries due to their tunable ionic transport, mechanical properties, and electrochemical stability. This review examines solid, gel, and composite polymer electrolytes, focusing on preparation methods, ion-transport mechanisms, physicochemical properties, modification strategies, and limitations. It highlights the trade-offs between ionic conductivity, mechanical integrity, thermal stability, and interfacial compatibility. Gel polymer electrolytes offer attractive near-term potential due to improved ionic transport, while composite polymer electrolytes provide promising opportunities for solid-state batteries. However, no single polymer electrolyte currently demonstrates universal superiority. Future research should prioritize integrated materials design, stable interfaces, and practical battery performance.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Polymer Electrolytes for Rechargeable Lithium Batteries: Synthesis, Ion Transport, Properties, Challenges and Emerging Strategies French-Ukrainian Journal of Chemistry (Taras Shevchenko National University of Kyiv) Frank Agyekum Daniel Asafori Adu-Boadu Yakubu Kamaldeen Zahrrah Victor Dominion Osei Amos Osei Antwi Polymer electrolytes are promising materials for rechargeable lithium batteries due to their tunable ionic transport, mechanical properties, and electrochemical stability. This review examines solid, gel, and composite polymer electrolytes, focusing on preparation methods, ion-transport mechanisms, physicochemical properties, modification strategies, and limitations. It highlights the trade-offs between ionic conductivity, mechanical integrity, thermal stability, and interfacial compatibility. Gel polymer electrolytes offer attractive near-term potential due to improved ionic transport, while composite polymer electrolytes provide promising opportunities for solid-state batteries. However, no single polymer electrolyte currently demonstrates universal superiority. Future research should prioritize integrated materials design, stable interfaces, and practical battery performance."
     },
     {
       "id": "https://openalex.org/W7253870989",
@@ -304,24 +419,23 @@
       "search_text": "PVDF ‐ HFP Polymer Electrolyte Membranes With TCPP Filler Enabling Improved Li‐Ion Transfer Journal of the Chinese Chemical Society Wen‐Yin Ko Han-Chung Hsu Po‐Shun Chuang Kuan‐Jiuh Lin Solid polymer electrolytes (SPEs) have attracted considerable attention owing to their mechanical strength, processability, and electrochemical stability; however, further improvements in their electrochemical performance are essential for their applications as next generation electrolytes. Herein, a SPE comprising poly(vinylidene fluoride‐co‐hexafluoropropylene) (PVDF‐HFP) and LiClO 4 with the addition of tetrakis(4‐carboxyphenyl)porphyrin (TCPP) as the filler is developed. Electrochemical measurement shows that the 5 wt% TCPP PVDF‐HFP/LiClO 4 polymer electrolyte (TCPP‐05) has the best ionic conductivity, approximately 3.00 × 10 −5 S cm −1 at 25°C and 1.41 × 10 −4 S cm −1 at 65°C, which is much higher than those of the bare PVDF‐HFP/LiClO 4 polymer (6.89 × 10 −6 S cm −1 at 25°C and 3.16 × 10 −5 S cm −1 at 65°C for TCPP‐00). In addition, the lithium transference number of the TCPP‐05 polymer electrolyte is measured to be 0.45, which is approximately 3.75 times higher than that of TCPP‐00 (0.12). This work provides a strategy for constructing PVDF‐HFP/LiClO 4 polymer electrolyte with enhanced Li + ‐ion transport through the cooperative effects of TCPP‐derived porphyrin domains and carboxyl‐group‐mediated interfacial interactions, demonstrating their potential for solid‐state lithium‐ion battery applications."
     },
     {
-      "id": "https://openalex.org/W7252575313",
-      "title": "Review of LAGP-family solid-state electrolytes: Design, synthesis, characterization, and electrical properties",
+      "id": "https://openalex.org/W7253012482",
+      "title": "A Review on Solid-State Batteries and Interface Engineering",
       "date": "2026-12-15",
       "type": "article",
-      "doi": "https://doi.org/10.15826/elmattech.2026.5.085",
-      "url": "https://doi.org/10.15826/elmattech.2026.5.085",
-      "journal": "Electrochemical Materials and Technologies",
+      "doi": "https://doi.org/10.6919/icje.202612_12(12).0006",
+      "url": "https://doi.org/10.6919/icje.202612_12(12).0006",
+      "journal": "International Core Journal of Engineering",
       "authors": [
-        "Svetlana V. Pershina",
-        "Nikita D. Popov"
+        "Siqi Pan"
       ],
-      "abstract": "Development of novel technologies and rising demand for power define the growing need for all-solid-state batteries (ASSBs), which possess increased energy density and greater safety. A solid electrolyte, a key element of the battery, defines its properties. This review is dedicated to the Li1.5Al0.5Ge1.5(PO4)3 (LAGP) family of NASICON-type solid electrolytes, noticeable for its important advantages compared to the solid electrolytes of the different types. The materials of this group have high mechanical strength and ionic conductivity at room temperature, wide electrochemical windows. Their excellent chemical stability in air and processability make them scalable. Various approaches to modifying the target properties of LAGP are examined, including the synthesis procedure and chemical design, as well as recent advances. The advantages and disadvantages of various synthesis methods are considered. Effects of different lattice position doping on the crystal structure, ionic conductivity and density of solid electrolytes are explored. Dopant solubility limits and phase compositions of the materials depending on the dopant amount are similarly described. The review concludes with a discussion of the future development of LAGP-based solid electrolytes and suggestions for strategies to improve their functional properties.",
+      "abstract": "In the development process of solid-state batteries, they have a series of advantages that ordinary liquid lithium-ion batteries do not have, including high safety and high energy density, and they can solve a series of problems encountered by traditional batteries, but the interface failure between solid and solid has become a key factor restricting their development. This paper focuses on the interface engineering and material system of solid-state batteries. Firstly, the technical shortcomings and inherent characteristics of the four types of solid electrolytes are compared and analyzed, and the causes of interface failure between solid and solid are analyzed, and the failure modes are classified in a reasonable way. Secondly, the application scope and mechanism of interface engineering strategy are analyzed, and the advantages and disadvantages of the current research are evaluated, and reasonable suggestions are put forward for the development of interface engineering. This paper can provide reference for the optimization of solid-state battery interface and the design of high-performance all-solid-state battery.",
       "open_access": true,
       "categories": [
         "other"
       ],
-      "relevance": "screened",
-      "search_text": "Review of LAGP-family solid-state electrolytes: Design, synthesis, characterization, and electrical properties Electrochemical Materials and Technologies Svetlana V. Pershina Nikita D. Popov Development of novel technologies and rising demand for power define the growing need for all-solid-state batteries (ASSBs), which possess increased energy density and greater safety. A solid electrolyte, a key element of the battery, defines its properties. This review is dedicated to the Li1.5Al0.5Ge1.5(PO4)3 (LAGP) family of NASICON-type solid electrolytes, noticeable for its important advantages compared to the solid electrolytes of the different types. The materials of this group have high mechanical strength and ionic conductivity at room temperature, wide electrochemical windows. Their excellent chemical stability in air and processability make them scalable. Various approaches to modifying the target properties of LAGP are examined, including the synthesis procedure and chemical design, as well as recent advances. The advantages and disadvantages of various synthesis methods are considered. Effects of different lattice position doping on the crystal structure, ionic conductivity and density of solid electrolytes are explored. Dopant solubility limits and phase compositions of the materials depending on the dopant amount are similarly described. The review concludes with a discussion of the future development of LAGP-based solid electrolytes and suggestions for strategies to improve their functional properties."
+      "relevance": "high",
+      "search_text": "A Review on Solid-State Batteries and Interface Engineering International Core Journal of Engineering Siqi Pan In the development process of solid-state batteries, they have a series of advantages that ordinary liquid lithium-ion batteries do not have, including high safety and high energy density, and they can solve a series of problems encountered by traditional batteries, but the interface failure between solid and solid has become a key factor restricting their development. This paper focuses on the interface engineering and material system of solid-state batteries. Firstly, the technical shortcomings and inherent characteristics of the four types of solid electrolytes are compared and analyzed, and the causes of interface failure between solid and solid are analyzed, and the failure modes are classified in a reasonable way. Secondly, the application scope and mechanism of interface engineering strategy are analyzed, and the advantages and disadvantages of the current research are evaluated, and reasonable suggestions are put forward for the development of interface engineering. This paper can provide reference for the optimization of solid-state battery interface and the design of high-performance all-solid-state battery."
     },
     {
       "id": "https://openalex.org/W7252611730",
@@ -347,46 +461,24 @@
       "search_text": "Formation of solid electrolyte | cathode interface by electrophoretic deposition Electrochemical Materials and Technologies Elena G. Kalinina Evgeniya A. Il’ina Efim D. Lyalin Anastasiya V. Tkachuk Nataliya O. Makarova All-solid-state batteries with a lithium anode and a solid electrolyte are classified as next-generation power sources. To achieve high battery energy density values (400 Wh · kg–1), it is necessary to form a solid electrolyte in the form of a film with a thickness of 20–30 μm and ensure low resistance at the solid electrolyte | cathode interface. This study investigates cathode | solid electrolyte half-cells on a metallic current collector, formed by electrophoretic deposition (EPD). Continuous coatings of cathode materials LiFePO4 (LFP) and LiNi1/3Mn1/3Co1/3O2 (NMC) were obtained on various metal substrates. According to XRD data, the phase composition of the deposited cathode materials corresponds to the original; during the EPD process, the morphology of the NMC particles changes, becoming finer. The morphology of the precipitated LFP particles corresponds to the microstructure of the original powder. Two-layer samples consisting of the solid electrolyte based on Li7La3Zr2O12 and the cathode material NMC (or LFP) were obtained by EPD on a metal current collector. The resistance of the prepared samples was measured using the electrochemical impedance method. The resistance at the interface between the cathode and the solid electrolyte was found to be 0.8 kOhm · cm2 at 300 °C. Heat treatment of the solid electrolyte | NMC samples at 300 °C resulted in a reduction of the resistance to 0.2 kOhm · cm2 at 300 °C. The EPD method can be used for the layer-by-layer deposition of all-solid-state power source. To optimize the interface between the cathode and the solid electrolyte, a lithium-ion-conducting sintering additive can be introduced into the cathode mass and the electrolyte layer."
     },
     {
-      "id": "https://openalex.org/W7253012482",
-      "title": "A Review on Solid-State Batteries and Interface Engineering",
+      "id": "https://openalex.org/W7252575313",
+      "title": "Review of LAGP-family solid-state electrolytes: Design, synthesis, characterization, and electrical properties",
       "date": "2026-12-15",
       "type": "article",
-      "doi": "https://doi.org/10.6919/icje.202612_12(12).0006",
-      "url": "https://doi.org/10.6919/icje.202612_12(12).0006",
-      "journal": "International Core Journal of Engineering",
+      "doi": "https://doi.org/10.15826/elmattech.2026.5.085",
+      "url": "https://doi.org/10.15826/elmattech.2026.5.085",
+      "journal": "Electrochemical Materials and Technologies",
       "authors": [
-        "Siqi Pan"
+        "Svetlana V. Pershina",
+        "Nikita D. Popov"
       ],
-      "abstract": "In the development process of solid-state batteries, they have a series of advantages that ordinary liquid lithium-ion batteries do not have, including high safety and high energy density, and they can solve a series of problems encountered by traditional batteries, but the interface failure between solid and solid has become a key factor restricting their development. This paper focuses on the interface engineering and material system of solid-state batteries. Firstly, the technical shortcomings and inherent characteristics of the four types of solid electrolytes are compared and analyzed, and the causes of interface failure between solid and solid are analyzed, and the failure modes are classified in a reasonable way. Secondly, the application scope and mechanism of interface engineering strategy are analyzed, and the advantages and disadvantages of the current research are evaluated, and reasonable suggestions are put forward for the development of interface engineering. This paper can provide reference for the optimization of solid-state battery interface and the design of high-performance all-solid-state battery.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "high",
-      "search_text": "A Review on Solid-State Batteries and Interface Engineering International Core Journal of Engineering Siqi Pan In the development process of solid-state batteries, they have a series of advantages that ordinary liquid lithium-ion batteries do not have, including high safety and high energy density, and they can solve a series of problems encountered by traditional batteries, but the interface failure between solid and solid has become a key factor restricting their development. This paper focuses on the interface engineering and material system of solid-state batteries. Firstly, the technical shortcomings and inherent characteristics of the four types of solid electrolytes are compared and analyzed, and the causes of interface failure between solid and solid are analyzed, and the failure modes are classified in a reasonable way. Secondly, the application scope and mechanism of interface engineering strategy are analyzed, and the advantages and disadvantages of the current research are evaluated, and reasonable suggestions are put forward for the development of interface engineering. This paper can provide reference for the optimization of solid-state battery interface and the design of high-performance all-solid-state battery."
-    },
-    {
-      "id": "https://openalex.org/W7252125216",
-      "title": "Assessing the Synergy Between Zinc‐Based Metal‐Organic Frameworks and Ionic Liquids as Hybrid Electrolytes in Solid‐State Lithium Batteries",
-      "date": "2026-12-14",
-      "type": "article",
-      "doi": "https://doi.org/10.1002/bte2.70164",
-      "url": "https://doi.org/10.1002/bte2.70164",
-      "journal": "Battery energy",
-      "authors": [
-        "Alexander Mirandona-Olaeta",
-        "Jon Otegi",
-        "Saloa Vaquero-Vílchez",
-        "Eider Goikolea",
-        "Senentxu Lanceros-Méndez"
-      ],
-      "abstract": "Hybrid solid‐state electrolytes based on metal‐organic frameworks (MOFs) and ionic liquids (ILs) have emerged as promising candidates for safer and higher‐performance lithium batteries. Herein, Zn‐MOF‐74 was combined with LiTFSI‐enriched 1‐ethyl‐3‐methylimidazolium bis(trifluoromethanesulfonyl)imide ([EMIm][TFSI]) to develop IL@MOF electrolytes with enhanced ionic transport properties. Structural, thermal, and electrochemical characterization confirmed the successful incorporation of the ionic liquid within the one‐dimensional channels of Zn‐MOF‐74 while preserving the crystalline framework. Among the investigated compositions, the IL‐1@MOF (IL:MOF mass ratio 1:1) electrolyte exhibited the highest ionic conductivity, reaching 6.6 10 −4 S cm −1 at 25°C and 2.06 10 −3 S cm −1 at 60°C, together with a lithium‐ion transference number of 0.47 and an electrochemical stability window extending up to 5 V versus Li + /Li. Molecular dynamics simulations revealed that Li + ions remain predominantly coordinated to TFSI ‐ anions and that confinement within the MOF nanochannels significantly modifies the local ionic organization, providing atomistic insight into the transport mechanism. The optimized electrolyte displayed stable lithium stripping/plating for over 1000 h and enabled binder‐free all‐solid‐state Li|IL‐1@MOF|LiFePO 4 cells delivering an initial discharge capacity of 143 mAh g −1 and reversible operation over 500 cycles. These results demonstrate that confinement‐engineered IL@MOF architectures constitute a viable strategy for advanced solid‐state lithium batteries.",
+      "abstract": "Development of novel technologies and rising demand for power define the growing need for all-solid-state batteries (ASSBs), which possess increased energy density and greater safety. A solid electrolyte, a key element of the battery, defines its properties. This review is dedicated to the Li1.5Al0.5Ge1.5(PO4)3 (LAGP) family of NASICON-type solid electrolytes, noticeable for its important advantages compared to the solid electrolytes of the different types. The materials of this group have high mechanical strength and ionic conductivity at room temperature, wide electrochemical windows. Their excellent chemical stability in air and processability make them scalable. Various approaches to modifying the target properties of LAGP are examined, including the synthesis procedure and chemical design, as well as recent advances. The advantages and disadvantages of various synthesis methods are considered. Effects of different lattice position doping on the crystal structure, ionic conductivity and density of solid electrolytes are explored. Dopant solubility limits and phase compositions of the materials depending on the dopant amount are similarly described. The review concludes with a discussion of the future development of LAGP-based solid electrolytes and suggestions for strategies to improve their functional properties.",
       "open_access": true,
       "categories": [
         "other"
       ],
       "relevance": "screened",
-      "search_text": "Assessing the Synergy Between Zinc‐Based Metal‐Organic Frameworks and Ionic Liquids as Hybrid Electrolytes in Solid‐State Lithium Batteries Battery energy Alexander Mirandona-Olaeta Jon Otegi Saloa Vaquero-Vílchez Eider Goikolea Senentxu Lanceros-Méndez Hybrid solid‐state electrolytes based on metal‐organic frameworks (MOFs) and ionic liquids (ILs) have emerged as promising candidates for safer and higher‐performance lithium batteries. Herein, Zn‐MOF‐74 was combined with LiTFSI‐enriched 1‐ethyl‐3‐methylimidazolium bis(trifluoromethanesulfonyl)imide ([EMIm][TFSI]) to develop IL@MOF electrolytes with enhanced ionic transport properties. Structural, thermal, and electrochemical characterization confirmed the successful incorporation of the ionic liquid within the one‐dimensional channels of Zn‐MOF‐74 while preserving the crystalline framework. Among the investigated compositions, the IL‐1@MOF (IL:MOF mass ratio 1:1) electrolyte exhibited the highest ionic conductivity, reaching 6.6 10 −4 S cm −1 at 25°C and 2.06 10 −3 S cm −1 at 60°C, together with a lithium‐ion transference number of 0.47 and an electrochemical stability window extending up to 5 V versus Li + /Li. Molecular dynamics simulations revealed that Li + ions remain predominantly coordinated to TFSI ‐ anions and that confinement within the MOF nanochannels significantly modifies the local ionic organization, providing atomistic insight into the transport mechanism. The optimized electrolyte displayed stable lithium stripping/plating for over 1000 h and enabled binder‐free all‐solid‐state Li|IL‐1@MOF|LiFePO 4 cells delivering an initial discharge capacity of 143 mAh g −1 and reversible operation over 500 cycles. These results demonstrate that confinement‐engineered IL@MOF architectures constitute a viable strategy for advanced solid‐state lithium batteries."
+      "search_text": "Review of LAGP-family solid-state electrolytes: Design, synthesis, characterization, and electrical properties Electrochemical Materials and Technologies Svetlana V. Pershina Nikita D. Popov Development of novel technologies and rising demand for power define the growing need for all-solid-state batteries (ASSBs), which possess increased energy density and greater safety. A solid electrolyte, a key element of the battery, defines its properties. This review is dedicated to the Li1.5Al0.5Ge1.5(PO4)3 (LAGP) family of NASICON-type solid electrolytes, noticeable for its important advantages compared to the solid electrolytes of the different types. The materials of this group have high mechanical strength and ionic conductivity at room temperature, wide electrochemical windows. Their excellent chemical stability in air and processability make them scalable. Various approaches to modifying the target properties of LAGP are examined, including the synthesis procedure and chemical design, as well as recent advances. The advantages and disadvantages of various synthesis methods are considered. Effects of different lattice position doping on the crystal structure, ionic conductivity and density of solid electrolytes are explored. Dopant solubility limits and phase compositions of the materials depending on the dopant amount are similarly described. The review concludes with a discussion of the future development of LAGP-based solid electrolytes and suggestions for strategies to improve their functional properties."
     },
     {
       "id": "https://openalex.org/W7252420313",
@@ -411,6 +503,29 @@
       ],
       "relevance": "screened",
       "search_text": "Compositionally Engineered Low‐Cost Sulfide Electrolytes With Enhanced Moisture and Interfacial Stability for Long‐Life All‐Solid‐State Lithium Batteries Small Shijie Han Kun Zeng Xuebao Li Chao Zhao Zekai Zhang Sulfide solid-state electrolytes (SSEs) are promising for all-solid-state lithium batteries (ASSLBs), but their high raw materials cost, moisture sensitivity, and incompatibility with high-voltage cathodes remain major barriers. Herein, low-cost precursors replace expensive Li2S, with sintering and preliminary compositional screening followed by phase-analysis-guided optimization. Rietveld quantitative phase analysis, main-phase composition estimation, and elemental-balance constraints guide precursor-ratio adjustment to obtain a composite electrolyte with a nominal composition of Li4.4PS2.5O1.8Cl0.8 (O-LPSOC). The main-phase fraction increases from 60.4% to 78.3%, accompanied by substantial reductions in residual LiCl and Li2S. Compared with conventional LPSC, O-LPSOC reduces raw-material costs by 82.4%, exhibits improved apparent oxidative stability and higher critical current density, and suppresses H2S release. Its structure remains intact after 1 h at 80% relative humidity, with improved moisture tolerance further supported by DFT calculations and hard-soft acid-base theory. NCM811|O-LPSOC|Li-In full cells retain 95.6% of their initial capacity after 900 cycles at 0.5 C without pronounced interfacial impedance growth. This work demonstrates a viable strategy integrating low-cost precursor substitution and compositional engineering for high-performance sulfide composite electrolytes."
+    },
+    {
+      "id": "https://openalex.org/W7252125216",
+      "title": "Assessing the Synergy Between Zinc‐Based Metal‐Organic Frameworks and Ionic Liquids as Hybrid Electrolytes in Solid‐State Lithium Batteries",
+      "date": "2026-12-14",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/bte2.70164",
+      "url": "https://doi.org/10.1002/bte2.70164",
+      "journal": "Battery energy",
+      "authors": [
+        "Alexander Mirandona-Olaeta",
+        "Jon Otegi",
+        "Saloa Vaquero-Vílchez",
+        "Eider Goikolea",
+        "Senentxu Lanceros-Méndez"
+      ],
+      "abstract": "Hybrid solid‐state electrolytes based on metal‐organic frameworks (MOFs) and ionic liquids (ILs) have emerged as promising candidates for safer and higher‐performance lithium batteries. Herein, Zn‐MOF‐74 was combined with LiTFSI‐enriched 1‐ethyl‐3‐methylimidazolium bis(trifluoromethanesulfonyl)imide ([EMIm][TFSI]) to develop IL@MOF electrolytes with enhanced ionic transport properties. Structural, thermal, and electrochemical characterization confirmed the successful incorporation of the ionic liquid within the one‐dimensional channels of Zn‐MOF‐74 while preserving the crystalline framework. Among the investigated compositions, the IL‐1@MOF (IL:MOF mass ratio 1:1) electrolyte exhibited the highest ionic conductivity, reaching 6.6 10 −4 S cm −1 at 25°C and 2.06 10 −3 S cm −1 at 60°C, together with a lithium‐ion transference number of 0.47 and an electrochemical stability window extending up to 5 V versus Li + /Li. Molecular dynamics simulations revealed that Li + ions remain predominantly coordinated to TFSI ‐ anions and that confinement within the MOF nanochannels significantly modifies the local ionic organization, providing atomistic insight into the transport mechanism. The optimized electrolyte displayed stable lithium stripping/plating for over 1000 h and enabled binder‐free all‐solid‐state Li|IL‐1@MOF|LiFePO 4 cells delivering an initial discharge capacity of 143 mAh g −1 and reversible operation over 500 cycles. These results demonstrate that confinement‐engineered IL@MOF architectures constitute a viable strategy for advanced solid‐state lithium batteries.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Assessing the Synergy Between Zinc‐Based Metal‐Organic Frameworks and Ionic Liquids as Hybrid Electrolytes in Solid‐State Lithium Batteries Battery energy Alexander Mirandona-Olaeta Jon Otegi Saloa Vaquero-Vílchez Eider Goikolea Senentxu Lanceros-Méndez Hybrid solid‐state electrolytes based on metal‐organic frameworks (MOFs) and ionic liquids (ILs) have emerged as promising candidates for safer and higher‐performance lithium batteries. Herein, Zn‐MOF‐74 was combined with LiTFSI‐enriched 1‐ethyl‐3‐methylimidazolium bis(trifluoromethanesulfonyl)imide ([EMIm][TFSI]) to develop IL@MOF electrolytes with enhanced ionic transport properties. Structural, thermal, and electrochemical characterization confirmed the successful incorporation of the ionic liquid within the one‐dimensional channels of Zn‐MOF‐74 while preserving the crystalline framework. Among the investigated compositions, the IL‐1@MOF (IL:MOF mass ratio 1:1) electrolyte exhibited the highest ionic conductivity, reaching 6.6 10 −4 S cm −1 at 25°C and 2.06 10 −3 S cm −1 at 60°C, together with a lithium‐ion transference number of 0.47 and an electrochemical stability window extending up to 5 V versus Li + /Li. Molecular dynamics simulations revealed that Li + ions remain predominantly coordinated to TFSI ‐ anions and that confinement within the MOF nanochannels significantly modifies the local ionic organization, providing atomistic insight into the transport mechanism. The optimized electrolyte displayed stable lithium stripping/plating for over 1000 h and enabled binder‐free all‐solid‐state Li|IL‐1@MOF|LiFePO 4 cells delivering an initial discharge capacity of 143 mAh g −1 and reversible operation over 500 cycles. These results demonstrate that confinement‐engineered IL@MOF architectures constitute a viable strategy for advanced solid‐state lithium batteries."
     },
     {
       "id": "https://openalex.org/W7251034665",
@@ -512,7 +627,7 @@
       "authors": [
         "Saeedeh Mohammadi",
         "Aliasghar Shokri",
-        "Mohammad Javad Mahmoodi"
+        "M.J. Mahmoodi"
       ],
       "abstract": "All-solid-state batteries, which integrate solid electrolytes with solid electrodes, are regarded as promising candidates for next-generation energy storage owing to their high energy density, enhanced safety, superior rate capability, and compatibility with fast charging. Herein, the temperature-dependent ionic conductivity, quantum capacitance, and electronic heat capacity of Li 1 + x Al x Ge 2 − x (PO 4 ) 3 (LAGP) are systematically investigated by combining density functional theory (GGA+ U and TB-mBJ), phonon analysis, and universal machine-learning potentials-based molecular dynamics. Cohesive and formation energies, together with phonon spectra, indicate that compositions with 1.2–1.8 are thermodynamically and dynamically stable. The composition with 1.5 exhibits the highest Li + ionic conductivity at room temperature, whereas at elevated temperatures (600 and 900 K) the 1.8 composition surpasses all other structures. All investigated compositions, namely LGP and LAGP (1.2–1.8), possess wide bandgaps (2.77–4.54 eV), which are favorable for electrolyte applications. At low temperature (10 4 K), the peak quantum capacitance of LAGP-1.4, LAGP-1.5, LAGP-1.6, and LAGP-1.8 reaches approximately 7.5 F m − 2 . The increase in capacitance at higher temperatures is attributed to enhanced carrier mobility and a greater charge-carrier density at the electrode–electrolyte interface. The heat capacity increases with temperature owing to the growing population of thermally excited phonons, approaching the Dulong–Petit limit at high temperature; LAGP-1.5, LAGP-1.6, and LAGP-1.8 exhibit the largest heat capacities in the high-temperature regime. Collectively, these findings demonstrate that LAGP couples favorable electronic and thermal properties with excellent charge-storage capability, advancing the understanding of its temperature-dependent behavior and underscoring its potential for solid-state batteries.",
       "open_access": true,
@@ -520,7 +635,7 @@
         "other"
       ],
       "relevance": "screened",
-      "search_text": "Unraveling the ion transport, temperature-dependent electronic and thermal behavior of Li1+xAlxGe2−x(PO4)3 solid electrolytes: insights from universal machine-learning potentials and density functional theory Results in Engineering Saeedeh Mohammadi Aliasghar Shokri Mohammad Javad Mahmoodi All-solid-state batteries, which integrate solid electrolytes with solid electrodes, are regarded as promising candidates for next-generation energy storage owing to their high energy density, enhanced safety, superior rate capability, and compatibility with fast charging. Herein, the temperature-dependent ionic conductivity, quantum capacitance, and electronic heat capacity of Li 1 + x Al x Ge 2 − x (PO 4 ) 3 (LAGP) are systematically investigated by combining density functional theory (GGA+ U and TB-mBJ), phonon analysis, and universal machine-learning potentials-based molecular dynamics. Cohesive and formation energies, together with phonon spectra, indicate that compositions with 1.2–1.8 are thermodynamically and dynamically stable. The composition with 1.5 exhibits the highest Li + ionic conductivity at room temperature, whereas at elevated temperatures (600 and 900 K) the 1.8 composition surpasses all other structures. All investigated compositions, namely LGP and LAGP (1.2–1.8), possess wide bandgaps (2.77–4.54 eV), which are favorable for electrolyte applications. At low temperature (10 4 K), the peak quantum capacitance of LAGP-1.4, LAGP-1.5, LAGP-1.6, and LAGP-1.8 reaches approximately 7.5 F m − 2 . The increase in capacitance at higher temperatures is attributed to enhanced carrier mobility and a greater charge-carrier density at the electrode–electrolyte interface. The heat capacity increases with temperature owing to the growing population of thermally excited phonons, approaching the Dulong–Petit limit at high temperature; LAGP-1.5, LAGP-1.6, and LAGP-1.8 exhibit the largest heat capacities in the high-temperature regime. Collectively, these findings demonstrate that LAGP couples favorable electronic and thermal properties with excellent charge-storage capability, advancing the understanding of its temperature-dependent behavior and underscoring its potential for solid-state batteries."
+      "search_text": "Unraveling the ion transport, temperature-dependent electronic and thermal behavior of Li1+xAlxGe2−x(PO4)3 solid electrolytes: insights from universal machine-learning potentials and density functional theory Results in Engineering Saeedeh Mohammadi Aliasghar Shokri M.J. Mahmoodi All-solid-state batteries, which integrate solid electrolytes with solid electrodes, are regarded as promising candidates for next-generation energy storage owing to their high energy density, enhanced safety, superior rate capability, and compatibility with fast charging. Herein, the temperature-dependent ionic conductivity, quantum capacitance, and electronic heat capacity of Li 1 + x Al x Ge 2 − x (PO 4 ) 3 (LAGP) are systematically investigated by combining density functional theory (GGA+ U and TB-mBJ), phonon analysis, and universal machine-learning potentials-based molecular dynamics. Cohesive and formation energies, together with phonon spectra, indicate that compositions with 1.2–1.8 are thermodynamically and dynamically stable. The composition with 1.5 exhibits the highest Li + ionic conductivity at room temperature, whereas at elevated temperatures (600 and 900 K) the 1.8 composition surpasses all other structures. All investigated compositions, namely LGP and LAGP (1.2–1.8), possess wide bandgaps (2.77–4.54 eV), which are favorable for electrolyte applications. At low temperature (10 4 K), the peak quantum capacitance of LAGP-1.4, LAGP-1.5, LAGP-1.6, and LAGP-1.8 reaches approximately 7.5 F m − 2 . The increase in capacitance at higher temperatures is attributed to enhanced carrier mobility and a greater charge-carrier density at the electrode–electrolyte interface. The heat capacity increases with temperature owing to the growing population of thermally excited phonons, approaching the Dulong–Petit limit at high temperature; LAGP-1.5, LAGP-1.6, and LAGP-1.8 exhibit the largest heat capacities in the high-temperature regime. Collectively, these findings demonstrate that LAGP couples favorable electronic and thermal properties with excellent charge-storage capability, advancing the understanding of its temperature-dependent behavior and underscoring its potential for solid-state batteries."
     },
     {
       "id": "https://openalex.org/W7250234624",
@@ -544,29 +659,6 @@
       ],
       "relevance": "screened",
       "search_text": "Physically anchored machine learning for impedance-based diagnosis of lithium metal–solid electrolyte interfaces ChemRxiv Xuewen Ning Chu-Liang Fu Fucheng Ren Yanchi Liu Anchun Tang Solid-state batteries with lithium metal anodes promise higher energy density, but their reliability depends on buried interfaces whose degradation is difficult to track during cycling. Electrochemical impedance spectroscopy can be performed frequently and non-destructively, yet similar spectra can arise from different interfacial processes, so impedance changes alone rarely indicate how to respond. Here, we argue that machine learning can turn routine impedance measurements into interface diagnoses if it is anchored to sparse physical evidence. We define diagnostic targets as states, processes, events and consequences, and propose four criteria for judging when an impedance-based diagnosis is supported: detectability, attribution, discrimination and transferability. Building on these, we outline a framework that pairs physical observations with impedance data and operating history, illustrate it with a proof-of-concept reanalysis of public lithium stripping data, and identify the validation, data and simulation needs for deploying such diagnostics in battery development and management. Context & Scale Lithium metal solid-state batteries could raise the energy density of electric vehicle battery packs, but they often fail at the buried interface between the lithium anode and the solid electrolyte. A rise in cell impedance can reflect changes at this interface, yet it cannot tell engineers whether contact is being lost, an interphase is growing or the electrolyte is cracking, each of which may call for a different response. Imaging and chemical analysis can identify the process involved but are too slow and costly to repeat across many cells and cycles. This Perspective proposes that machine learning trained on impedance spectra paired with occasional physical measurements can track interfacial changes between those measurements, and sets out criteria for judging when such estimates can be trusted. Scaling this approach from laboratory cells to pouch cells and packs will require validation across cells and operating conditions, shared datasets that pair impedance with physical observations, and impedance hardware compatible with battery management systems. Routine impedance measurements could then help screen interface designs, flag degrading cells during quality control and guide operating adjustments before failure."
-    },
-    {
-      "id": "https://openalex.org/W7249923045",
-      "title": "Fluorinated epoxide copolymerization modulates Li+ solvation and stabilizes the lithium-metal interphase for durable quasi-solid-state batteries",
-      "date": "2026-12-09",
-      "type": "article",
-      "doi": "https://doi.org/10.1016/j.cej.2026.185189",
-      "url": "https://doi.org/10.1016/j.cej.2026.185189",
-      "journal": "Chemical Engineering Journal",
-      "authors": [
-        "Wang Liao",
-        "Youliang Wang",
-        "Xingtao Qi",
-        "Ningrui Zhan",
-        "Bin Wang"
-      ],
-      "abstract": "",
-      "open_access": false,
-      "categories": [
-        "other"
-      ],
-      "relevance": "high",
-      "search_text": "Fluorinated epoxide copolymerization modulates Li+ solvation and stabilizes the lithium-metal interphase for durable quasi-solid-state batteries Chemical Engineering Journal Wang Liao Youliang Wang Xingtao Qi Ningrui Zhan Bin Wang "
     },
     {
       "id": "https://openalex.org/W7248861629",
@@ -757,28 +849,27 @@
       "search_text": "Superionic silicon-doped thioarsenate solid electrolytes with high air stability for stable all-solid-state batteries Journal of Materiomics Xin Qiao Zhihua Yang Shuo Wang Jian Peng Ruihua Zhou Lithium thiophosphate sulfide solid electrolytes have garnered intense interest for all-solid-state lithium batteries (ASSBs) because of their high ionic conductivity and favorable mechanical ductility. Nonetheless, their poor air stability remains a major obstacle to practical application. Herein, a Si 4+ doping strategy is employed to modify Li 6 AsS 5 Br (LASB), yielding Li 6+ x As 1– x Si x S 5 Br (0 ≤ x ≤ 0.6, LASSB-x) electrolytes. The influence of Si doping on the crystal structure, ionic transport, moisture stability, and cell performance is systematically investigated. The optimized Li 6.5 As 0.5 Si 0.5 S 5 Br (LASSB-0.5) exhibits a high room-temperature ionic conductivity of 7.2 mS/cm, five times that of pristine LASB. Air-exposure tests reveal that Si doping drastically suppresses H 2 S evolution from the hydrolysis side reaction. After 60 min exposure to humid air, the ionic conductivity retention reaches 71%, outperforming LASB and the thiophosphate Li 6 PS 5 Br electrolyte (55%). In ASSBs with a high-voltage LiNi 0.9 Co 0.06 Mn 0.04 O 2 cathode, the LASSB-0.5-based cell delivers excellent rate capability and ultra-long cycling stability, retaining 102.8 mA·h·g –1 after 1500 cycles, far exceeding the LASB-based cell. This work offers a new route to sulfide electrolytes with high ionic conductivity and excellent air stability."
     },
     {
-      "id": "https://openalex.org/W7253841637",
-      "title": "A dual-functional Si-graphene interfacial architecture enabling stable Li metal interfaces in sulfide-based all-solid-state batteries",
+      "id": "https://openalex.org/W7253985697",
+      "title": "Recent Advances and Strategic Insights into Inorganic Solid Electrolytes and Interface Engineering for High-Performance All-Solid-State Lithium Metal Batteries",
       "date": "2026-12-01",
       "type": "article",
-      "doi": "https://doi.org/10.1016/j.ensm.2026.105747",
-      "url": "https://doi.org/10.1016/j.ensm.2026.105747",
-      "journal": "Energy storage materials",
+      "doi": "https://doi.org/10.1007/s41918-026-00307-x",
+      "url": "https://doi.org/10.1007/s41918-026-00307-x",
+      "journal": "Electrochemical Energy Reviews",
       "authors": [
-        "Byeong Guk Kim",
-        "So‐Jeong Im",
-        "Young-Oh Kim",
-        "Chul-Ho Lee",
-        "Ji-Hyun Yu"
+        "Didi Wang",
+        "Jiayun Wen",
+        "Jinlong Jiang",
+        "Yun Bai",
+        "Jianbo Zhang"
       ],
-      "abstract": "",
-      "open_access": false,
+      "abstract": "The transition to decarbonized energy systems requires the development of advanced energy storage technologies that balance a high energy density with operational safety. In this context, inorganic solid electrolytes (ISEs) have emerged as key materials for enabling the production of safe and energy-dense all-solid-state batteries (ASSBs) due to their outstanding electrochemical stability and mechanical strength. Despite these advantages, interfacial incompatibilities between ISEs and electrodes continue to represent a significant challenge, limiting ion transport kinetics and promoting harmful side reactions. This review provides a comprehensive analysis of crystallochemical design principles and advanced interfacial engineering strategies for ISEs and establishes structure–property–interphase correlations to inform rational electrolyte development. We critically evaluate state-of-the-art interfacial engineering solutions designed to address challenges related to ion transport kinetics and chemomechanical stability while considering their implications for scalable battery manufacturing. Additionally, we highlight the necessity of multimodal characterization techniques and standardized protocols for durability assessments. By situating these advancements within the broader context of the energy transition, this review provides valuable insights for advancing ASSBs as cornerstone technologies in next-generation energy storage systems.",
+      "open_access": true,
       "categories": [
-        "sulfide",
-        "interface"
+        "other"
       ],
-      "relevance": "high",
-      "search_text": "A dual-functional Si-graphene interfacial architecture enabling stable Li metal interfaces in sulfide-based all-solid-state batteries Energy storage materials Byeong Guk Kim So‐Jeong Im Young-Oh Kim Chul-Ho Lee Ji-Hyun Yu "
+      "relevance": "screened",
+      "search_text": "Recent Advances and Strategic Insights into Inorganic Solid Electrolytes and Interface Engineering for High-Performance All-Solid-State Lithium Metal Batteries Electrochemical Energy Reviews Didi Wang Jiayun Wen Jinlong Jiang Yun Bai Jianbo Zhang The transition to decarbonized energy systems requires the development of advanced energy storage technologies that balance a high energy density with operational safety. In this context, inorganic solid electrolytes (ISEs) have emerged as key materials for enabling the production of safe and energy-dense all-solid-state batteries (ASSBs) due to their outstanding electrochemical stability and mechanical strength. Despite these advantages, interfacial incompatibilities between ISEs and electrodes continue to represent a significant challenge, limiting ion transport kinetics and promoting harmful side reactions. This review provides a comprehensive analysis of crystallochemical design principles and advanced interfacial engineering strategies for ISEs and establishes structure–property–interphase correlations to inform rational electrolyte development. We critically evaluate state-of-the-art interfacial engineering solutions designed to address challenges related to ion transport kinetics and chemomechanical stability while considering their implications for scalable battery manufacturing. Additionally, we highlight the necessity of multimodal characterization techniques and standardized protocols for durability assessments. By situating these advancements within the broader context of the energy transition, this review provides valuable insights for advancing ASSBs as cornerstone technologies in next-generation energy storage systems."
     },
     {
       "id": "https://openalex.org/W7241602980",
