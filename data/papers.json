@@ -1,8 +1,31 @@
 {
-  "updated_at": "2026-12-23 22:33 UTC",
+  "updated_at": "2026-12-24 22:32 UTC",
   "source": "OpenAlex",
-  "count": 45,
+  "count": 43,
   "papers": [
+    {
+      "id": "https://openalex.org/W7254209410",
+      "title": "Hafnium-Mediated O 4 -Window Modulation and Grain Boundary Engineering in Perovskite Li 0.33 La 0.56 TiO 3 Solid Electrolytes for Next-Generation All-Solid-State Lithium-Ion Batteries",
+      "date": "2026-12-23",
+      "type": "preprint",
+      "doi": "https://doi.org/10.26434/chemrxiv.15014806/v1",
+      "url": "https://doi.org/10.26434/chemrxiv.15014806/v1",
+      "journal": "ChemRxiv",
+      "authors": [
+        "Rontu Sarker",
+        "Khandakar Ibrahim",
+        "Shekh Md. Mamun Kabir",
+        "Shad Inquiad Mim",
+        "Aninda Nafis Ahmed"
+      ],
+      "abstract": "Perovskite-type Li 0.33 La 0.56 TiO 3 (LLTO) exhibits a high bulk ionic conductivity, but its practical use in all-solid-state lithium-ion batteries is frequently hindered by a large grain-boundary resistance. In the present work, a series of hafnium-substituted Li 0.33 La 0.56 Ti 1−x Hf x O 3 (x = 0.01, 0.02, 0.03, and 0.04) solid electrolytes have been prepared via a conventional solid-state reaction route to investigate the effects of isovalent B-site substitution on crystal structure, microstructure, and lithium-ion transport. X-ray diffraction and Rietveld refinement showed that the tetragonal perovskite structure with P4/mmm symmetry was maintained, while the lattice parameters varied with composition. Raman and X-ray photoelectron spectroscopy studies also revealed changes in the local structural and electronic environment upon incorporation of Hf. The optimal Li 0.33 La 0.56 Ti 0.98 Hf 0.02 O 3 composition shows favorable lattice expansion and pronounced grain growth, and the grain coarsening significantly reduces the grain-boundary resistance from 1518 to 301.2 Ω. Therefore, the highest total ionic conductivity of 3.595 × 10 −4 S cm −1 was obtained at room temperature, roughly 4.6-fold higher than the 7.848 × 10 −5 S cm −1 measured for pristine LLTO, together with a decrease in activation energy from 0.32 to 0.26 eV. Moreover, the optimized composition showed a very low electronic conductivity (4.37 × 10 −9 S cm −1), confirming predominantly ionic charge transport. Dielectric and electric-modulus analyses further showed that the optimized composition has the highest apparent low-frequency permittivity (ε′ ≈ 6.0 × 10 7 at 1 Hz, twice that of pristine LLTO) and the lowest high-frequency modulus, reflecting more efficient Li + redistribution. The increase in conductivity is due to the combined effect of Hf-induced lattice expansion, which widens the O 4 bottleneck windows for Li + migration, and enhanced intergranular transport due to grain coarsening. These results show the possibility of tailoring perovskite oxide solid electrolyte materials toward improved lithium-ion transport properties for the future generation of all-solid-state lithium-ion batteries by using controlled Hf substitution.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Hafnium-Mediated O 4 -Window Modulation and Grain Boundary Engineering in Perovskite Li 0.33 La 0.56 TiO 3 Solid Electrolytes for Next-Generation All-Solid-State Lithium-Ion Batteries ChemRxiv Rontu Sarker Khandakar Ibrahim Shekh Md. Mamun Kabir Shad Inquiad Mim Aninda Nafis Ahmed Perovskite-type Li 0.33 La 0.56 TiO 3 (LLTO) exhibits a high bulk ionic conductivity, but its practical use in all-solid-state lithium-ion batteries is frequently hindered by a large grain-boundary resistance. In the present work, a series of hafnium-substituted Li 0.33 La 0.56 Ti 1−x Hf x O 3 (x = 0.01, 0.02, 0.03, and 0.04) solid electrolytes have been prepared via a conventional solid-state reaction route to investigate the effects of isovalent B-site substitution on crystal structure, microstructure, and lithium-ion transport. X-ray diffraction and Rietveld refinement showed that the tetragonal perovskite structure with P4/mmm symmetry was maintained, while the lattice parameters varied with composition. Raman and X-ray photoelectron spectroscopy studies also revealed changes in the local structural and electronic environment upon incorporation of Hf. The optimal Li 0.33 La 0.56 Ti 0.98 Hf 0.02 O 3 composition shows favorable lattice expansion and pronounced grain growth, and the grain coarsening significantly reduces the grain-boundary resistance from 1518 to 301.2 Ω. Therefore, the highest total ionic conductivity of 3.595 × 10 −4 S cm −1 was obtained at room temperature, roughly 4.6-fold higher than the 7.848 × 10 −5 S cm −1 measured for pristine LLTO, together with a decrease in activation energy from 0.32 to 0.26 eV. Moreover, the optimized composition showed a very low electronic conductivity (4.37 × 10 −9 S cm −1), confirming predominantly ionic charge transport. Dielectric and electric-modulus analyses further showed that the optimized composition has the highest apparent low-frequency permittivity (ε′ ≈ 6.0 × 10 7 at 1 Hz, twice that of pristine LLTO) and the lowest high-frequency modulus, reflecting more efficient Li + redistribution. The increase in conductivity is due to the combined effect of Hf-induced lattice expansion, which widens the O 4 bottleneck windows for Li + migration, and enhanced intergranular transport due to grain coarsening. These results show the possibility of tailoring perovskite oxide solid electrolyte materials toward improved lithium-ion transport properties for the future generation of all-solid-state lithium-ion batteries by using controlled Hf substitution."
+    },
     {
       "id": "https://openalex.org/W7225802194",
       "title": "Symmetry Breaking in Argyrodite-Type Li6PS5X Solid Electrolytes and Its Implications for Thermodynamic Modeling",
@@ -374,6 +397,25 @@
       "search_text": "Polymer‐Modified Li 6 PS 5 Cl Solid Electrolyte for Stable High‐Voltage Operation of All‐Solid‐State Batteries Small So Eun Lee Geung‐Jong Lee Kyung-Su Kim Seung Ho Choi Jong‐Won Lee Sulfide solid electrolytes, particularly Li6PS5Cl, are generally considered promising materials for all-solid-state batteries owing to their high ionic conductivity and ductile mechanical properties. However, their practical implementation is intrinsically limited by their narrow electrochemical window, which induces electrochemical side reactions at the cathode interface and is accompanied by an increase in the internal resistance. Here, Li6PS5Cl was modified with a styrene-butadiene-styrene (SBS) polymer via a one-pot wet-milling process that simultaneously reduces particle size and forms a surface coating. During milling, SBS forms an electronically insulating coating on Li6PS5Cl that stabilizes the cathode-electrolyte interface during high-voltage operation. This protective polymer layer helps suppress oxidative degradation by reducing direct contact between the solid electrolyte and the cathode components. Under a high-voltage charging condition, all-solid-state batteries employing the polymer-modified solid electrolyte delivered a reversible capacity of 162.8 mAh g-1 after 100 cycles, corresponding to 96.1% capacity retention, compared with 88.7% for pristine Li6PS5Cl. This work highlights the potential of polymer-modified solid electrolytes as a scalable and cost-effective approach toward high-energy-density all-solid-state batteries."
     },
     {
+      "id": "https://openalex.org/W7253012482",
+      "title": "A Review on Solid-State Batteries and Interface Engineering",
+      "date": "2026-12-15",
+      "type": "article",
+      "doi": "https://doi.org/10.6919/icje.202612_12(12).0006",
+      "url": "https://doi.org/10.6919/icje.202612_12(12).0006",
+      "journal": "International Core Journal of Engineering",
+      "authors": [
+        "Siqi Pan"
+      ],
+      "abstract": "In the development process of solid-state batteries, they have a series of advantages that ordinary liquid lithium-ion batteries do not have, including high safety and high energy density, and they can solve a series of problems encountered by traditional batteries, but the interface failure between solid and solid has become a key factor restricting their development. This paper focuses on the interface engineering and material system of solid-state batteries. Firstly, the technical shortcomings and inherent characteristics of the four types of solid electrolytes are compared and analyzed, and the causes of interface failure between solid and solid are analyzed, and the failure modes are classified in a reasonable way. Secondly, the application scope and mechanism of interface engineering strategy are analyzed, and the advantages and disadvantages of the current research are evaluated, and reasonable suggestions are put forward for the development of interface engineering. This paper can provide reference for the optimization of solid-state battery interface and the design of high-performance all-solid-state battery.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "high",
+      "search_text": "A Review on Solid-State Batteries and Interface Engineering International Core Journal of Engineering Siqi Pan In the development process of solid-state batteries, they have a series of advantages that ordinary liquid lithium-ion batteries do not have, including high safety and high energy density, and they can solve a series of problems encountered by traditional batteries, but the interface failure between solid and solid has become a key factor restricting their development. This paper focuses on the interface engineering and material system of solid-state batteries. Firstly, the technical shortcomings and inherent characteristics of the four types of solid electrolytes are compared and analyzed, and the causes of interface failure between solid and solid are analyzed, and the failure modes are classified in a reasonable way. Secondly, the application scope and mechanism of interface engineering strategy are analyzed, and the advantages and disadvantages of the current research are evaluated, and reasonable suggestions are put forward for the development of interface engineering. This paper can provide reference for the optimization of solid-state battery interface and the design of high-performance all-solid-state battery."
+    },
+    {
       "id": "https://openalex.org/W7237021777",
       "title": "Improving the electrochemical performance of Zr-based halide solid-state electrolytes through the synergistic regulation of anions and cations",
       "date": "2026-12-15",
@@ -397,47 +439,6 @@
       "search_text": "Improving the electrochemical performance of Zr-based halide solid-state electrolytes through the synergistic regulation of anions and cations Chemical Communications Guangjie Gao Xin Ao Yongqi Zhu Naigen Zhou Guang Ran Synergistic cationic (Al3+) and anionic (O2-) co-substitution in Li2ZrCl6 was achieved by ball milling. The resulting solid electrolyte (SE) exhibits high ionic conductivity, a wide electrochemical window and good compatibility with high-voltage cathodes. An all-solid-state battery using this SE and a single-crystal NCM811 cathode retained 87.4% of its initial capacity after 1000 cycles at 2C."
     },
     {
-      "id": "https://openalex.org/W7252433581",
-      "title": "PVDF ‐ HFP Polymer Electrolyte Membranes With TCPP Filler Enabling Improved Li‐Ion Transfer",
-      "date": "2026-12-15",
-      "type": "article",
-      "doi": "https://doi.org/10.1002/jccs.70316",
-      "url": "https://doi.org/10.1002/jccs.70316",
-      "journal": "Journal of the Chinese Chemical Society",
-      "authors": [
-        "Wen‐Yin Ko",
-        "Han-Chung Hsu",
-        "Po‐Shun Chuang",
-        "Kuan‐Jiuh Lin"
-      ],
-      "abstract": "Solid polymer electrolytes (SPEs) have attracted considerable attention owing to their mechanical strength, processability, and electrochemical stability; however, further improvements in their electrochemical performance are essential for their applications as next generation electrolytes. Herein, a SPE comprising poly(vinylidene fluoride‐co‐hexafluoropropylene) (PVDF‐HFP) and LiClO 4 with the addition of tetrakis(4‐carboxyphenyl)porphyrin (TCPP) as the filler is developed. Electrochemical measurement shows that the 5 wt% TCPP PVDF‐HFP/LiClO 4 polymer electrolyte (TCPP‐05) has the best ionic conductivity, approximately 3.00 × 10 −5 S cm −1 at 25°C and 1.41 × 10 −4 S cm −1 at 65°C, which is much higher than those of the bare PVDF‐HFP/LiClO 4 polymer (6.89 × 10 −6 S cm −1 at 25°C and 3.16 × 10 −5 S cm −1 at 65°C for TCPP‐00). In addition, the lithium transference number of the TCPP‐05 polymer electrolyte is measured to be 0.45, which is approximately 3.75 times higher than that of TCPP‐00 (0.12). This work provides a strategy for constructing PVDF‐HFP/LiClO 4 polymer electrolyte with enhanced Li + ‐ion transport through the cooperative effects of TCPP‐derived porphyrin domains and carboxyl‐group‐mediated interfacial interactions, demonstrating their potential for solid‐state lithium‐ion battery applications.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "PVDF ‐ HFP Polymer Electrolyte Membranes With TCPP Filler Enabling Improved Li‐Ion Transfer Journal of the Chinese Chemical Society Wen‐Yin Ko Han-Chung Hsu Po‐Shun Chuang Kuan‐Jiuh Lin Solid polymer electrolytes (SPEs) have attracted considerable attention owing to their mechanical strength, processability, and electrochemical stability; however, further improvements in their electrochemical performance are essential for their applications as next generation electrolytes. Herein, a SPE comprising poly(vinylidene fluoride‐co‐hexafluoropropylene) (PVDF‐HFP) and LiClO 4 with the addition of tetrakis(4‐carboxyphenyl)porphyrin (TCPP) as the filler is developed. Electrochemical measurement shows that the 5 wt% TCPP PVDF‐HFP/LiClO 4 polymer electrolyte (TCPP‐05) has the best ionic conductivity, approximately 3.00 × 10 −5 S cm −1 at 25°C and 1.41 × 10 −4 S cm −1 at 65°C, which is much higher than those of the bare PVDF‐HFP/LiClO 4 polymer (6.89 × 10 −6 S cm −1 at 25°C and 3.16 × 10 −5 S cm −1 at 65°C for TCPP‐00). In addition, the lithium transference number of the TCPP‐05 polymer electrolyte is measured to be 0.45, which is approximately 3.75 times higher than that of TCPP‐00 (0.12). This work provides a strategy for constructing PVDF‐HFP/LiClO 4 polymer electrolyte with enhanced Li + ‐ion transport through the cooperative effects of TCPP‐derived porphyrin domains and carboxyl‐group‐mediated interfacial interactions, demonstrating their potential for solid‐state lithium‐ion battery applications."
-    },
-    {
-      "id": "https://openalex.org/W7253012482",
-      "title": "A Review on Solid-State Batteries and Interface Engineering",
-      "date": "2026-12-15",
-      "type": "article",
-      "doi": "https://doi.org/10.6919/icje.202612_12(12).0006",
-      "url": "https://doi.org/10.6919/icje.202612_12(12).0006",
-      "journal": "International Core Journal of Engineering",
-      "authors": [
-        "Siqi Pan"
-      ],
-      "abstract": "In the development process of solid-state batteries, they have a series of advantages that ordinary liquid lithium-ion batteries do not have, including high safety and high energy density, and they can solve a series of problems encountered by traditional batteries, but the interface failure between solid and solid has become a key factor restricting their development. This paper focuses on the interface engineering and material system of solid-state batteries. Firstly, the technical shortcomings and inherent characteristics of the four types of solid electrolytes are compared and analyzed, and the causes of interface failure between solid and solid are analyzed, and the failure modes are classified in a reasonable way. Secondly, the application scope and mechanism of interface engineering strategy are analyzed, and the advantages and disadvantages of the current research are evaluated, and reasonable suggestions are put forward for the development of interface engineering. This paper can provide reference for the optimization of solid-state battery interface and the design of high-performance all-solid-state battery.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "high",
-      "search_text": "A Review on Solid-State Batteries and Interface Engineering International Core Journal of Engineering Siqi Pan In the development process of solid-state batteries, they have a series of advantages that ordinary liquid lithium-ion batteries do not have, including high safety and high energy density, and they can solve a series of problems encountered by traditional batteries, but the interface failure between solid and solid has become a key factor restricting their development. This paper focuses on the interface engineering and material system of solid-state batteries. Firstly, the technical shortcomings and inherent characteristics of the four types of solid electrolytes are compared and analyzed, and the causes of interface failure between solid and solid are analyzed, and the failure modes are classified in a reasonable way. Secondly, the application scope and mechanism of interface engineering strategy are analyzed, and the advantages and disadvantages of the current research are evaluated, and reasonable suggestions are put forward for the development of interface engineering. This paper can provide reference for the optimization of solid-state battery interface and the design of high-performance all-solid-state battery."
-    },
-    {
       "id": "https://openalex.org/W7252611730",
       "title": "Formation of solid electrolyte | cathode interface by electrophoretic deposition",
       "date": "2026-12-15",
@@ -459,6 +460,28 @@
       ],
       "relevance": "screened",
       "search_text": "Formation of solid electrolyte | cathode interface by electrophoretic deposition Electrochemical Materials and Technologies Elena G. Kalinina Evgeniya A. Il’ina Efim D. Lyalin Anastasiya V. Tkachuk Nataliya O. Makarova All-solid-state batteries with a lithium anode and a solid electrolyte are classified as next-generation power sources. To achieve high battery energy density values (400 Wh · kg–1), it is necessary to form a solid electrolyte in the form of a film with a thickness of 20–30 μm and ensure low resistance at the solid electrolyte | cathode interface. This study investigates cathode | solid electrolyte half-cells on a metallic current collector, formed by electrophoretic deposition (EPD). Continuous coatings of cathode materials LiFePO4 (LFP) and LiNi1/3Mn1/3Co1/3O2 (NMC) were obtained on various metal substrates. According to XRD data, the phase composition of the deposited cathode materials corresponds to the original; during the EPD process, the morphology of the NMC particles changes, becoming finer. The morphology of the precipitated LFP particles corresponds to the microstructure of the original powder. Two-layer samples consisting of the solid electrolyte based on Li7La3Zr2O12 and the cathode material NMC (or LFP) were obtained by EPD on a metal current collector. The resistance of the prepared samples was measured using the electrochemical impedance method. The resistance at the interface between the cathode and the solid electrolyte was found to be 0.8 kOhm · cm2 at 300 °C. Heat treatment of the solid electrolyte | NMC samples at 300 °C resulted in a reduction of the resistance to 0.2 kOhm · cm2 at 300 °C. The EPD method can be used for the layer-by-layer deposition of all-solid-state power source. To optimize the interface between the cathode and the solid electrolyte, a lithium-ion-conducting sintering additive can be introduced into the cathode mass and the electrolyte layer."
+    },
+    {
+      "id": "https://openalex.org/W7252433581",
+      "title": "PVDF ‐ HFP Polymer Electrolyte Membranes With TCPP Filler Enabling Improved Li‐Ion Transfer",
+      "date": "2026-12-15",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/jccs.70316",
+      "url": "https://doi.org/10.1002/jccs.70316",
+      "journal": "Journal of the Chinese Chemical Society",
+      "authors": [
+        "Wen‐Yin Ko",
+        "Han-Chung Hsu",
+        "Po‐Shun Chuang",
+        "Kuan‐Jiuh Lin"
+      ],
+      "abstract": "Solid polymer electrolytes (SPEs) have attracted considerable attention owing to their mechanical strength, processability, and electrochemical stability; however, further improvements in their electrochemical performance are essential for their applications as next generation electrolytes. Herein, a SPE comprising poly(vinylidene fluoride‐co‐hexafluoropropylene) (PVDF‐HFP) and LiClO 4 with the addition of tetrakis(4‐carboxyphenyl)porphyrin (TCPP) as the filler is developed. Electrochemical measurement shows that the 5 wt% TCPP PVDF‐HFP/LiClO 4 polymer electrolyte (TCPP‐05) has the best ionic conductivity, approximately 3.00 × 10 −5 S cm −1 at 25°C and 1.41 × 10 −4 S cm −1 at 65°C, which is much higher than those of the bare PVDF‐HFP/LiClO 4 polymer (6.89 × 10 −6 S cm −1 at 25°C and 3.16 × 10 −5 S cm −1 at 65°C for TCPP‐00). In addition, the lithium transference number of the TCPP‐05 polymer electrolyte is measured to be 0.45, which is approximately 3.75 times higher than that of TCPP‐00 (0.12). This work provides a strategy for constructing PVDF‐HFP/LiClO 4 polymer electrolyte with enhanced Li + ‐ion transport through the cooperative effects of TCPP‐derived porphyrin domains and carboxyl‐group‐mediated interfacial interactions, demonstrating their potential for solid‐state lithium‐ion battery applications.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "PVDF ‐ HFP Polymer Electrolyte Membranes With TCPP Filler Enabling Improved Li‐Ion Transfer Journal of the Chinese Chemical Society Wen‐Yin Ko Han-Chung Hsu Po‐Shun Chuang Kuan‐Jiuh Lin Solid polymer electrolytes (SPEs) have attracted considerable attention owing to their mechanical strength, processability, and electrochemical stability; however, further improvements in their electrochemical performance are essential for their applications as next generation electrolytes. Herein, a SPE comprising poly(vinylidene fluoride‐co‐hexafluoropropylene) (PVDF‐HFP) and LiClO 4 with the addition of tetrakis(4‐carboxyphenyl)porphyrin (TCPP) as the filler is developed. Electrochemical measurement shows that the 5 wt% TCPP PVDF‐HFP/LiClO 4 polymer electrolyte (TCPP‐05) has the best ionic conductivity, approximately 3.00 × 10 −5 S cm −1 at 25°C and 1.41 × 10 −4 S cm −1 at 65°C, which is much higher than those of the bare PVDF‐HFP/LiClO 4 polymer (6.89 × 10 −6 S cm −1 at 25°C and 3.16 × 10 −5 S cm −1 at 65°C for TCPP‐00). In addition, the lithium transference number of the TCPP‐05 polymer electrolyte is measured to be 0.45, which is approximately 3.75 times higher than that of TCPP‐00 (0.12). This work provides a strategy for constructing PVDF‐HFP/LiClO 4 polymer electrolyte with enhanced Li + ‐ion transport through the cooperative effects of TCPP‐derived porphyrin domains and carboxyl‐group‐mediated interfacial interactions, demonstrating their potential for solid‐state lithium‐ion battery applications."
     },
     {
       "id": "https://openalex.org/W7252575313",
@@ -528,29 +551,6 @@
       "search_text": "Assessing the Synergy Between Zinc‐Based Metal‐Organic Frameworks and Ionic Liquids as Hybrid Electrolytes in Solid‐State Lithium Batteries Battery energy Alexander Mirandona-Olaeta Jon Otegi Saloa Vaquero-Vílchez Eider Goikolea Senentxu Lanceros-Méndez Hybrid solid‐state electrolytes based on metal‐organic frameworks (MOFs) and ionic liquids (ILs) have emerged as promising candidates for safer and higher‐performance lithium batteries. Herein, Zn‐MOF‐74 was combined with LiTFSI‐enriched 1‐ethyl‐3‐methylimidazolium bis(trifluoromethanesulfonyl)imide ([EMIm][TFSI]) to develop IL@MOF electrolytes with enhanced ionic transport properties. Structural, thermal, and electrochemical characterization confirmed the successful incorporation of the ionic liquid within the one‐dimensional channels of Zn‐MOF‐74 while preserving the crystalline framework. Among the investigated compositions, the IL‐1@MOF (IL:MOF mass ratio 1:1) electrolyte exhibited the highest ionic conductivity, reaching 6.6 10 −4 S cm −1 at 25°C and 2.06 10 −3 S cm −1 at 60°C, together with a lithium‐ion transference number of 0.47 and an electrochemical stability window extending up to 5 V versus Li + /Li. Molecular dynamics simulations revealed that Li + ions remain predominantly coordinated to TFSI ‐ anions and that confinement within the MOF nanochannels significantly modifies the local ionic organization, providing atomistic insight into the transport mechanism. The optimized electrolyte displayed stable lithium stripping/plating for over 1000 h and enabled binder‐free all‐solid‐state Li|IL‐1@MOF|LiFePO 4 cells delivering an initial discharge capacity of 143 mAh g −1 and reversible operation over 500 cycles. These results demonstrate that confinement‐engineered IL@MOF architectures constitute a viable strategy for advanced solid‐state lithium batteries."
     },
     {
-      "id": "https://openalex.org/W7251034665",
-      "title": "High-performance solid-state lithium batteries with P(VDF-TrFE-CFE)-MIL101-ZrO2 composite electrolytes featuring ordered ion channels",
-      "date": "2026-12-13",
-      "type": "article",
-      "doi": "https://doi.org/10.1016/j.est.2026.126109",
-      "url": "https://doi.org/10.1016/j.est.2026.126109",
-      "journal": "Journal of Energy Storage",
-      "authors": [
-        "Bohan Li",
-        "Jiaqi Zhang",
-        "Yilin Wang",
-        "Jiayi Zhang",
-        "Shufang Fu"
-      ],
-      "abstract": "",
-      "open_access": false,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "High-performance solid-state lithium batteries with P(VDF-TrFE-CFE)-MIL101-ZrO2 composite electrolytes featuring ordered ion channels Journal of Energy Storage Bohan Li Jiaqi Zhang Yilin Wang Jiayi Zhang Shufang Fu "
-    },
-    {
       "id": "https://openalex.org/W7250354202",
       "title": "La and Nb Co-doping: tailoring structure and interfaces of Ni-rich cathodes for halide all-solid-state batteries",
       "date": "2026-12-11",
@@ -597,47 +597,6 @@
       "search_text": "NMR evidence of Li-ion exchange across a chemically stable halide–sulfide interface for solid-state batteries Journal of Power Sources Pedram Ghorbanzade Pierre Lannelongue Nico Zamperlin Vladimir Ouspenski Pedro López‐Aranguren "
     },
     {
-      "id": "https://openalex.org/W7250243191",
-      "title": "Exploring Secondary Phase Formation at the Solid-Electrolyte/Cathode Interface from Machine-Learning-Accelerated Atomistic Simulations",
-      "date": "2026-12-10",
-      "type": "article",
-      "doi": "https://doi.org/10.1021/acsnano.6c20227",
-      "url": "https://doi.org/10.1021/acsnano.6c20227",
-      "journal": "ACS Nano",
-      "authors": [
-        "Wonseok Jeong",
-        "Liwen F. Wan"
-      ],
-      "abstract": "All-solid-state batteries promise enhanced safety and higher energy density compared to conventional lithium-ion batteries, yet practical challenges remain in creating and maintaining intimate contact and a stable interface between the solid components. As such, high sintering temperatures and long processing times may be required, especially for the processing and integration of oxide-based solid-electrolyte materials, which could lead to degradation and secondary phase formation at the solid-electrolyte/electrode interfaces. In this work, we demonstrate an atomistic simulation workflow, comprising high-fidelity density functional theory calculations, machine-learning-potential-enabled molecular dynamics simulations with accelerated metadynamics sampling, and solid-state nudged elastic band methods, to probe the formation mechanism of the experimentally reported perovskite-like LaCoO3 secondary phase at a model garnet Li7La3Zr2O12 (LLZO) solid-electrolyte and LiCoO2 (LCO) cathode interface. We reveal critical factors, such as local volume changes associated with crystal seed formation and growth in the La-Co-O precursor models, providing an atomistic basis for strategies to suppress LaCoO3 formation at the LLZO/LCO interface. The workflow is applicable to any specified target phase for which experimental evidence exists, using appropriate reference environments and an interatomic potential for the relevant chemical system. Results from these simulations can provide valuable insights into design and mitigation strategies to enhance the stability and functionality of interfaces in many technologically relevant materials and devices.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Exploring Secondary Phase Formation at the Solid-Electrolyte/Cathode Interface from Machine-Learning-Accelerated Atomistic Simulations ACS Nano Wonseok Jeong Liwen F. Wan All-solid-state batteries promise enhanced safety and higher energy density compared to conventional lithium-ion batteries, yet practical challenges remain in creating and maintaining intimate contact and a stable interface between the solid components. As such, high sintering temperatures and long processing times may be required, especially for the processing and integration of oxide-based solid-electrolyte materials, which could lead to degradation and secondary phase formation at the solid-electrolyte/electrode interfaces. In this work, we demonstrate an atomistic simulation workflow, comprising high-fidelity density functional theory calculations, machine-learning-potential-enabled molecular dynamics simulations with accelerated metadynamics sampling, and solid-state nudged elastic band methods, to probe the formation mechanism of the experimentally reported perovskite-like LaCoO3 secondary phase at a model garnet Li7La3Zr2O12 (LLZO) solid-electrolyte and LiCoO2 (LCO) cathode interface. We reveal critical factors, such as local volume changes associated with crystal seed formation and growth in the La-Co-O precursor models, providing an atomistic basis for strategies to suppress LaCoO3 formation at the LLZO/LCO interface. The workflow is applicable to any specified target phase for which experimental evidence exists, using appropriate reference environments and an interatomic potential for the relevant chemical system. Results from these simulations can provide valuable insights into design and mitigation strategies to enhance the stability and functionality of interfaces in many technologically relevant materials and devices."
-    },
-    {
-      "id": "https://openalex.org/W7250226592",
-      "title": "Unraveling the ion transport, temperature-dependent electronic and thermal behavior of Li1+xAlxGe2−x(PO4)3 solid electrolytes: insights from universal machine-learning potentials and density functional theory",
-      "date": "2026-12-10",
-      "type": "article",
-      "doi": "https://doi.org/10.1016/j.rineng.2026.114664",
-      "url": "https://doi.org/10.1016/j.rineng.2026.114664",
-      "journal": "Results in Engineering",
-      "authors": [
-        "Saeedeh Mohammadi",
-        "Aliasghar Shokri",
-        "M.J. Mahmoodi"
-      ],
-      "abstract": "All-solid-state batteries, which integrate solid electrolytes with solid electrodes, are regarded as promising candidates for next-generation energy storage owing to their high energy density, enhanced safety, superior rate capability, and compatibility with fast charging. Herein, the temperature-dependent ionic conductivity, quantum capacitance, and electronic heat capacity of Li 1 + x Al x Ge 2 − x (PO 4 ) 3 (LAGP) are systematically investigated by combining density functional theory (GGA+ U and TB-mBJ), phonon analysis, and universal machine-learning potentials-based molecular dynamics. Cohesive and formation energies, together with phonon spectra, indicate that compositions with 1.2–1.8 are thermodynamically and dynamically stable. The composition with 1.5 exhibits the highest Li + ionic conductivity at room temperature, whereas at elevated temperatures (600 and 900 K) the 1.8 composition surpasses all other structures. All investigated compositions, namely LGP and LAGP (1.2–1.8), possess wide bandgaps (2.77–4.54 eV), which are favorable for electrolyte applications. At low temperature (10 4 K), the peak quantum capacitance of LAGP-1.4, LAGP-1.5, LAGP-1.6, and LAGP-1.8 reaches approximately 7.5 F m − 2 . The increase in capacitance at higher temperatures is attributed to enhanced carrier mobility and a greater charge-carrier density at the electrode–electrolyte interface. The heat capacity increases with temperature owing to the growing population of thermally excited phonons, approaching the Dulong–Petit limit at high temperature; LAGP-1.5, LAGP-1.6, and LAGP-1.8 exhibit the largest heat capacities in the high-temperature regime. Collectively, these findings demonstrate that LAGP couples favorable electronic and thermal properties with excellent charge-storage capability, advancing the understanding of its temperature-dependent behavior and underscoring its potential for solid-state batteries.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Unraveling the ion transport, temperature-dependent electronic and thermal behavior of Li1+xAlxGe2−x(PO4)3 solid electrolytes: insights from universal machine-learning potentials and density functional theory Results in Engineering Saeedeh Mohammadi Aliasghar Shokri M.J. Mahmoodi All-solid-state batteries, which integrate solid electrolytes with solid electrodes, are regarded as promising candidates for next-generation energy storage owing to their high energy density, enhanced safety, superior rate capability, and compatibility with fast charging. Herein, the temperature-dependent ionic conductivity, quantum capacitance, and electronic heat capacity of Li 1 + x Al x Ge 2 − x (PO 4 ) 3 (LAGP) are systematically investigated by combining density functional theory (GGA+ U and TB-mBJ), phonon analysis, and universal machine-learning potentials-based molecular dynamics. Cohesive and formation energies, together with phonon spectra, indicate that compositions with 1.2–1.8 are thermodynamically and dynamically stable. The composition with 1.5 exhibits the highest Li + ionic conductivity at room temperature, whereas at elevated temperatures (600 and 900 K) the 1.8 composition surpasses all other structures. All investigated compositions, namely LGP and LAGP (1.2–1.8), possess wide bandgaps (2.77–4.54 eV), which are favorable for electrolyte applications. At low temperature (10 4 K), the peak quantum capacitance of LAGP-1.4, LAGP-1.5, LAGP-1.6, and LAGP-1.8 reaches approximately 7.5 F m − 2 . The increase in capacitance at higher temperatures is attributed to enhanced carrier mobility and a greater charge-carrier density at the electrode–electrolyte interface. The heat capacity increases with temperature owing to the growing population of thermally excited phonons, approaching the Dulong–Petit limit at high temperature; LAGP-1.5, LAGP-1.6, and LAGP-1.8 exhibit the largest heat capacities in the high-temperature regime. Collectively, these findings demonstrate that LAGP couples favorable electronic and thermal properties with excellent charge-storage capability, advancing the understanding of its temperature-dependent behavior and underscoring its potential for solid-state batteries."
-    },
-    {
       "id": "https://openalex.org/W7250234624",
       "title": "Physically anchored machine learning for impedance-based diagnosis of lithium metal–solid electrolyte interfaces",
       "date": "2026-12-09",
@@ -682,29 +641,6 @@
       ],
       "relevance": "high",
       "search_text": "In Situ Revealing the Interfacial Compatibility of Asymmetric Electrolytes in All-Solid-State Batteries CCS Chemistry Rui-Zhi Liu Xu-Sheng Zhang Zhao-Xuan Jiang Zhen-Zhen Shen YuGuo GUO Asymmetric all-solid-state electrolytes (ASSEs) hold great promise for high-voltage cathodes and Li-metal-compatible all-solid-state batteries (ASSBs). However, their newly formed electrolyte-electrolyte interfaces frequently undergo severe degradation, and the fundamental mechanisms underlying this degradation remain poorly understood. In situ techniques are crucial for elucidating the mechanistic link between these reactions and charge transport phenomena, thereby enabling the rational optimization of electrolytes. Here, using in situ atomic force microscopy (AFM), we observed the formation of In-S and In by-products at the Li 3 InCl 6 (LIC)-Li 6 PS 5 Cl (LPSC) interface exclusively under positive bias. Kelvin probe force microscopy (KPFM) measurements revealed that this asymmetric by-product formation was driven by electron accumulation at the interface, a consequence of the electronic conductivity mismatch between LIC and LPSC. Suppressing this electronic conductivity mismatch by incorporating LiTFSI and S into LPSC mitigated electron accumulation and suppressed side reactions. The same design principle applies across diverse halide systems, including Li 2 ZrCl 6 (LZC) and LiNbOCl 4 (LNOC), establishing electronic conductivity matching as a universal criterion for stabilizing halide-sulfide interfaces. These findings not only provide crucial mechanistic insights into ASSEs degradation but also establish electronic conductivity matching as a strategy for constructing stable electrolyte interfaces in ASSBs."
-    },
-    {
-      "id": "https://openalex.org/W7247789190",
-      "title": "Enabling Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12 Reference Electrodes for Solid‐State Battery Applications by Tetrahydrofuran‐Based Slurry Coating",
-      "date": "2026-12-07",
-      "type": "article",
-      "doi": "https://doi.org/10.1002/admi.70747",
-      "url": "https://doi.org/10.1002/admi.70747",
-      "journal": "Advanced Materials Interfaces",
-      "authors": [
-        "Mervyn Soans",
-        "Christoffer Karlsson",
-        "Michael Schöll",
-        "Maider Zarrabeitia",
-        "Jianneng Liang"
-      ],
-      "abstract": "Three‐electrode (3E) cell configurations aided by reference electrodes (REs) play a vital role in assessing the individual positive and negative electrode contribution to the overall cell performance by enabling the deconvolution of their respective potential profiles and electrochemical impedance spectroscopy (EIS) contributions. Two‐phase mixtures based on Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12, are good candidates to serve as RE materials for lithium battery applications, since they possess a flat potential plateau at ∼1.55–1.57 vs. Li + /Li. The miniaturization of these materials, however, requires careful consideration, particularly when slurry coatings of the two‐phase mixture in intermediate lithiation states are applied onto metal substrates such as a wire or a mesh. In this work, we identified and resolved the issue of slurry gelation observed during the preparation of the slurry containing partially lithiated Li 4 Ti 5 O 12 while using polyvinylidene fluoride (PVDF) as binder with N ‐methyl‐2‐pyrrolidone (NMP) as solvent. We propose an alternative binder‐solvent combination, namely poly(isobutylene) in tetrahydrofuran (THF), which prevents gelation and enables improved slurry handling. The RE material was further characterized using physicochemical and electrochemical techniques. In addition, the miniaturized RE was also implemented in a 3E all‐solid‐state cell to evaluate the contributions of individual electrodes.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "high",
-      "search_text": "Enabling Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12 Reference Electrodes for Solid‐State Battery Applications by Tetrahydrofuran‐Based Slurry Coating Advanced Materials Interfaces Mervyn Soans Christoffer Karlsson Michael Schöll Maider Zarrabeitia Jianneng Liang Three‐electrode (3E) cell configurations aided by reference electrodes (REs) play a vital role in assessing the individual positive and negative electrode contribution to the overall cell performance by enabling the deconvolution of their respective potential profiles and electrochemical impedance spectroscopy (EIS) contributions. Two‐phase mixtures based on Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12, are good candidates to serve as RE materials for lithium battery applications, since they possess a flat potential plateau at ∼1.55–1.57 vs. Li + /Li. The miniaturization of these materials, however, requires careful consideration, particularly when slurry coatings of the two‐phase mixture in intermediate lithiation states are applied onto metal substrates such as a wire or a mesh. In this work, we identified and resolved the issue of slurry gelation observed during the preparation of the slurry containing partially lithiated Li 4 Ti 5 O 12 while using polyvinylidene fluoride (PVDF) as binder with N ‐methyl‐2‐pyrrolidone (NMP) as solvent. We propose an alternative binder‐solvent combination, namely poly(isobutylene) in tetrahydrofuran (THF), which prevents gelation and enables improved slurry handling. The RE material was further characterized using physicochemical and electrochemical techniques. In addition, the miniaturized RE was also implemented in a 3E all‐solid‐state cell to evaluate the contributions of individual electrodes."
     },
     {
       "id": "https://openalex.org/W7242567191",
@@ -799,6 +735,29 @@
       ],
       "relevance": "screened",
       "search_text": "Structure-transport relationships in solid-state electrolytes for next-generation lithium batteries Discover Chemical Engineering Sajid Bashir Jingbo Louise Liu The transition from conventional liquid electrolytes to solid-state electrolytes (SSEs) represents a central materials challenge in the development of safer and higher-energy-density lithium-based batteries. Unlike liquid electrolytes, whose performance is primarily limited by flammability, leakage, and interfacial instability, SSEs derive their functionality from crystallographic architecture, defect chemistry, microstructure, and ion-transport topology. Despite significant advances in SSE development, a major challenge remains the establishment of unified structure-transport relationships capable of explaining and comparing lithium-ion conduction across different electrolyte families. This review critically examines the major classes of lithium-conducting SSEs, including LISICON-type oxides, NASICON-type phosphates, perovskite oxides, garnet oxides, sulfide and argyrodite electrolytes, and halide electrolytes. Particular emphasis is placed on the structure-property relationships governing lithium-ion conductivity, including vacancy and interstitial migration, bottleneck geometry, site disorder, pathway connectivity, anion polarizability, grain-boundary resistance, phase stability, and interfacial compatibility. Representative conductivity ranges and materials-design strategies are discussed with attention to aliovalent doping, anion substitution, controlled disorder, densification, and interface modification. A comparative analysis is presented to illustrate how crystallographic framework characteristics, defect populations, and transport dimensionality collectively influence ionic conduction across oxide, sulfide, and halide electrolyte systems. Across electrolyte families, the evidence indicates that high ionic conductivity alone is insufficient for practical implementation. Instead, successful SSE design requires simultaneous optimization of bulk transport, chemical stability, mechanical integrity, manufacturability, and electrolyte-electrode interfaces. The review identifies engineered composite architectures, controlled lattice disorder, and defect-mediated transport engineering as promising strategies for advancing next-generation solid-state batteries. Remaining challenges associated with interfacial stability, moisture tolerance, scalability, and standardized conductivity reporting are also discussed. The aim is to provide a comparative framework and design perspective for the development of high-performance solid-state electrolytes for next-generation lithium batteries."
+    },
+    {
+      "id": "https://openalex.org/W7247789190",
+      "title": "Enabling Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12 Reference Electrodes for Solid‐State Battery Applications by Tetrahydrofuran‐Based Slurry Coating",
+      "date": "2026-12-01",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/admi.70747",
+      "url": "https://doi.org/10.1002/admi.70747",
+      "journal": "Advanced Materials Interfaces",
+      "authors": [
+        "Mervyn Soans",
+        "Christoffer Karlsson",
+        "Michael Schöll",
+        "Maider Zarrabeitia",
+        "Jianneng Liang"
+      ],
+      "abstract": "Three‐electrode (3E) cell configurations aided by reference electrodes (REs) play a vital role in assessing the individual positive and negative electrode contribution to the overall cell performance by enabling the deconvolution of their respective potential profiles and electrochemical impedance spectroscopy (EIS) contributions. Two‐phase mixtures based on Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12, are good candidates to serve as RE materials for lithium battery applications, since they possess a flat potential plateau at ∼1.55–1.57 vs. Li + /Li. The miniaturization of these materials, however, requires careful consideration, particularly when slurry coatings of the two‐phase mixture in intermediate lithiation states are applied onto metal substrates such as a wire or a mesh. In this work, we identified and resolved the issue of slurry gelation observed during the preparation of the slurry containing partially lithiated Li 4 Ti 5 O 12 while using polyvinylidene fluoride (PVDF) as binder with N ‐methyl‐2‐pyrrolidone (NMP) as solvent. We propose an alternative binder‐solvent combination, namely poly(isobutylene) in tetrahydrofuran (THF), which prevents gelation and enables improved slurry handling. The RE material was further characterized using physicochemical and electrochemical techniques. In addition, the miniaturized RE was also implemented in a 3E all‐solid‐state cell to evaluate the contributions of individual electrodes.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "high",
+      "search_text": "Enabling Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12 Reference Electrodes for Solid‐State Battery Applications by Tetrahydrofuran‐Based Slurry Coating Advanced Materials Interfaces Mervyn Soans Christoffer Karlsson Michael Schöll Maider Zarrabeitia Jianneng Liang Three‐electrode (3E) cell configurations aided by reference electrodes (REs) play a vital role in assessing the individual positive and negative electrode contribution to the overall cell performance by enabling the deconvolution of their respective potential profiles and electrochemical impedance spectroscopy (EIS) contributions. Two‐phase mixtures based on Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12, are good candidates to serve as RE materials for lithium battery applications, since they possess a flat potential plateau at ∼1.55–1.57 vs. Li + /Li. The miniaturization of these materials, however, requires careful consideration, particularly when slurry coatings of the two‐phase mixture in intermediate lithiation states are applied onto metal substrates such as a wire or a mesh. In this work, we identified and resolved the issue of slurry gelation observed during the preparation of the slurry containing partially lithiated Li 4 Ti 5 O 12 while using polyvinylidene fluoride (PVDF) as binder with N ‐methyl‐2‐pyrrolidone (NMP) as solvent. We propose an alternative binder‐solvent combination, namely poly(isobutylene) in tetrahydrofuran (THF), which prevents gelation and enables improved slurry handling. The RE material was further characterized using physicochemical and electrochemical techniques. In addition, the miniaturized RE was also implemented in a 3E all‐solid‐state cell to evaluate the contributions of individual electrodes."
     },
     {
       "id": "https://openalex.org/W7250211528",
