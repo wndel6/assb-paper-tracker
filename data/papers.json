@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 22:33 UTC",
+  "updated_at": "2026-12-26 22:26 UTC",
   "source": "OpenAlex",
-  "count": 44,
+  "count": 43,
   "papers": [
     {
       "id": "https://openalex.org/W7254291604",
@@ -37,13 +37,13 @@
         "Gaofeng Du",
         "Hui Feng"
       ],
-      "abstract": "The inherent rigidity of oxide solid electrolytes (OSEs) leads to poor interfacial contact with other solid components, hindering the feasibility of OSE-based all-solid-state batteries (ASSBs). Here we address the rigidity limitation by engineering a Li3La(PO4)2 (LLPO) OSE with predominantly exposed Li-rich active surfaces. The (101̅) Li-rich surfaces promote interparticle fusion at contact regions through surface-energy-minimization, enabling easy compaction to achieve a high relative density of 91.1% under cold-compression. Meanwhile, fusion along the Li-rich grain boundaries generates Li dislocations, which lower the elastic modulus of the compacted pellets to 21 GPa, comparable to those of sulfide- and halide-based solid electrolytes. These (101̅) surfaces also decrease the interfacial impedance upon direct contact with multiple cathodes and promote uniform Li plating at the Li metal anode. The practical viability of LLPO is further validated by ASSBs with stable cycling at high areal capacities, including LiNi0.8Co0.1Mn0.1O2|LLPO|Li for 300 cycles at 3.1 mAh cm–2 and LiFePO4|LLPO|Li for 300 cycles at 2.5 mAh cm–2, together with a LiNi0.8Co0.1Mn0.1O2|LLPO|Si/C all-solid-state pouch cell that sustains stable cycling at 4.5 mAh cm–2 under a low stacking pressure of 1.7 MPa. This work provides new insights into addressing the intrinsic rigidity issue of OSEs.",
+      "abstract": "The inherent rigidity of oxide solid electrolytes (OSEs) leads to poor interfacial contact with other solid components, hindering the feasibility of OSE-based all-solid-state batteries (ASSBs). Here we address the rigidity limitation by engineering a Li3La(PO4)2 (LLPO) OSE with predominantly exposed Li-rich active surfaces. The (101̅) Li-rich surfaces promote interparticle fusion at contact regions through surface-energy-minimization, enabling easy compaction to achieve a high relative density of 91.1% under cold-compression. Meanwhile, fusion along the Li-rich grain boundaries generates Li dislocations, which lower the elastic modulus of the compacted pellets to 21 GPa, comparable to those of sulfide- and halide-based solid electrolytes. These (101̅) surfaces also decrease the interfacial impedance upon direct contact with multiple cathodes and promote uniform Li plating at the Li metal anode. The practical viability of LLPO is further validated by ASSBs with stable cycling at high areal capacities, including LiNi0.8Co0.1Mn0.1O2|LLPO|Li for 300 cycles at 3.1 mAh cm-2 and LiFePO4|LLPO|Li for 300 cycles at 2.5 mAh cm-2, together with a LiNi0.8Co0.1Mn0.1O2|LLPO|Si/C all-solid-state pouch cell that sustains stable cycling at 4.5 mAh cm-2 under a low stacking pressure of 1.7 MPa. This work provides new insights into addressing the intrinsic rigidity issue of OSEs.",
       "open_access": false,
       "categories": [
         "other"
       ],
       "relevance": "screened",
-      "search_text": "An Oxide Solid Electrolyte with Exposed Li-Rich Active Surfaces and a Low Elastic Modulus Journal of the American Chemical Society Junchao Chen Songyi Han Xinxin Zhu Gaofeng Du Hui Feng The inherent rigidity of oxide solid electrolytes (OSEs) leads to poor interfacial contact with other solid components, hindering the feasibility of OSE-based all-solid-state batteries (ASSBs). Here we address the rigidity limitation by engineering a Li3La(PO4)2 (LLPO) OSE with predominantly exposed Li-rich active surfaces. The (101̅) Li-rich surfaces promote interparticle fusion at contact regions through surface-energy-minimization, enabling easy compaction to achieve a high relative density of 91.1% under cold-compression. Meanwhile, fusion along the Li-rich grain boundaries generates Li dislocations, which lower the elastic modulus of the compacted pellets to 21 GPa, comparable to those of sulfide- and halide-based solid electrolytes. These (101̅) surfaces also decrease the interfacial impedance upon direct contact with multiple cathodes and promote uniform Li plating at the Li metal anode. The practical viability of LLPO is further validated by ASSBs with stable cycling at high areal capacities, including LiNi0.8Co0.1Mn0.1O2|LLPO|Li for 300 cycles at 3.1 mAh cm–2 and LiFePO4|LLPO|Li for 300 cycles at 2.5 mAh cm–2, together with a LiNi0.8Co0.1Mn0.1O2|LLPO|Si/C all-solid-state pouch cell that sustains stable cycling at 4.5 mAh cm–2 under a low stacking pressure of 1.7 MPa. This work provides new insights into addressing the intrinsic rigidity issue of OSEs."
+      "search_text": "An Oxide Solid Electrolyte with Exposed Li-Rich Active Surfaces and a Low Elastic Modulus Journal of the American Chemical Society Junchao Chen Songyi Han Xinxin Zhu Gaofeng Du Hui Feng The inherent rigidity of oxide solid electrolytes (OSEs) leads to poor interfacial contact with other solid components, hindering the feasibility of OSE-based all-solid-state batteries (ASSBs). Here we address the rigidity limitation by engineering a Li3La(PO4)2 (LLPO) OSE with predominantly exposed Li-rich active surfaces. The (101̅) Li-rich surfaces promote interparticle fusion at contact regions through surface-energy-minimization, enabling easy compaction to achieve a high relative density of 91.1% under cold-compression. Meanwhile, fusion along the Li-rich grain boundaries generates Li dislocations, which lower the elastic modulus of the compacted pellets to 21 GPa, comparable to those of sulfide- and halide-based solid electrolytes. These (101̅) surfaces also decrease the interfacial impedance upon direct contact with multiple cathodes and promote uniform Li plating at the Li metal anode. The practical viability of LLPO is further validated by ASSBs with stable cycling at high areal capacities, including LiNi0.8Co0.1Mn0.1O2|LLPO|Li for 300 cycles at 3.1 mAh cm-2 and LiFePO4|LLPO|Li for 300 cycles at 2.5 mAh cm-2, together with a LiNi0.8Co0.1Mn0.1O2|LLPO|Si/C all-solid-state pouch cell that sustains stable cycling at 4.5 mAh cm-2 under a low stacking pressure of 1.7 MPa. This work provides new insights into addressing the intrinsic rigidity issue of OSEs."
     },
     {
       "id": "https://openalex.org/W7254209410",
@@ -134,6 +134,29 @@
       ],
       "relevance": "screened",
       "search_text": "Synergistic Engineering of Rare-Earth Doping and Pulsed Electric Current Enables Perovskite-Type Oxide Electrolytes to Achieve Interface-Stable Lithium Batteries ACS Sustainable Chemistry & Engineering Wenwen Yu Danyang Liu Muyuan Zhang Aoxue Yuan Jingang Qi Poor ionic conductivity and interfacial incompatibility with lithium metal limit the practical application of perovskite-type Li3xLa2/3−xTiO3 (LLTO) solid electrolytes. Herein, the rare-earth element Gd was utilized to investigate its effect on the structure and properties of LLTO. The optimized LLTO-0.05Gd sample exhibits an ionic conductivity of 2.46 × 10−4 S cm−1. Furthermore, highly electronegative Gd3+ promotes vacancy formation, enabling the lithium symmetric cell to cycle stably for over 7000 h at 0.5 mA cm−2. Density functional theory calculations reveal the mechanism of Gd doping in reducing the formation energies of oxygen and lithium vacancies, as well as its suppressing effect on interfacial electron transport. Meanwhile, pulsed-electric-current rapid heat treatment was introduced to further enhance the overall electrochemical performance of the electrolyte. To verify the practicality of the modified electrolyte, a composite electrolyte (CPE) was prepared for performance testing in full batteries. The LiFePO4||CPE||Li cell maintains an 81.2% capacity retention rate after 500 cycles at 0.5 C, while the cell employing LiNi0.8Co0.1Mn0.1O2 delivers an 81.76% capacity utilization rate at 1 C (vs 0.1 C). The full cells demonstrated excellent high-rate performance and long-term cycling stability, confirming the application potential of the CPE in all-solid-state batteries."
+    },
+    {
+      "id": "https://openalex.org/W7253985697",
+      "title": "Recent Advances and Strategic Insights into Inorganic Solid Electrolytes and Interface Engineering for High-Performance All-Solid-State Lithium Metal Batteries",
+      "date": "2026-12-22",
+      "type": "article",
+      "doi": "https://doi.org/10.1007/s41918-026-00307-x",
+      "url": "https://doi.org/10.1007/s41918-026-00307-x",
+      "journal": "Electrochemical Energy Reviews",
+      "authors": [
+        "Didi Wang",
+        "Jiayun Wen",
+        "Jinlong Jiang",
+        "Yun Bai",
+        "Jianbo Zhang"
+      ],
+      "abstract": "The transition to decarbonized energy systems requires the development of advanced energy storage technologies that balance a high energy density with operational safety. In this context, inorganic solid electrolytes (ISEs) have emerged as key materials for enabling the production of safe and energy-dense all-solid-state batteries (ASSBs) due to their outstanding electrochemical stability and mechanical strength. Despite these advantages, interfacial incompatibilities between ISEs and electrodes continue to represent a significant challenge, limiting ion transport kinetics and promoting harmful side reactions. This review provides a comprehensive analysis of crystallochemical design principles and advanced interfacial engineering strategies for ISEs and establishes structure–property–interphase correlations to inform rational electrolyte development. We critically evaluate state-of-the-art interfacial engineering solutions designed to address challenges related to ion transport kinetics and chemomechanical stability while considering their implications for scalable battery manufacturing. Additionally, we highlight the necessity of multimodal characterization techniques and standardized protocols for durability assessments. By situating these advancements within the broader context of the energy transition, this review provides valuable insights for advancing ASSBs as cornerstone technologies in next-generation energy storage systems.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Recent Advances and Strategic Insights into Inorganic Solid Electrolytes and Interface Engineering for High-Performance All-Solid-State Lithium Metal Batteries Electrochemical Energy Reviews Didi Wang Jiayun Wen Jinlong Jiang Yun Bai Jianbo Zhang The transition to decarbonized energy systems requires the development of advanced energy storage technologies that balance a high energy density with operational safety. In this context, inorganic solid electrolytes (ISEs) have emerged as key materials for enabling the production of safe and energy-dense all-solid-state batteries (ASSBs) due to their outstanding electrochemical stability and mechanical strength. Despite these advantages, interfacial incompatibilities between ISEs and electrodes continue to represent a significant challenge, limiting ion transport kinetics and promoting harmful side reactions. This review provides a comprehensive analysis of crystallochemical design principles and advanced interfacial engineering strategies for ISEs and establishes structure–property–interphase correlations to inform rational electrolyte development. We critically evaluate state-of-the-art interfacial engineering solutions designed to address challenges related to ion transport kinetics and chemomechanical stability while considering their implications for scalable battery manufacturing. Additionally, we highlight the necessity of multimodal characterization techniques and standardized protocols for durability assessments. By situating these advancements within the broader context of the energy transition, this review provides valuable insights for advancing ASSBs as cornerstone technologies in next-generation energy storage systems."
     },
     {
       "id": "https://openalex.org/W7254009213",
@@ -594,29 +617,6 @@
       "search_text": "Compositionally Engineered Low‐Cost Sulfide Electrolytes With Enhanced Moisture and Interfacial Stability for Long‐Life All‐Solid‐State Lithium Batteries Small Shijie Han Kun Zeng Xuebao Li Chao Zhao Zekai Zhang Sulfide solid-state electrolytes (SSEs) are promising for all-solid-state lithium batteries (ASSLBs), but their high raw materials cost, moisture sensitivity, and incompatibility with high-voltage cathodes remain major barriers. Herein, low-cost precursors replace expensive Li2S, with sintering and preliminary compositional screening followed by phase-analysis-guided optimization. Rietveld quantitative phase analysis, main-phase composition estimation, and elemental-balance constraints guide precursor-ratio adjustment to obtain a composite electrolyte with a nominal composition of Li4.4PS2.5O1.8Cl0.8 (O-LPSOC). The main-phase fraction increases from 60.4% to 78.3%, accompanied by substantial reductions in residual LiCl and Li2S. Compared with conventional LPSC, O-LPSOC reduces raw-material costs by 82.4%, exhibits improved apparent oxidative stability and higher critical current density, and suppresses H2S release. Its structure remains intact after 1 h at 80% relative humidity, with improved moisture tolerance further supported by DFT calculations and hard-soft acid-base theory. NCM811|O-LPSOC|Li-In full cells retain 95.6% of their initial capacity after 900 cycles at 0.5 C without pronounced interfacial impedance growth. This work demonstrates a viable strategy integrating low-cost precursor substitution and compositional engineering for high-performance sulfide composite electrolytes."
     },
     {
-      "id": "https://openalex.org/W7252125216",
-      "title": "Assessing the Synergy Between Zinc‐Based Metal‐Organic Frameworks and Ionic Liquids as Hybrid Electrolytes in Solid‐State Lithium Batteries",
-      "date": "2026-12-14",
-      "type": "article",
-      "doi": "https://doi.org/10.1002/bte2.70164",
-      "url": "https://doi.org/10.1002/bte2.70164",
-      "journal": "Battery energy",
-      "authors": [
-        "Alexander Mirandona-Olaeta",
-        "Jon Otegi",
-        "Saloa Vaquero-Vílchez",
-        "Eider Goikolea",
-        "Senentxu Lanceros-Méndez"
-      ],
-      "abstract": "Hybrid solid‐state electrolytes based on metal‐organic frameworks (MOFs) and ionic liquids (ILs) have emerged as promising candidates for safer and higher‐performance lithium batteries. Herein, Zn‐MOF‐74 was combined with LiTFSI‐enriched 1‐ethyl‐3‐methylimidazolium bis(trifluoromethanesulfonyl)imide ([EMIm][TFSI]) to develop IL@MOF electrolytes with enhanced ionic transport properties. Structural, thermal, and electrochemical characterization confirmed the successful incorporation of the ionic liquid within the one‐dimensional channels of Zn‐MOF‐74 while preserving the crystalline framework. Among the investigated compositions, the IL‐1@MOF (IL:MOF mass ratio 1:1) electrolyte exhibited the highest ionic conductivity, reaching 6.6 10 −4 S cm −1 at 25°C and 2.06 10 −3 S cm −1 at 60°C, together with a lithium‐ion transference number of 0.47 and an electrochemical stability window extending up to 5 V versus Li + /Li. Molecular dynamics simulations revealed that Li + ions remain predominantly coordinated to TFSI ‐ anions and that confinement within the MOF nanochannels significantly modifies the local ionic organization, providing atomistic insight into the transport mechanism. The optimized electrolyte displayed stable lithium stripping/plating for over 1000 h and enabled binder‐free all‐solid‐state Li|IL‐1@MOF|LiFePO 4 cells delivering an initial discharge capacity of 143 mAh g −1 and reversible operation over 500 cycles. These results demonstrate that confinement‐engineered IL@MOF architectures constitute a viable strategy for advanced solid‐state lithium batteries.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Assessing the Synergy Between Zinc‐Based Metal‐Organic Frameworks and Ionic Liquids as Hybrid Electrolytes in Solid‐State Lithium Batteries Battery energy Alexander Mirandona-Olaeta Jon Otegi Saloa Vaquero-Vílchez Eider Goikolea Senentxu Lanceros-Méndez Hybrid solid‐state electrolytes based on metal‐organic frameworks (MOFs) and ionic liquids (ILs) have emerged as promising candidates for safer and higher‐performance lithium batteries. Herein, Zn‐MOF‐74 was combined with LiTFSI‐enriched 1‐ethyl‐3‐methylimidazolium bis(trifluoromethanesulfonyl)imide ([EMIm][TFSI]) to develop IL@MOF electrolytes with enhanced ionic transport properties. Structural, thermal, and electrochemical characterization confirmed the successful incorporation of the ionic liquid within the one‐dimensional channels of Zn‐MOF‐74 while preserving the crystalline framework. Among the investigated compositions, the IL‐1@MOF (IL:MOF mass ratio 1:1) electrolyte exhibited the highest ionic conductivity, reaching 6.6 10 −4 S cm −1 at 25°C and 2.06 10 −3 S cm −1 at 60°C, together with a lithium‐ion transference number of 0.47 and an electrochemical stability window extending up to 5 V versus Li + /Li. Molecular dynamics simulations revealed that Li + ions remain predominantly coordinated to TFSI ‐ anions and that confinement within the MOF nanochannels significantly modifies the local ionic organization, providing atomistic insight into the transport mechanism. The optimized electrolyte displayed stable lithium stripping/plating for over 1000 h and enabled binder‐free all‐solid‐state Li|IL‐1@MOF|LiFePO 4 cells delivering an initial discharge capacity of 143 mAh g −1 and reversible operation over 500 cycles. These results demonstrate that confinement‐engineered IL@MOF architectures constitute a viable strategy for advanced solid‐state lithium batteries."
-    },
-    {
       "id": "https://openalex.org/W7250354202",
       "title": "La and Nb Co-doping: tailoring structure and interfaces of Ni-rich cathodes for halide all-solid-state batteries",
       "date": "2026-12-11",
@@ -663,6 +663,30 @@
       "search_text": "NMR evidence of Li-ion exchange across a chemically stable halide–sulfide interface for solid-state batteries Journal of Power Sources Pedram Ghorbanzade Pierre Lannelongue Nico Zamperlin Vladimir Ouspenski Pedro López‐Aranguren "
     },
     {
+      "id": "https://openalex.org/W7250211528",
+      "title": "Formation Mechanism and Electrochemical Function of Reaction‐Induced Interphases in LiI‐Containing Li 2 S‍‐‍Based Composite Positive Electrodes for All‍‐‍Solid‍‐‍State Batteries",
+      "date": "2026-12-09",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/batt.70561",
+      "url": "https://doi.org/10.1002/batt.70561",
+      "journal": "Batteries & Supercaps",
+      "authors": [
+        "Yushi Fujita",
+        "Misae Otoyama",
+        "Tomonari Takeuchi",
+        "馨太郎 今井",
+        "Hiroe Kowada"
+      ],
+      "abstract": "All‐solid‐state batteries employing sulfide‐active materials (AMs) are promising because of their high capacities. Owing to their insulating nature, sulfide AMs are typically combined with sulfide solid electrolytes and conductive carbons. In particular, the addition of iodine compounds, such as LiI, is effective for enhancing battery performance because it activates the redox kinetics of sulfide AMs at the electrode/electrolyte interface. However, the precise roles and underlying mechanisms remain unclear. Furthermore, achieving a high energy density requires composite electrodes that can efficiently utilize high loadings of sulfide AMs while minimizing conductive additives. In this study, the formation mechanism and electrochemical function of the reaction interphases were systematically investigated in LiI‐containing Li 2 S‐based composite positive electrodes. Comprehensive structural, spectroscopic, and electrochemical analyses suggested that the interphase was most likely composed of Li 3 PS 4 –I 2. Electrochemical characterization of Li 3 PS 4 –I 2 revealed that the reaction‐induced interphase functioned as an electrochemically active phase that promoted the charge–discharge reactions of the sulfide AMs. Despite its lower intrinsic ionic conductivity than that of pristine Li 3 PS 4, Li 3 PS 4 –I 2 significantly enhanced the electrochemical utilization of Li 2 S. This result highlights the importance of lithium transport and reaction kinetics within the composite electrodes, in addition to the bulk ionic conductivity.",
+      "open_access": true,
+      "categories": [
+        "sulfide",
+        "interface"
+      ],
+      "relevance": "high",
+      "search_text": "Formation Mechanism and Electrochemical Function of Reaction‐Induced Interphases in LiI‐Containing Li 2 S‍‐‍Based Composite Positive Electrodes for All‍‐‍Solid‍‐‍State Batteries Batteries & Supercaps Yushi Fujita Misae Otoyama Tomonari Takeuchi 馨太郎 今井 Hiroe Kowada All‐solid‐state batteries employing sulfide‐active materials (AMs) are promising because of their high capacities. Owing to their insulating nature, sulfide AMs are typically combined with sulfide solid electrolytes and conductive carbons. In particular, the addition of iodine compounds, such as LiI, is effective for enhancing battery performance because it activates the redox kinetics of sulfide AMs at the electrode/electrolyte interface. However, the precise roles and underlying mechanisms remain unclear. Furthermore, achieving a high energy density requires composite electrodes that can efficiently utilize high loadings of sulfide AMs while minimizing conductive additives. In this study, the formation mechanism and electrochemical function of the reaction interphases were systematically investigated in LiI‐containing Li 2 S‐based composite positive electrodes. Comprehensive structural, spectroscopic, and electrochemical analyses suggested that the interphase was most likely composed of Li 3 PS 4 –I 2. Electrochemical characterization of Li 3 PS 4 –I 2 revealed that the reaction‐induced interphase functioned as an electrochemically active phase that promoted the charge–discharge reactions of the sulfide AMs. Despite its lower intrinsic ionic conductivity than that of pristine Li 3 PS 4, Li 3 PS 4 –I 2 significantly enhanced the electrochemical utilization of Li 2 S. This result highlights the importance of lithium transport and reaction kinetics within the composite electrodes, in addition to the bulk ionic conductivity."
+    },
+    {
       "id": "https://openalex.org/W7250234624",
       "title": "Physically anchored machine learning for impedance-based diagnosis of lithium metal–solid electrolyte interfaces",
       "date": "2026-12-09",
@@ -707,6 +731,29 @@
       ],
       "relevance": "high",
       "search_text": "In Situ Revealing the Interfacial Compatibility of Asymmetric Electrolytes in All-Solid-State Batteries CCS Chemistry Rui-Zhi Liu Xu-Sheng Zhang Zhao-Xuan Jiang Zhen-Zhen Shen YuGuo GUO Asymmetric all-solid-state electrolytes (ASSEs) hold great promise for high-voltage cathodes and Li-metal-compatible all-solid-state batteries (ASSBs). However, their newly formed electrolyte-electrolyte interfaces frequently undergo severe degradation, and the fundamental mechanisms underlying this degradation remain poorly understood. In situ techniques are crucial for elucidating the mechanistic link between these reactions and charge transport phenomena, thereby enabling the rational optimization of electrolytes. Here, using in situ atomic force microscopy (AFM), we observed the formation of In-S and In by-products at the Li 3 InCl 6 (LIC)-Li 6 PS 5 Cl (LPSC) interface exclusively under positive bias. Kelvin probe force microscopy (KPFM) measurements revealed that this asymmetric by-product formation was driven by electron accumulation at the interface, a consequence of the electronic conductivity mismatch between LIC and LPSC. Suppressing this electronic conductivity mismatch by incorporating LiTFSI and S into LPSC mitigated electron accumulation and suppressed side reactions. The same design principle applies across diverse halide systems, including Li 2 ZrCl 6 (LZC) and LiNbOCl 4 (LNOC), establishing electronic conductivity matching as a universal criterion for stabilizing halide-sulfide interfaces. These findings not only provide crucial mechanistic insights into ASSEs degradation but also establish electronic conductivity matching as a strategy for constructing stable electrolyte interfaces in ASSBs."
+    },
+    {
+      "id": "https://openalex.org/W7247789190",
+      "title": "Enabling Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12 Reference Electrodes for Solid‐State Battery Applications by Tetrahydrofuran‐Based Slurry Coating",
+      "date": "2026-12-07",
+      "type": "article",
+      "doi": "https://doi.org/10.1002/admi.70747",
+      "url": "https://doi.org/10.1002/admi.70747",
+      "journal": "Advanced Materials Interfaces",
+      "authors": [
+        "Mervyn Soans",
+        "Christoffer Karlsson",
+        "Michael Schöll",
+        "Maider Zarrabeitia",
+        "Jianneng Liang"
+      ],
+      "abstract": "Three‐electrode (3E) cell configurations aided by reference electrodes (REs) play a vital role in assessing the individual positive and negative electrode contribution to the overall cell performance by enabling the deconvolution of their respective potential profiles and electrochemical impedance spectroscopy (EIS) contributions. Two‐phase mixtures based on Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12, are good candidates to serve as RE materials for lithium battery applications, since they possess a flat potential plateau at ∼1.55–1.57 vs. Li + /Li. The miniaturization of these materials, however, requires careful consideration, particularly when slurry coatings of the two‐phase mixture in intermediate lithiation states are applied onto metal substrates such as a wire or a mesh. In this work, we identified and resolved the issue of slurry gelation observed during the preparation of the slurry containing partially lithiated Li 4 Ti 5 O 12 while using polyvinylidene fluoride (PVDF) as binder with N ‐methyl‐2‐pyrrolidone (NMP) as solvent. We propose an alternative binder‐solvent combination, namely poly(isobutylene) in tetrahydrofuran (THF), which prevents gelation and enables improved slurry handling. The RE material was further characterized using physicochemical and electrochemical techniques. In addition, the miniaturized RE was also implemented in a 3E all‐solid‐state cell to evaluate the contributions of individual electrodes.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "high",
+      "search_text": "Enabling Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12 Reference Electrodes for Solid‐State Battery Applications by Tetrahydrofuran‐Based Slurry Coating Advanced Materials Interfaces Mervyn Soans Christoffer Karlsson Michael Schöll Maider Zarrabeitia Jianneng Liang Three‐electrode (3E) cell configurations aided by reference electrodes (REs) play a vital role in assessing the individual positive and negative electrode contribution to the overall cell performance by enabling the deconvolution of their respective potential profiles and electrochemical impedance spectroscopy (EIS) contributions. Two‐phase mixtures based on Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12, are good candidates to serve as RE materials for lithium battery applications, since they possess a flat potential plateau at ∼1.55–1.57 vs. Li + /Li. The miniaturization of these materials, however, requires careful consideration, particularly when slurry coatings of the two‐phase mixture in intermediate lithiation states are applied onto metal substrates such as a wire or a mesh. In this work, we identified and resolved the issue of slurry gelation observed during the preparation of the slurry containing partially lithiated Li 4 Ti 5 O 12 while using polyvinylidene fluoride (PVDF) as binder with N ‐methyl‐2‐pyrrolidone (NMP) as solvent. We propose an alternative binder‐solvent combination, namely poly(isobutylene) in tetrahydrofuran (THF), which prevents gelation and enables improved slurry handling. The RE material was further characterized using physicochemical and electrochemical techniques. In addition, the miniaturized RE was also implemented in a 3E all‐solid‐state cell to evaluate the contributions of individual electrodes."
     },
     {
       "id": "https://openalex.org/W7242567191",
@@ -803,53 +850,6 @@
       "search_text": "Structure-transport relationships in solid-state electrolytes for next-generation lithium batteries Discover Chemical Engineering Sajid Bashir Jingbo Louise Liu The transition from conventional liquid electrolytes to solid-state electrolytes (SSEs) represents a central materials challenge in the development of safer and higher-energy-density lithium-based batteries. Unlike liquid electrolytes, whose performance is primarily limited by flammability, leakage, and interfacial instability, SSEs derive their functionality from crystallographic architecture, defect chemistry, microstructure, and ion-transport topology. Despite significant advances in SSE development, a major challenge remains the establishment of unified structure-transport relationships capable of explaining and comparing lithium-ion conduction across different electrolyte families. This review critically examines the major classes of lithium-conducting SSEs, including LISICON-type oxides, NASICON-type phosphates, perovskite oxides, garnet oxides, sulfide and argyrodite electrolytes, and halide electrolytes. Particular emphasis is placed on the structure-property relationships governing lithium-ion conductivity, including vacancy and interstitial migration, bottleneck geometry, site disorder, pathway connectivity, anion polarizability, grain-boundary resistance, phase stability, and interfacial compatibility. Representative conductivity ranges and materials-design strategies are discussed with attention to aliovalent doping, anion substitution, controlled disorder, densification, and interface modification. A comparative analysis is presented to illustrate how crystallographic framework characteristics, defect populations, and transport dimensionality collectively influence ionic conduction across oxide, sulfide, and halide electrolyte systems. Across electrolyte families, the evidence indicates that high ionic conductivity alone is insufficient for practical implementation. Instead, successful SSE design requires simultaneous optimization of bulk transport, chemical stability, mechanical integrity, manufacturability, and electrolyte-electrode interfaces. The review identifies engineered composite architectures, controlled lattice disorder, and defect-mediated transport engineering as promising strategies for advancing next-generation solid-state batteries. Remaining challenges associated with interfacial stability, moisture tolerance, scalability, and standardized conductivity reporting are also discussed. The aim is to provide a comparative framework and design perspective for the development of high-performance solid-state electrolytes for next-generation lithium batteries."
     },
     {
-      "id": "https://openalex.org/W7247789190",
-      "title": "Enabling Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12 Reference Electrodes for Solid‐State Battery Applications by Tetrahydrofuran‐Based Slurry Coating",
-      "date": "2026-12-01",
-      "type": "article",
-      "doi": "https://doi.org/10.1002/admi.70747",
-      "url": "https://doi.org/10.1002/admi.70747",
-      "journal": "Advanced Materials Interfaces",
-      "authors": [
-        "Mervyn Soans",
-        "Christoffer Karlsson",
-        "Michael Schöll",
-        "Maider Zarrabeitia",
-        "Jianneng Liang"
-      ],
-      "abstract": "Three‐electrode (3E) cell configurations aided by reference electrodes (REs) play a vital role in assessing the individual positive and negative electrode contribution to the overall cell performance by enabling the deconvolution of their respective potential profiles and electrochemical impedance spectroscopy (EIS) contributions. Two‐phase mixtures based on Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12, are good candidates to serve as RE materials for lithium battery applications, since they possess a flat potential plateau at ∼1.55–1.57 vs. Li + /Li. The miniaturization of these materials, however, requires careful consideration, particularly when slurry coatings of the two‐phase mixture in intermediate lithiation states are applied onto metal substrates such as a wire or a mesh. In this work, we identified and resolved the issue of slurry gelation observed during the preparation of the slurry containing partially lithiated Li 4 Ti 5 O 12 while using polyvinylidene fluoride (PVDF) as binder with N ‐methyl‐2‐pyrrolidone (NMP) as solvent. We propose an alternative binder‐solvent combination, namely poly(isobutylene) in tetrahydrofuran (THF), which prevents gelation and enables improved slurry handling. The RE material was further characterized using physicochemical and electrochemical techniques. In addition, the miniaturized RE was also implemented in a 3E all‐solid‐state cell to evaluate the contributions of individual electrodes.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "high",
-      "search_text": "Enabling Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12 Reference Electrodes for Solid‐State Battery Applications by Tetrahydrofuran‐Based Slurry Coating Advanced Materials Interfaces Mervyn Soans Christoffer Karlsson Michael Schöll Maider Zarrabeitia Jianneng Liang Three‐electrode (3E) cell configurations aided by reference electrodes (REs) play a vital role in assessing the individual positive and negative electrode contribution to the overall cell performance by enabling the deconvolution of their respective potential profiles and electrochemical impedance spectroscopy (EIS) contributions. Two‐phase mixtures based on Li 4 Ti 5 O 12 /Li 7 Ti 5 O 12, are good candidates to serve as RE materials for lithium battery applications, since they possess a flat potential plateau at ∼1.55–1.57 vs. Li + /Li. The miniaturization of these materials, however, requires careful consideration, particularly when slurry coatings of the two‐phase mixture in intermediate lithiation states are applied onto metal substrates such as a wire or a mesh. In this work, we identified and resolved the issue of slurry gelation observed during the preparation of the slurry containing partially lithiated Li 4 Ti 5 O 12 while using polyvinylidene fluoride (PVDF) as binder with N ‐methyl‐2‐pyrrolidone (NMP) as solvent. We propose an alternative binder‐solvent combination, namely poly(isobutylene) in tetrahydrofuran (THF), which prevents gelation and enables improved slurry handling. The RE material was further characterized using physicochemical and electrochemical techniques. In addition, the miniaturized RE was also implemented in a 3E all‐solid‐state cell to evaluate the contributions of individual electrodes."
-    },
-    {
-      "id": "https://openalex.org/W7250211528",
-      "title": "Formation Mechanism and Electrochemical Function of Reaction‐Induced Interphases in LiI‐Containing Li 2 S‍‐‍Based Composite Positive Electrodes for All‍‐‍Solid‍‐‍State Batteries",
-      "date": "2026-12-01",
-      "type": "article",
-      "doi": "https://doi.org/10.1002/batt.70561",
-      "url": "https://doi.org/10.1002/batt.70561",
-      "journal": "Batteries & Supercaps",
-      "authors": [
-        "Yushi Fujita",
-        "Misae Otoyama",
-        "Tomonari Takeuchi",
-        "馨太郎 今井",
-        "Hiroe Kowada"
-      ],
-      "abstract": "All‐solid‐state batteries employing sulfide‐active materials (AMs) are promising because of their high capacities. Owing to their insulating nature, sulfide AMs are typically combined with sulfide solid electrolytes and conductive carbons. In particular, the addition of iodine compounds, such as LiI, is effective for enhancing battery performance because it activates the redox kinetics of sulfide AMs at the electrode/electrolyte interface. However, the precise roles and underlying mechanisms remain unclear. Furthermore, achieving a high energy density requires composite electrodes that can efficiently utilize high loadings of sulfide AMs while minimizing conductive additives. In this study, the formation mechanism and electrochemical function of the reaction interphases were systematically investigated in LiI‐containing Li 2 S‐based composite positive electrodes. Comprehensive structural, spectroscopic, and electrochemical analyses suggested that the interphase was most likely composed of Li 3 PS 4 –I 2. Electrochemical characterization of Li 3 PS 4 –I 2 revealed that the reaction‐induced interphase functioned as an electrochemically active phase that promoted the charge–discharge reactions of the sulfide AMs. Despite its lower intrinsic ionic conductivity than that of pristine Li 3 PS 4, Li 3 PS 4 –I 2 significantly enhanced the electrochemical utilization of Li 2 S. This result highlights the importance of lithium transport and reaction kinetics within the composite electrodes, in addition to the bulk ionic conductivity.",
-      "open_access": true,
-      "categories": [
-        "sulfide",
-        "interface"
-      ],
-      "relevance": "high",
-      "search_text": "Formation Mechanism and Electrochemical Function of Reaction‐Induced Interphases in LiI‐Containing Li 2 S‍‐‍Based Composite Positive Electrodes for All‍‐‍Solid‍‐‍State Batteries Batteries & Supercaps Yushi Fujita Misae Otoyama Tomonari Takeuchi 馨太郎 今井 Hiroe Kowada All‐solid‐state batteries employing sulfide‐active materials (AMs) are promising because of their high capacities. Owing to their insulating nature, sulfide AMs are typically combined with sulfide solid electrolytes and conductive carbons. In particular, the addition of iodine compounds, such as LiI, is effective for enhancing battery performance because it activates the redox kinetics of sulfide AMs at the electrode/electrolyte interface. However, the precise roles and underlying mechanisms remain unclear. Furthermore, achieving a high energy density requires composite electrodes that can efficiently utilize high loadings of sulfide AMs while minimizing conductive additives. In this study, the formation mechanism and electrochemical function of the reaction interphases were systematically investigated in LiI‐containing Li 2 S‐based composite positive electrodes. Comprehensive structural, spectroscopic, and electrochemical analyses suggested that the interphase was most likely composed of Li 3 PS 4 –I 2. Electrochemical characterization of Li 3 PS 4 –I 2 revealed that the reaction‐induced interphase functioned as an electrochemically active phase that promoted the charge–discharge reactions of the sulfide AMs. Despite its lower intrinsic ionic conductivity than that of pristine Li 3 PS 4, Li 3 PS 4 –I 2 significantly enhanced the electrochemical utilization of Li 2 S. This result highlights the importance of lithium transport and reaction kinetics within the composite electrodes, in addition to the bulk ionic conductivity."
-    },
-    {
       "id": "https://openalex.org/W7252708526",
       "title": "Superionic silicon-doped thioarsenate solid electrolytes with high air stability for stable all-solid-state batteries",
       "date": "2026-12-01",
@@ -872,29 +872,6 @@
       ],
       "relevance": "high",
       "search_text": "Superionic silicon-doped thioarsenate solid electrolytes with high air stability for stable all-solid-state batteries Journal of Materiomics Xin Qiao Zhihua Yang Shuo Wang Jian Peng Ruihua Zhou Lithium thiophosphate sulfide solid electrolytes have garnered intense interest for all-solid-state lithium batteries (ASSBs) because of their high ionic conductivity and favorable mechanical ductility. Nonetheless, their poor air stability remains a major obstacle to practical application. Herein, a Si 4+ doping strategy is employed to modify Li 6 AsS 5 Br (LASB), yielding Li 6+ x As 1– x Si x S 5 Br (0 ≤ x ≤ 0.6, LASSB-x) electrolytes. The influence of Si doping on the crystal structure, ionic transport, moisture stability, and cell performance is systematically investigated. The optimized Li 6.5 As 0.5 Si 0.5 S 5 Br (LASSB-0.5) exhibits a high room-temperature ionic conductivity of 7.2 mS/cm, five times that of pristine LASB. Air-exposure tests reveal that Si doping drastically suppresses H 2 S evolution from the hydrolysis side reaction. After 60 min exposure to humid air, the ionic conductivity retention reaches 71%, outperforming LASB and the thiophosphate Li 6 PS 5 Br electrolyte (55%). In ASSBs with a high-voltage LiNi 0.9 Co 0.06 Mn 0.04 O 2 cathode, the LASSB-0.5-based cell delivers excellent rate capability and ultra-long cycling stability, retaining 102.8 mA·h·g –1 after 1500 cycles, far exceeding the LASB-based cell. This work offers a new route to sulfide electrolytes with high ionic conductivity and excellent air stability."
-    },
-    {
-      "id": "https://openalex.org/W7253985697",
-      "title": "Recent Advances and Strategic Insights into Inorganic Solid Electrolytes and Interface Engineering for High-Performance All-Solid-State Lithium Metal Batteries",
-      "date": "2026-12-01",
-      "type": "article",
-      "doi": "https://doi.org/10.1007/s41918-026-00307-x",
-      "url": "https://doi.org/10.1007/s41918-026-00307-x",
-      "journal": "Electrochemical Energy Reviews",
-      "authors": [
-        "Didi Wang",
-        "Jiayun Wen",
-        "Jinlong Jiang",
-        "Yun Bai",
-        "Jianbo Zhang"
-      ],
-      "abstract": "The transition to decarbonized energy systems requires the development of advanced energy storage technologies that balance a high energy density with operational safety. In this context, inorganic solid electrolytes (ISEs) have emerged as key materials for enabling the production of safe and energy-dense all-solid-state batteries (ASSBs) due to their outstanding electrochemical stability and mechanical strength. Despite these advantages, interfacial incompatibilities between ISEs and electrodes continue to represent a significant challenge, limiting ion transport kinetics and promoting harmful side reactions. This review provides a comprehensive analysis of crystallochemical design principles and advanced interfacial engineering strategies for ISEs and establishes structure–property–interphase correlations to inform rational electrolyte development. We critically evaluate state-of-the-art interfacial engineering solutions designed to address challenges related to ion transport kinetics and chemomechanical stability while considering their implications for scalable battery manufacturing. Additionally, we highlight the necessity of multimodal characterization techniques and standardized protocols for durability assessments. By situating these advancements within the broader context of the energy transition, this review provides valuable insights for advancing ASSBs as cornerstone technologies in next-generation energy storage systems.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Recent Advances and Strategic Insights into Inorganic Solid Electrolytes and Interface Engineering for High-Performance All-Solid-State Lithium Metal Batteries Electrochemical Energy Reviews Didi Wang Jiayun Wen Jinlong Jiang Yun Bai Jianbo Zhang The transition to decarbonized energy systems requires the development of advanced energy storage technologies that balance a high energy density with operational safety. In this context, inorganic solid electrolytes (ISEs) have emerged as key materials for enabling the production of safe and energy-dense all-solid-state batteries (ASSBs) due to their outstanding electrochemical stability and mechanical strength. Despite these advantages, interfacial incompatibilities between ISEs and electrodes continue to represent a significant challenge, limiting ion transport kinetics and promoting harmful side reactions. This review provides a comprehensive analysis of crystallochemical design principles and advanced interfacial engineering strategies for ISEs and establishes structure–property–interphase correlations to inform rational electrolyte development. We critically evaluate state-of-the-art interfacial engineering solutions designed to address challenges related to ion transport kinetics and chemomechanical stability while considering their implications for scalable battery manufacturing. Additionally, we highlight the necessity of multimodal characterization techniques and standardized protocols for durability assessments. By situating these advancements within the broader context of the energy transition, this review provides valuable insights for advancing ASSBs as cornerstone technologies in next-generation energy storage systems."
     },
     {
       "id": "https://openalex.org/W7241602980",
