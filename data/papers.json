@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 22:26 UTC",
+  "updated_at": "2026-12-27 22:28 UTC",
   "source": "OpenAlex",
   "count": 43,
   "papers": [
@@ -528,29 +528,6 @@
       "search_text": "Improving the electrochemical performance of Zr-based halide solid-state electrolytes through the synergistic regulation of anions and cations Chemical Communications Guangjie Gao Xin Ao Yongqi Zhu Naigen Zhou Guang Ran Synergistic cationic (Al3+) and anionic (O2-) co-substitution in Li2ZrCl6 was achieved by ball milling. The resulting solid electrolyte (SE) exhibits high ionic conductivity, a wide electrochemical window and good compatibility with high-voltage cathodes. An all-solid-state battery using this SE and a single-crystal NCM811 cathode retained 87.4% of its initial capacity after 1000 cycles at 2C."
     },
     {
-      "id": "https://openalex.org/W7252611730",
-      "title": "Formation of solid electrolyte | cathode interface by electrophoretic deposition",
-      "date": "2026-12-15",
-      "type": "article",
-      "doi": "https://doi.org/10.15826/elmattech.2026.5.084",
-      "url": "https://doi.org/10.15826/elmattech.2026.5.084",
-      "journal": "Electrochemical Materials and Technologies",
-      "authors": [
-        "Elena G. Kalinina",
-        "Evgeniya A. Il’ina",
-        "Efim D. Lyalin",
-        "Anastasiya V. Tkachuk",
-        "Nataliya O. Makarova"
-      ],
-      "abstract": "All-solid-state batteries with a lithium anode and a solid electrolyte are classified as next-generation power sources. To achieve high battery energy density values (400 Wh · kg–1), it is necessary to form a solid electrolyte in the form of a film with a thickness of 20–30 μm and ensure low resistance at the solid electrolyte | cathode interface. This study investigates cathode | solid electrolyte half-cells on a metallic current collector, formed by electrophoretic deposition (EPD). Continuous coatings of cathode materials LiFePO4 (LFP) and LiNi1/3Mn1/3Co1/3O2 (NMC) were obtained on various metal substrates. According to XRD data, the phase composition of the deposited cathode materials corresponds to the original; during the EPD process, the morphology of the NMC particles changes, becoming finer. The morphology of the precipitated LFP particles corresponds to the microstructure of the original powder. Two-layer samples consisting of the solid electrolyte based on Li7La3Zr2O12 and the cathode material NMC (or LFP) were obtained by EPD on a metal current collector. The resistance of the prepared samples was measured using the electrochemical impedance method. The resistance at the interface between the cathode and the solid electrolyte was found to be 0.8 kOhm · cm2 at 300 °C. Heat treatment of the solid electrolyte | NMC samples at 300 °C resulted in a reduction of the resistance to 0.2 kOhm · cm2 at 300 °C. The EPD method can be used for the layer-by-layer deposition of all-solid-state power source. To optimize the interface between the cathode and the solid electrolyte, a lithium-ion-conducting sintering additive can be introduced into the cathode mass and the electrolyte layer.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Formation of solid electrolyte | cathode interface by electrophoretic deposition Electrochemical Materials and Technologies Elena G. Kalinina Evgeniya A. Il’ina Efim D. Lyalin Anastasiya V. Tkachuk Nataliya O. Makarova All-solid-state batteries with a lithium anode and a solid electrolyte are classified as next-generation power sources. To achieve high battery energy density values (400 Wh · kg–1), it is necessary to form a solid electrolyte in the form of a film with a thickness of 20–30 μm and ensure low resistance at the solid electrolyte | cathode interface. This study investigates cathode | solid electrolyte half-cells on a metallic current collector, formed by electrophoretic deposition (EPD). Continuous coatings of cathode materials LiFePO4 (LFP) and LiNi1/3Mn1/3Co1/3O2 (NMC) were obtained on various metal substrates. According to XRD data, the phase composition of the deposited cathode materials corresponds to the original; during the EPD process, the morphology of the NMC particles changes, becoming finer. The morphology of the precipitated LFP particles corresponds to the microstructure of the original powder. Two-layer samples consisting of the solid electrolyte based on Li7La3Zr2O12 and the cathode material NMC (or LFP) were obtained by EPD on a metal current collector. The resistance of the prepared samples was measured using the electrochemical impedance method. The resistance at the interface between the cathode and the solid electrolyte was found to be 0.8 kOhm · cm2 at 300 °C. Heat treatment of the solid electrolyte | NMC samples at 300 °C resulted in a reduction of the resistance to 0.2 kOhm · cm2 at 300 °C. The EPD method can be used for the layer-by-layer deposition of all-solid-state power source. To optimize the interface between the cathode and the solid electrolyte, a lithium-ion-conducting sintering additive can be introduced into the cathode mass and the electrolyte layer."
-    },
-    {
       "id": "https://openalex.org/W7252433581",
       "title": "PVDF ‐ HFP Polymer Electrolyte Membranes With TCPP Filler Enabling Improved Li‐Ion Transfer",
       "date": "2026-12-15",
@@ -591,6 +568,29 @@
       ],
       "relevance": "screened",
       "search_text": "Review of LAGP-family solid-state electrolytes: Design, synthesis, characterization, and electrical properties Electrochemical Materials and Technologies Svetlana V. Pershina Nikita D. Popov Development of novel technologies and rising demand for power define the growing need for all-solid-state batteries (ASSBs), which possess increased energy density and greater safety. A solid electrolyte, a key element of the battery, defines its properties. This review is dedicated to the Li1.5Al0.5Ge1.5(PO4)3 (LAGP) family of NASICON-type solid electrolytes, noticeable for its important advantages compared to the solid electrolytes of the different types. The materials of this group have high mechanical strength and ionic conductivity at room temperature, wide electrochemical windows. Their excellent chemical stability in air and processability make them scalable. Various approaches to modifying the target properties of LAGP are examined, including the synthesis procedure and chemical design, as well as recent advances. The advantages and disadvantages of various synthesis methods are considered. Effects of different lattice position doping on the crystal structure, ionic conductivity and density of solid electrolytes are explored. Dopant solubility limits and phase compositions of the materials depending on the dopant amount are similarly described. The review concludes with a discussion of the future development of LAGP-based solid electrolytes and suggestions for strategies to improve their functional properties."
+    },
+    {
+      "id": "https://openalex.org/W7252611730",
+      "title": "Formation of solid electrolyte | cathode interface by electrophoretic deposition",
+      "date": "2026-12-15",
+      "type": "article",
+      "doi": "https://doi.org/10.15826/elmattech.2026.5.084",
+      "url": "https://doi.org/10.15826/elmattech.2026.5.084",
+      "journal": "Electrochemical Materials and Technologies",
+      "authors": [
+        "Elena G. Kalinina",
+        "Evgeniya A. Il’ina",
+        "Efim D. Lyalin",
+        "Anastasiya V. Tkachuk",
+        "Nataliya O. Makarova"
+      ],
+      "abstract": "All-solid-state batteries with a lithium anode and a solid electrolyte are classified as next-generation power sources. To achieve high battery energy density values (400 Wh · kg–1), it is necessary to form a solid electrolyte in the form of a film with a thickness of 20–30 μm and ensure low resistance at the solid electrolyte | cathode interface. This study investigates cathode | solid electrolyte half-cells on a metallic current collector, formed by electrophoretic deposition (EPD). Continuous coatings of cathode materials LiFePO4 (LFP) and LiNi1/3Mn1/3Co1/3O2 (NMC) were obtained on various metal substrates. According to XRD data, the phase composition of the deposited cathode materials corresponds to the original; during the EPD process, the morphology of the NMC particles changes, becoming finer. The morphology of the precipitated LFP particles corresponds to the microstructure of the original powder. Two-layer samples consisting of the solid electrolyte based on Li7La3Zr2O12 and the cathode material NMC (or LFP) were obtained by EPD on a metal current collector. The resistance of the prepared samples was measured using the electrochemical impedance method. The resistance at the interface between the cathode and the solid electrolyte was found to be 0.8 kOhm · cm2 at 300 °C. Heat treatment of the solid electrolyte | NMC samples at 300 °C resulted in a reduction of the resistance to 0.2 kOhm · cm2 at 300 °C. The EPD method can be used for the layer-by-layer deposition of all-solid-state power source. To optimize the interface between the cathode and the solid electrolyte, a lithium-ion-conducting sintering additive can be introduced into the cathode mass and the electrolyte layer.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Formation of solid electrolyte | cathode interface by electrophoretic deposition Electrochemical Materials and Technologies Elena G. Kalinina Evgeniya A. Il’ina Efim D. Lyalin Anastasiya V. Tkachuk Nataliya O. Makarova All-solid-state batteries with a lithium anode and a solid electrolyte are classified as next-generation power sources. To achieve high battery energy density values (400 Wh · kg–1), it is necessary to form a solid electrolyte in the form of a film with a thickness of 20–30 μm and ensure low resistance at the solid electrolyte | cathode interface. This study investigates cathode | solid electrolyte half-cells on a metallic current collector, formed by electrophoretic deposition (EPD). Continuous coatings of cathode materials LiFePO4 (LFP) and LiNi1/3Mn1/3Co1/3O2 (NMC) were obtained on various metal substrates. According to XRD data, the phase composition of the deposited cathode materials corresponds to the original; during the EPD process, the morphology of the NMC particles changes, becoming finer. The morphology of the precipitated LFP particles corresponds to the microstructure of the original powder. Two-layer samples consisting of the solid electrolyte based on Li7La3Zr2O12 and the cathode material NMC (or LFP) were obtained by EPD on a metal current collector. The resistance of the prepared samples was measured using the electrochemical impedance method. The resistance at the interface between the cathode and the solid electrolyte was found to be 0.8 kOhm · cm2 at 300 °C. Heat treatment of the solid electrolyte | NMC samples at 300 °C resulted in a reduction of the resistance to 0.2 kOhm · cm2 at 300 °C. The EPD method can be used for the layer-by-layer deposition of all-solid-state power source. To optimize the interface between the cathode and the solid electrolyte, a lithium-ion-conducting sintering additive can be introduced into the cathode mass and the electrolyte layer."
     },
     {
       "id": "https://openalex.org/W7252420313",
