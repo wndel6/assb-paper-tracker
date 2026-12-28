@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27 22:28 UTC",
+  "updated_at": "2026-12-28 22:33 UTC",
   "source": "OpenAlex",
-  "count": 43,
+  "count": 41,
   "papers": [
     {
       "id": "https://openalex.org/W7254291604",
@@ -284,7 +284,7 @@
       "type": "article",
       "doi": "https://doi.org/10.17721/fujcv14i2p170-202",
       "url": "https://doi.org/10.17721/fujcv14i2p170-202",
-      "journal": "French-Ukrainian Journal of Chemistry (Taras Shevchenko National University of Kyiv)",
+      "journal": "French-Ukrainian Journal of Chemistry",
       "authors": [
         "Frank Agyekum",
         "Daniel Asafori Adu-Boadu",
@@ -298,7 +298,7 @@
         "other"
       ],
       "relevance": "screened",
-      "search_text": "Polymer Electrolytes for Rechargeable Lithium Batteries: Synthesis, Ion Transport, Properties, Challenges and Emerging Strategies French-Ukrainian Journal of Chemistry (Taras Shevchenko National University of Kyiv) Frank Agyekum Daniel Asafori Adu-Boadu Yakubu Kamaldeen Zahrrah Victor Dominion Osei Amos Osei Antwi Polymer electrolytes are promising materials for rechargeable lithium batteries due to their tunable ionic transport, mechanical properties, and electrochemical stability. This review examines solid, gel, and composite polymer electrolytes, focusing on preparation methods, ion-transport mechanisms, physicochemical properties, modification strategies, and limitations. It highlights the trade-offs between ionic conductivity, mechanical integrity, thermal stability, and interfacial compatibility. Gel polymer electrolytes offer attractive near-term potential due to improved ionic transport, while composite polymer electrolytes provide promising opportunities for solid-state batteries. However, no single polymer electrolyte currently demonstrates universal superiority. Future research should prioritize integrated materials design, stable interfaces, and practical battery performance."
+      "search_text": "Polymer Electrolytes for Rechargeable Lithium Batteries: Synthesis, Ion Transport, Properties, Challenges and Emerging Strategies French-Ukrainian Journal of Chemistry Frank Agyekum Daniel Asafori Adu-Boadu Yakubu Kamaldeen Zahrrah Victor Dominion Osei Amos Osei Antwi Polymer electrolytes are promising materials for rechargeable lithium batteries due to their tunable ionic transport, mechanical properties, and electrochemical stability. This review examines solid, gel, and composite polymer electrolytes, focusing on preparation methods, ion-transport mechanisms, physicochemical properties, modification strategies, and limitations. It highlights the trade-offs between ionic conductivity, mechanical integrity, thermal stability, and interfacial compatibility. Gel polymer electrolytes offer attractive near-term potential due to improved ionic transport, while composite polymer electrolytes provide promising opportunities for solid-state batteries. However, no single polymer electrolyte currently demonstrates universal superiority. Future research should prioritize integrated materials design, stable interfaces, and practical battery performance."
     },
     {
       "id": "https://openalex.org/W7253870989",
@@ -548,49 +548,6 @@
       ],
       "relevance": "screened",
       "search_text": "PVDF ‐ HFP Polymer Electrolyte Membranes With TCPP Filler Enabling Improved Li‐Ion Transfer Journal of the Chinese Chemical Society Wen‐Yin Ko Han-Chung Hsu Po‐Shun Chuang Kuan‐Jiuh Lin Solid polymer electrolytes (SPEs) have attracted considerable attention owing to their mechanical strength, processability, and electrochemical stability; however, further improvements in their electrochemical performance are essential for their applications as next generation electrolytes. Herein, a SPE comprising poly(vinylidene fluoride‐co‐hexafluoropropylene) (PVDF‐HFP) and LiClO 4 with the addition of tetrakis(4‐carboxyphenyl)porphyrin (TCPP) as the filler is developed. Electrochemical measurement shows that the 5 wt% TCPP PVDF‐HFP/LiClO 4 polymer electrolyte (TCPP‐05) has the best ionic conductivity, approximately 3.00 × 10 −5 S cm −1 at 25°C and 1.41 × 10 −4 S cm −1 at 65°C, which is much higher than those of the bare PVDF‐HFP/LiClO 4 polymer (6.89 × 10 −6 S cm −1 at 25°C and 3.16 × 10 −5 S cm −1 at 65°C for TCPP‐00). In addition, the lithium transference number of the TCPP‐05 polymer electrolyte is measured to be 0.45, which is approximately 3.75 times higher than that of TCPP‐00 (0.12). This work provides a strategy for constructing PVDF‐HFP/LiClO 4 polymer electrolyte with enhanced Li + ‐ion transport through the cooperative effects of TCPP‐derived porphyrin domains and carboxyl‐group‐mediated interfacial interactions, demonstrating their potential for solid‐state lithium‐ion battery applications."
-    },
-    {
-      "id": "https://openalex.org/W7252575313",
-      "title": "Review of LAGP-family solid-state electrolytes: Design, synthesis, characterization, and electrical properties",
-      "date": "2026-12-15",
-      "type": "article",
-      "doi": "https://doi.org/10.15826/elmattech.2026.5.085",
-      "url": "https://doi.org/10.15826/elmattech.2026.5.085",
-      "journal": "Electrochemical Materials and Technologies",
-      "authors": [
-        "Svetlana V. Pershina",
-        "Nikita D. Popov"
-      ],
-      "abstract": "Development of novel technologies and rising demand for power define the growing need for all-solid-state batteries (ASSBs), which possess increased energy density and greater safety. A solid electrolyte, a key element of the battery, defines its properties. This review is dedicated to the Li1.5Al0.5Ge1.5(PO4)3 (LAGP) family of NASICON-type solid electrolytes, noticeable for its important advantages compared to the solid electrolytes of the different types. The materials of this group have high mechanical strength and ionic conductivity at room temperature, wide electrochemical windows. Their excellent chemical stability in air and processability make them scalable. Various approaches to modifying the target properties of LAGP are examined, including the synthesis procedure and chemical design, as well as recent advances. The advantages and disadvantages of various synthesis methods are considered. Effects of different lattice position doping on the crystal structure, ionic conductivity and density of solid electrolytes are explored. Dopant solubility limits and phase compositions of the materials depending on the dopant amount are similarly described. The review concludes with a discussion of the future development of LAGP-based solid electrolytes and suggestions for strategies to improve their functional properties.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Review of LAGP-family solid-state electrolytes: Design, synthesis, characterization, and electrical properties Electrochemical Materials and Technologies Svetlana V. Pershina Nikita D. Popov Development of novel technologies and rising demand for power define the growing need for all-solid-state batteries (ASSBs), which possess increased energy density and greater safety. A solid electrolyte, a key element of the battery, defines its properties. This review is dedicated to the Li1.5Al0.5Ge1.5(PO4)3 (LAGP) family of NASICON-type solid electrolytes, noticeable for its important advantages compared to the solid electrolytes of the different types. The materials of this group have high mechanical strength and ionic conductivity at room temperature, wide electrochemical windows. Their excellent chemical stability in air and processability make them scalable. Various approaches to modifying the target properties of LAGP are examined, including the synthesis procedure and chemical design, as well as recent advances. The advantages and disadvantages of various synthesis methods are considered. Effects of different lattice position doping on the crystal structure, ionic conductivity and density of solid electrolytes are explored. Dopant solubility limits and phase compositions of the materials depending on the dopant amount are similarly described. The review concludes with a discussion of the future development of LAGP-based solid electrolytes and suggestions for strategies to improve their functional properties."
-    },
-    {
-      "id": "https://openalex.org/W7252611730",
-      "title": "Formation of solid electrolyte | cathode interface by electrophoretic deposition",
-      "date": "2026-12-15",
-      "type": "article",
-      "doi": "https://doi.org/10.15826/elmattech.2026.5.084",
-      "url": "https://doi.org/10.15826/elmattech.2026.5.084",
-      "journal": "Electrochemical Materials and Technologies",
-      "authors": [
-        "Elena G. Kalinina",
-        "Evgeniya A. Il’ina",
-        "Efim D. Lyalin",
-        "Anastasiya V. Tkachuk",
-        "Nataliya O. Makarova"
-      ],
-      "abstract": "All-solid-state batteries with a lithium anode and a solid electrolyte are classified as next-generation power sources. To achieve high battery energy density values (400 Wh · kg–1), it is necessary to form a solid electrolyte in the form of a film with a thickness of 20–30 μm and ensure low resistance at the solid electrolyte | cathode interface. This study investigates cathode | solid electrolyte half-cells on a metallic current collector, formed by electrophoretic deposition (EPD). Continuous coatings of cathode materials LiFePO4 (LFP) and LiNi1/3Mn1/3Co1/3O2 (NMC) were obtained on various metal substrates. According to XRD data, the phase composition of the deposited cathode materials corresponds to the original; during the EPD process, the morphology of the NMC particles changes, becoming finer. The morphology of the precipitated LFP particles corresponds to the microstructure of the original powder. Two-layer samples consisting of the solid electrolyte based on Li7La3Zr2O12 and the cathode material NMC (or LFP) were obtained by EPD on a metal current collector. The resistance of the prepared samples was measured using the electrochemical impedance method. The resistance at the interface between the cathode and the solid electrolyte was found to be 0.8 kOhm · cm2 at 300 °C. Heat treatment of the solid electrolyte | NMC samples at 300 °C resulted in a reduction of the resistance to 0.2 kOhm · cm2 at 300 °C. The EPD method can be used for the layer-by-layer deposition of all-solid-state power source. To optimize the interface between the cathode and the solid electrolyte, a lithium-ion-conducting sintering additive can be introduced into the cathode mass and the electrolyte layer.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Formation of solid electrolyte | cathode interface by electrophoretic deposition Electrochemical Materials and Technologies Elena G. Kalinina Evgeniya A. Il’ina Efim D. Lyalin Anastasiya V. Tkachuk Nataliya O. Makarova All-solid-state batteries with a lithium anode and a solid electrolyte are classified as next-generation power sources. To achieve high battery energy density values (400 Wh · kg–1), it is necessary to form a solid electrolyte in the form of a film with a thickness of 20–30 μm and ensure low resistance at the solid electrolyte | cathode interface. This study investigates cathode | solid electrolyte half-cells on a metallic current collector, formed by electrophoretic deposition (EPD). Continuous coatings of cathode materials LiFePO4 (LFP) and LiNi1/3Mn1/3Co1/3O2 (NMC) were obtained on various metal substrates. According to XRD data, the phase composition of the deposited cathode materials corresponds to the original; during the EPD process, the morphology of the NMC particles changes, becoming finer. The morphology of the precipitated LFP particles corresponds to the microstructure of the original powder. Two-layer samples consisting of the solid electrolyte based on Li7La3Zr2O12 and the cathode material NMC (or LFP) were obtained by EPD on a metal current collector. The resistance of the prepared samples was measured using the electrochemical impedance method. The resistance at the interface between the cathode and the solid electrolyte was found to be 0.8 kOhm · cm2 at 300 °C. Heat treatment of the solid electrolyte | NMC samples at 300 °C resulted in a reduction of the resistance to 0.2 kOhm · cm2 at 300 °C. The EPD method can be used for the layer-by-layer deposition of all-solid-state power source. To optimize the interface between the cathode and the solid electrolyte, a lithium-ion-conducting sintering additive can be introduced into the cathode mass and the electrolyte layer."
     },
     {
       "id": "https://openalex.org/W7252420313",
