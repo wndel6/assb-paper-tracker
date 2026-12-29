@@ -1,8 +1,120 @@
 {
-  "updated_at": "2026-12-28 22:33 UTC",
+  "updated_at": "2026-12-29 22:29 UTC",
   "source": "OpenAlex",
-  "count": 41,
+  "count": 44,
   "papers": [
+    {
+      "id": "https://openalex.org/W7254876568",
+      "title": "Phase-Engineered Iodine-Modified Li7P3S11 Glass-Ceramic Electrolyte for Liquid-Assisted Solid-Electrolyte Lithium–Sulfur Batteries",
+      "date": "2026-12-28",
+      "type": "article",
+      "doi": "https://doi.org/10.1021/acs.langmuir.6c05723",
+      "url": "https://doi.org/10.1021/acs.langmuir.6c05723",
+      "journal": "Langmuir",
+      "authors": [
+        "Mingyu Cui",
+        "Pengyuan Qiu",
+        "Wei Wang",
+        "Yanan Gao",
+        "Jin Hao"
+      ],
+      "abstract": "The development of sulfide solid electrolytes for solid-state batteries is hindered by the poorly conductive Li4P2S6 impurity, which readily forms during crystallization of metastable Li7P3S11 (LPS). Here we report a phase-engineering strategy that suppresses the formation of detectable crystalline Li4P2S6 impurities through Li2S and elemental S supplementation, facilitating the formation of the highly conductive LPS phase. The resulting iodine-modified electrolyte (LPSI), prepared from precursors with a nominal composition of Li6.75P3S10.75I0.25 before Li2S/S supplementation, achieves a mean ionic conductivity of 2.42 mS cm-1 at room temperature and forms a glass-ceramic microstructure with well-integrated grains, accompanied by improved overall ionic transport. When assembled in liquid-assisted solid-electrolyte lithium-sulfur batteries, the LPSI-based battery delivers a discharge capacity of 437.5 mAh g-1 over 100 cycles at 0.1 C. First-principles calculations and molecular dynamics simulations reveal that substitutional iodine in the computational model reduces the band gap, lowers the Li+ migration barrier, and enhances Li+ diffusivity. This work establishes a glass-ceramic interface engineering approach for high-performance sulfide electrolytes and provides mechanistic insights into structure-conductivity relationships.",
+      "open_access": false,
+      "categories": [
+        "sulfide",
+        "interface"
+      ],
+      "relevance": "screened",
+      "search_text": "Phase-Engineered Iodine-Modified Li7P3S11 Glass-Ceramic Electrolyte for Liquid-Assisted Solid-Electrolyte Lithium–Sulfur Batteries Langmuir Mingyu Cui Pengyuan Qiu Wei Wang Yanan Gao Jin Hao The development of sulfide solid electrolytes for solid-state batteries is hindered by the poorly conductive Li4P2S6 impurity, which readily forms during crystallization of metastable Li7P3S11 (LPS). Here we report a phase-engineering strategy that suppresses the formation of detectable crystalline Li4P2S6 impurities through Li2S and elemental S supplementation, facilitating the formation of the highly conductive LPS phase. The resulting iodine-modified electrolyte (LPSI), prepared from precursors with a nominal composition of Li6.75P3S10.75I0.25 before Li2S/S supplementation, achieves a mean ionic conductivity of 2.42 mS cm-1 at room temperature and forms a glass-ceramic microstructure with well-integrated grains, accompanied by improved overall ionic transport. When assembled in liquid-assisted solid-electrolyte lithium-sulfur batteries, the LPSI-based battery delivers a discharge capacity of 437.5 mAh g-1 over 100 cycles at 0.1 C. First-principles calculations and molecular dynamics simulations reveal that substitutional iodine in the computational model reduces the band gap, lowers the Li+ migration barrier, and enhances Li+ diffusivity. This work establishes a glass-ceramic interface engineering approach for high-performance sulfide electrolytes and provides mechanistic insights into structure-conductivity relationships."
+    },
+    {
+      "id": "https://openalex.org/W7254898890",
+      "title": "High Ionic Conductivity at Low Stack Pressure in Aluminum Oxychloride Electrolytes for All-Solid-State Batteries",
+      "date": "2026-12-28",
+      "type": "article",
+      "doi": "https://doi.org/10.1021/acsenergylett.6c02497",
+      "url": "https://doi.org/10.1021/acsenergylett.6c02497",
+      "journal": "ACS Energy Letters",
+      "authors": [
+        "Shuting Kong",
+        "Yanbo Li",
+        "Tianyu Guan",
+        "Fangchang Zhang",
+        "Qichong Yuan"
+      ],
+      "abstract": "The development of halide solid electrolytes (HSEs) with high ionic conductivity at low stack pressure (LSP) is essential for the practical deployment of all-solid-state batteries (ASSBs). In this work, via a dual-Ta-source synergy, we introduce Ta2O5 to form amorphous oxyhalide heterointerfaces in LACO (AlCl3–0.5Li2CO3), and further introduce TaCl5 to enrich these interfaces while establishing percolated pathways for fast Li+ transport and particle compliance. The Ta2O5-LATCO (0.25Ta2O5–0.6AlCl3–0.4TaCl5–0.5Li2CO3) achieves an ionic conductivity of 2.0 mS cm–1 at room temperature and maintains 1.5 mS cm–1 under an LSP of 5 MPa. Furthermore, the assembled Li–In | Li6PS5Cl | Ta2O5-LATCO | LiNi0.8Co0.1Mn0.1O2 ASSBs demonstrate robust long-term cycling stability under 10 MPa, retaining 81.1% of their initial capacity after 1300 cycles at 2 C. This work proposes a strategy for designing HSEs with coupled fast-ion transport and improved interfacial adaptability for LSP ASSBs.",
+      "open_access": false,
+      "categories": [
+        "sulfide",
+        "interface"
+      ],
+      "relevance": "high",
+      "search_text": "High Ionic Conductivity at Low Stack Pressure in Aluminum Oxychloride Electrolytes for All-Solid-State Batteries ACS Energy Letters Shuting Kong Yanbo Li Tianyu Guan Fangchang Zhang Qichong Yuan The development of halide solid electrolytes (HSEs) with high ionic conductivity at low stack pressure (LSP) is essential for the practical deployment of all-solid-state batteries (ASSBs). In this work, via a dual-Ta-source synergy, we introduce Ta2O5 to form amorphous oxyhalide heterointerfaces in LACO (AlCl3–0.5Li2CO3), and further introduce TaCl5 to enrich these interfaces while establishing percolated pathways for fast Li+ transport and particle compliance. The Ta2O5-LATCO (0.25Ta2O5–0.6AlCl3–0.4TaCl5–0.5Li2CO3) achieves an ionic conductivity of 2.0 mS cm–1 at room temperature and maintains 1.5 mS cm–1 under an LSP of 5 MPa. Furthermore, the assembled Li–In | Li6PS5Cl | Ta2O5-LATCO | LiNi0.8Co0.1Mn0.1O2 ASSBs demonstrate robust long-term cycling stability under 10 MPa, retaining 81.1% of their initial capacity after 1300 cycles at 2 C. This work proposes a strategy for designing HSEs with coupled fast-ion transport and improved interfacial adaptability for LSP ASSBs."
+    },
+    {
+      "id": "https://openalex.org/W7254911172",
+      "title": "Solid Electrolyte Lithium-Ion Batteries and Their Application",
+      "date": "2026-12-28",
+      "type": "article",
+      "doi": "https://doi.org/10.54254/2755-2721/2027.md40536",
+      "url": "https://doi.org/10.54254/2755-2721/2027.md40536",
+      "journal": "Applied and Computational Engineering",
+      "authors": [
+        "Yi Lu"
+      ],
+      "abstract": "Solid-state lithium batteries replace flammable liquid electrolytes and microporous polymer separators with rigid solid ionic conductors, built on three core layers: a lithium-ion-releasing cathode, an ultra-high-theoretical-capacity metallic lithium anode, and a solid electrolyte that conducts lithium ions while electrically isolating the two electrodes. Like conventional Li-ion cells, they operate via reversible lithium-ion shuttling across charge and discharge cycles. Removal of liquid electrolyte eliminates combustion and explosion risks, drastically improving intrinsic safety. Coupled with effective inherent lithium dendrite suppression, this architecture delivers higher energy density and longer cycle life, already enabling early deployment in high-performance premium electric vehicle traction packs where light weighting and safety are top priorities. Large-scale commercialization remains limited by solid-solid interfacial impedance, insufficient room-temperature solid electrolyte ionic conductivity, and high manufacturing costs. In the future, scale semi-solid-state chemistries first to build market traction across early electric vehicle use cases, then resolve conduction and production gaps to deliver fully solid-state cells with better safety and lower cost at scale.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Solid Electrolyte Lithium-Ion Batteries and Their Application Applied and Computational Engineering Yi Lu Solid-state lithium batteries replace flammable liquid electrolytes and microporous polymer separators with rigid solid ionic conductors, built on three core layers: a lithium-ion-releasing cathode, an ultra-high-theoretical-capacity metallic lithium anode, and a solid electrolyte that conducts lithium ions while electrically isolating the two electrodes. Like conventional Li-ion cells, they operate via reversible lithium-ion shuttling across charge and discharge cycles. Removal of liquid electrolyte eliminates combustion and explosion risks, drastically improving intrinsic safety. Coupled with effective inherent lithium dendrite suppression, this architecture delivers higher energy density and longer cycle life, already enabling early deployment in high-performance premium electric vehicle traction packs where light weighting and safety are top priorities. Large-scale commercialization remains limited by solid-solid interfacial impedance, insufficient room-temperature solid electrolyte ionic conductivity, and high manufacturing costs. In the future, scale semi-solid-state chemistries first to build market traction across early electric vehicle use cases, then resolve conduction and production gaps to deliver fully solid-state cells with better safety and lower cost at scale."
+    },
+    {
+      "id": "https://openalex.org/W7254916205",
+      "title": "Ferroelectric polarization-modulated ion transport and interfacial stability in PVDF-based composite solid electrolytes",
+      "date": "2026-12-28",
+      "type": "article",
+      "doi": "https://doi.org/10.1063/5.0353410",
+      "url": "https://doi.org/10.1063/5.0353410",
+      "journal": "Applied Physics Letters",
+      "authors": [
+        "Jingwei Dong",
+        "Gaohui Du",
+        "Ji Yang",
+        "Huayu Li",
+        "Weihao Shi"
+      ],
+      "abstract": "Solid-state lithium metal batteries are promising candidates for next-generation high-energy-density storage devices, yet their practical deployment is restricted by low room-temperature ionic conductivity, rampant lithium dendrite propagation, and unstable electrode–electrolyte interfaces. Herein, we report a ternary ferroelectric electrolyte consisting of PVDF, Li1.3Al0.3Ti1.7(PO4)3, and BaTiO3. Leveraging synergistic ferroelectric and piezoelectric effects, the composite electrolyte enables active regulation of ion transport and mitigates lithium dendrite growth. Tetragonal BaTiO3 serves a dual functional role: its intrinsic spontaneous polarization facilitates lithium salt dissociation, elevating the Li+ transference number to 0.66 and attenuating interfacial space-charge layers; meanwhile, stress-triggered piezoelectric potentials dynamically homogenize Li+ flux near electrodes. The optimized electrolyte delivers a high room-temperature ionic conductivity of 8.8 × 10−4 S cm−1 and a wide electrochemical stability window up to 4.7 V. LiǁLi symmetric cells sustain stable galvanostatic cycling over 2500 h, while NCM811-based full cells exhibit outstanding rate performance and long-term cycling durability. This work validates ferroelectric polarization engineering as a viable strategy for fabricating high-performance solid-state batteries.",
+      "open_access": false,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Ferroelectric polarization-modulated ion transport and interfacial stability in PVDF-based composite solid electrolytes Applied Physics Letters Jingwei Dong Gaohui Du Ji Yang Huayu Li Weihao Shi Solid-state lithium metal batteries are promising candidates for next-generation high-energy-density storage devices, yet their practical deployment is restricted by low room-temperature ionic conductivity, rampant lithium dendrite propagation, and unstable electrode–electrolyte interfaces. Herein, we report a ternary ferroelectric electrolyte consisting of PVDF, Li1.3Al0.3Ti1.7(PO4)3, and BaTiO3. Leveraging synergistic ferroelectric and piezoelectric effects, the composite electrolyte enables active regulation of ion transport and mitigates lithium dendrite growth. Tetragonal BaTiO3 serves a dual functional role: its intrinsic spontaneous polarization facilitates lithium salt dissociation, elevating the Li+ transference number to 0.66 and attenuating interfacial space-charge layers; meanwhile, stress-triggered piezoelectric potentials dynamically homogenize Li+ flux near electrodes. The optimized electrolyte delivers a high room-temperature ionic conductivity of 8.8 × 10−4 S cm−1 and a wide electrochemical stability window up to 4.7 V. LiǁLi symmetric cells sustain stable galvanostatic cycling over 2500 h, while NCM811-based full cells exhibit outstanding rate performance and long-term cycling durability. This work validates ferroelectric polarization engineering as a viable strategy for fabricating high-performance solid-state batteries."
+    },
+    {
+      "id": "https://openalex.org/W7254869835",
+      "title": "Hydrogen fuel cells and solid-state batteries in air mobility systems",
+      "date": "2026-12-27",
+      "type": "article",
+      "doi": "https://doi.org/10.33271/nvngu/2026-6/131",
+      "url": "https://doi.org/10.33271/nvngu/2026-6/131",
+      "journal": "Naukovyi Visnyk Natsionalnoho Hirnychoho Universytetu",
+      "authors": [
+        "Sergii Boichenko",
+        "Vitalii Korovushkin",
+        "Iryna Shkilniuk",
+        "Leonid Kostiantynovych Listovshchyk"
+      ],
+      "abstract": "Purpose. Developing a methodology and conducting a multi-factor comparative analysis of five key powertrain architectures (lithium-polymer and semi-solid-state batteries, proton-exchange membrane fuel cells, piston internal combustion engines, and micro-gas turbines). The study aims to determine their optimal technological niches based on thermodynamic, environmental, and economic criteria. Methodology. The comparative evaluation is based on mathematical modeling of the systemic mass-energy balance accounting for Balance of Plant (BoP) weight. Furthermore, a life cycle assessment (LCA) over a standardized 1000-hour operational horizon, total cost of ownership (TCO) calculations, and payload-endurance profiling were performed. Transient processes were simulated using first-order transfer functions accounting for transport delay in the air-gas tract. Findings. Limiting parameters of systemic specific energy, thermal balance, and aerodynamic cooling penalties were established for each architecture. Lithium-polymer batteries dominate short-duration missions up to 1.5 hours due to 90 % efficiency and minimal acoustic footprint. Hydrogen fuel cells achieve economic parity with thermal engines after 2,500 flight hours in medium-range cargo logistics ($60–$110 per flight hour). Conversely, piston engines retain their advantage in flights exceeding 5 hours and at extreme temperatures down to –40 °C. Micro-gas turbines proved economically impractical due to low thermal efficiency (approximately 10 %). Originality. Consists in a comprehensive systemic classification of aerial electrotechnical complexes based on the synergistic coupling of thermodynamic constraints, stabilization dynamics, and lifecycle stages. Practical value. Engineering recommendations are developed for selecting optimal on-board power plants for industrial unmanned aerial vehicles and vertical takeoff and landing (VTOL) platforms, minimizing logistical costs while ensuring compliance with ESG environmental standards.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "high",
+      "search_text": "Hydrogen fuel cells and solid-state batteries in air mobility systems Naukovyi Visnyk Natsionalnoho Hirnychoho Universytetu Sergii Boichenko Vitalii Korovushkin Iryna Shkilniuk Leonid Kostiantynovych Listovshchyk Purpose. Developing a methodology and conducting a multi-factor comparative analysis of five key powertrain architectures (lithium-polymer and semi-solid-state batteries, proton-exchange membrane fuel cells, piston internal combustion engines, and micro-gas turbines). The study aims to determine their optimal technological niches based on thermodynamic, environmental, and economic criteria. Methodology. The comparative evaluation is based on mathematical modeling of the systemic mass-energy balance accounting for Balance of Plant (BoP) weight. Furthermore, a life cycle assessment (LCA) over a standardized 1000-hour operational horizon, total cost of ownership (TCO) calculations, and payload-endurance profiling were performed. Transient processes were simulated using first-order transfer functions accounting for transport delay in the air-gas tract. Findings. Limiting parameters of systemic specific energy, thermal balance, and aerodynamic cooling penalties were established for each architecture. Lithium-polymer batteries dominate short-duration missions up to 1.5 hours due to 90 % efficiency and minimal acoustic footprint. Hydrogen fuel cells achieve economic parity with thermal engines after 2,500 flight hours in medium-range cargo logistics ($60–$110 per flight hour). Conversely, piston engines retain their advantage in flights exceeding 5 hours and at extreme temperatures down to –40 °C. Micro-gas turbines proved economically impractical due to low thermal efficiency (approximately 10 %). Originality. Consists in a comprehensive systemic classification of aerial electrotechnical complexes based on the synergistic coupling of thermodynamic constraints, stabilization dynamics, and lifecycle stages. Practical value. Engineering recommendations are developed for selecting optimal on-board power plants for industrial unmanned aerial vehicles and vertical takeoff and landing (VTOL) platforms, minimizing logistical costs while ensuring compliance with ESG environmental standards."
+    },
     {
       "id": "https://openalex.org/W7254291604",
       "title": "Synthesis and Characterization of Lithium Ion Based Electrolyte for Energy Storage Application",
@@ -505,29 +617,6 @@
       "search_text": "A Review on Solid-State Batteries and Interface Engineering International Core Journal of Engineering Siqi Pan In the development process of solid-state batteries, they have a series of advantages that ordinary liquid lithium-ion batteries do not have, including high safety and high energy density, and they can solve a series of problems encountered by traditional batteries, but the interface failure between solid and solid has become a key factor restricting their development. This paper focuses on the interface engineering and material system of solid-state batteries. Firstly, the technical shortcomings and inherent characteristics of the four types of solid electrolytes are compared and analyzed, and the causes of interface failure between solid and solid are analyzed, and the failure modes are classified in a reasonable way. Secondly, the application scope and mechanism of interface engineering strategy are analyzed, and the advantages and disadvantages of the current research are evaluated, and reasonable suggestions are put forward for the development of interface engineering. This paper can provide reference for the optimization of solid-state battery interface and the design of high-performance all-solid-state battery."
     },
     {
-      "id": "https://openalex.org/W7237021777",
-      "title": "Improving the electrochemical performance of Zr-based halide solid-state electrolytes through the synergistic regulation of anions and cations",
-      "date": "2026-12-15",
-      "type": "article",
-      "doi": "https://doi.org/10.1039/d6cc06232f",
-      "url": "https://doi.org/10.1039/d6cc06232f",
-      "journal": "Chemical Communications",
-      "authors": [
-        "Guangjie Gao",
-        "Xin Ao",
-        "Yongqi Zhu",
-        "Naigen Zhou",
-        "Guang Ran"
-      ],
-      "abstract": "Synergistic cationic (Al3+) and anionic (O2-) co-substitution in Li2ZrCl6 was achieved by ball milling. The resulting solid electrolyte (SE) exhibits high ionic conductivity, a wide electrochemical window and good compatibility with high-voltage cathodes. An all-solid-state battery using this SE and a single-crystal NCM811 cathode retained 87.4% of its initial capacity after 1000 cycles at 2C.",
-      "open_access": false,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Improving the electrochemical performance of Zr-based halide solid-state electrolytes through the synergistic regulation of anions and cations Chemical Communications Guangjie Gao Xin Ao Yongqi Zhu Naigen Zhou Guang Ran Synergistic cationic (Al3+) and anionic (O2-) co-substitution in Li2ZrCl6 was achieved by ball milling. The resulting solid electrolyte (SE) exhibits high ionic conductivity, a wide electrochemical window and good compatibility with high-voltage cathodes. An all-solid-state battery using this SE and a single-crystal NCM811 cathode retained 87.4% of its initial capacity after 1000 cycles at 2C."
-    },
-    {
       "id": "https://openalex.org/W7252433581",
       "title": "PVDF ‐ HFP Polymer Electrolyte Membranes With TCPP Filler Enabling Improved Li‐Ion Transfer",
       "date": "2026-12-15",
@@ -923,31 +1012,6 @@
       ],
       "relevance": "screened",
       "search_text": "Uncovering Non‑Monotonic Mechanism for Durable Si–In Anodes in All‑Solid‑State Lithium‐Ion Batteries Advanced Functional Materials Zhifa Zhang Jiaxun Jiang Jianming Tao Huinan Lin Xinyi Lin Silicon (Si) anodes, with the highest theoretical capacity, are pivotal for achieving high‐energy all‐solid‐state lithium‐ion batteries (ASSLBs), yet their practical deployment is crippled by the intrinsic volume expansion that fractures particles and severs interfacial contact with rigid sulfide electrolytes. To buffer this strain, blending with ductile soft metals has become the dominant strategy, guided by an untested “higher soft metal content, better performance” assumption. Here, using the model Si‐In system, we systematically overturn this doctrine, revealing that excessive indium (In) triggers expansion‐stress‐driven self‐agglomeration and macroscopic phase separation that accelerate, rather than suppress, capacity decay. Through multiscale characterization across five Six‐In compositions, we identify an optimal Si/In ratio of ≈6.85–7.0, where In forms a continuous interlocked flexible network. The optimized Si7‐In electrode delivers 1099.4 mAh g −1 after 100 cycles at 0.5 A g −1, and prelithiated full batteries with a negative to positive ratio of 1.1 deliver a capacity retention of 63.57% after 100 cycles under 10 MPa. Machine‐learning predictions corroborate this narrow window. We conclude that the topological stability of the interpenetrating two‐phase architecture, rather than compositional maximization, is the essential design criterion, establishing a new paradigm for durable Si‐based anodes in ASSLBs."
-    },
-    {
-      "id": "https://openalex.org/W7221687997",
-      "title": "Symmetric dual-interphase design enables stable lithium-metal anodes for high rate ultrahigh-nickel all-solid-state batteries",
-      "date": "2026-11-25",
-      "type": "article",
-      "doi": "https://doi.org/10.1039/d6sc06840e",
-      "url": "https://doi.org/10.1039/d6sc06840e",
-      "journal": "Chemical Science",
-      "authors": [
-        "Chen Liu",
-        "Zhuolin Zhong",
-        "Lin Li",
-        "Siwu Li",
-        "Qiyue Luo"
-      ],
-      "abstract": "Ultrahigh-nickel all-solid-state lithium metal batteries (ASSLMBs) are promising for high-energy storage, yet their high-rate operation is limited by unstable sulfide electrolyte/lithium metal interfaces. The large lithium flux generated by LiNi0.9Mn0.05Co0.05O2 (NCM955) cathodes aggravates interfacial side reactions, nonuniform current distribution, and dendrite-induced short circuits, making stable cycling beyond 1C difficult. Herein, an asymmetric dual-interphase design is developed to regulate the ion-transport and electron-reaction processes at the sulfide/lithium interface. A highly ion-conductive Li-Al alloy is introduced on the electrolyte side to reduce interfacial transport resistance, while an in situ evolved Ta/Li hybrid phase is constructed on the lithium metal side to enhance electronic delocalization, homogenize the current distribution, and regulate lithium deposition. This cooperative interphase design increases the critical current density to 4.8 mA cm-2 and enables stable high-rate cycling of NCM955-based ASSLMBs. The full cell delivers an initial discharge capacity of 193.2 mAh g-1 and operates for 500 cycles at 1.25C without short circuiting; even at 2.5C, it maintains stable cycling for 170 cycles with an initial capacity of 144.3 mAh g-1.",
-      "open_access": true,
-      "categories": [
-        "sulfide",
-        "interface",
-        "anode"
-      ],
-      "relevance": "high",
-      "search_text": "Symmetric dual-interphase design enables stable lithium-metal anodes for high rate ultrahigh-nickel all-solid-state batteries Chemical Science Chen Liu Zhuolin Zhong Lin Li Siwu Li Qiyue Luo Ultrahigh-nickel all-solid-state lithium metal batteries (ASSLMBs) are promising for high-energy storage, yet their high-rate operation is limited by unstable sulfide electrolyte/lithium metal interfaces. The large lithium flux generated by LiNi0.9Mn0.05Co0.05O2 (NCM955) cathodes aggravates interfacial side reactions, nonuniform current distribution, and dendrite-induced short circuits, making stable cycling beyond 1C difficult. Herein, an asymmetric dual-interphase design is developed to regulate the ion-transport and electron-reaction processes at the sulfide/lithium interface. A highly ion-conductive Li-Al alloy is introduced on the electrolyte side to reduce interfacial transport resistance, while an in situ evolved Ta/Li hybrid phase is constructed on the lithium metal side to enhance electronic delocalization, homogenize the current distribution, and regulate lithium deposition. This cooperative interphase design increases the critical current density to 4.8 mA cm-2 and enables stable high-rate cycling of NCM955-based ASSLMBs. The full cell delivers an initial discharge capacity of 193.2 mAh g-1 and operates for 500 cycles at 1.25C without short circuiting; even at 2.5C, it maintains stable cycling for 170 cycles with an initial capacity of 144.3 mAh g-1."
     }
   ]
 }
