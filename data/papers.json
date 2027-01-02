@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01 02:30 UTC",
+  "updated_at": "2027-01-02 02:28 UTC",
   "source": "OpenAlex",
-  "count": 38,
+  "count": 41,
   "papers": [
     {
       "id": "https://openalex.org/W7137893626",
@@ -141,6 +141,74 @@
       ],
       "relevance": "screened",
       "search_text": "Understanding the effects of moisture-exposed precursors on the electrochemical performance of argyrodite Li 6 PS 5 Cl solid electrolytes for all-solid-state lithium batteries Journal of Materials Chemistry A Bitna Kim Hunmin Oh Byeong‐Min Ahn Jun-Hyeok Hong Hyewon Jo Argyrodite-type Li6PS5Cl (LPSCl) is a promising sulfide solid electrolyte for all-solid-state lithium batteries; however, scalable manufacturing is constrained by its moisture sensitivity. Although LPSCl hydrolysis is well documented, the extent..."
+    },
+    {
+      "id": "https://openalex.org/W7211925671",
+      "title": "Aliovalent Co-substitution in Li2ZrCl6 for enhanced ionic transport and cathode compatibility in all-solid-state lithium batteries",
+      "date": "2026-12-31",
+      "type": "article",
+      "doi": "https://doi.org/10.1016/j.jpowsour.2026.242360",
+      "url": "https://doi.org/10.1016/j.jpowsour.2026.242360",
+      "journal": "Journal of Power Sources",
+      "authors": [
+        "Zhuoqi Gong",
+        "Fanyi Kong",
+        "Chenchen Yuan",
+        "Huaican Chen",
+        "Yingtang Zhou"
+      ],
+      "abstract": "",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Aliovalent Co-substitution in Li2ZrCl6 for enhanced ionic transport and cathode compatibility in all-solid-state lithium batteries Journal of Power Sources Zhuoqi Gong Fanyi Kong Chenchen Yuan Huaican Chen Yingtang Zhou "
+    },
+    {
+      "id": "https://openalex.org/W7255373910",
+      "title": "An lon-Bridging-Phase Enables Low Polarization and Stable Cycling of Solid-State Batteries via Cold Sintering Process",
+      "date": "2026-12-31",
+      "type": "preprint",
+      "doi": "https://doi.org/10.22541/authorea.15015344/v1",
+      "url": "https://doi.org/10.22541/authorea.15015344/v1",
+      "journal": "Authorea",
+      "authors": [
+        "Shengyu Li",
+        "Da Zhou",
+        "Feiyan Gui",
+        "Fu Li",
+        "Yixin Zhang"
+      ],
+      "abstract": "Insufficient ionic connectivity within the cathode and poor cathode–electrolyte contact limit the performance of oxide-based all-solid-state batteries. This work proposes an ion-bridging-phase assisted cold sintering process (CSP) that enables one-step co-sintering of LiFePO4 (LFP) cathodes with Li1.3Al0.3Ti1.7(PO4)3 (LATP) electrolytes. Poly(vinylidene fluoride-co-hexafluoropropylene) (PVDF-HFP), succinonitrile (SN), and lithium bis(trifluoromethanesulfonyl)imide (LiTFSI) are introduced into the cathode slurry to form the ion-bridging-phase. The ion-bridging-phase provides both morphological adaptability and a local Li+ transport environment, thereby synergistically improving internal particle connectivity within the cathode and LFP|LATP interfacial contact. Morphological characterization shows fewer interparticle voids and more continuous interfacial contact in the PVDF-HFP/SN/LiTFSI (PH-S-L) cathode. In situ electrochemical impedance spectroscopy (EIS) and distribution of relaxation times (DRT) analyses indicate a reduced polarization response associated with the cathode. The PH-S-L system forms a highly stable cathode|electrolyte interface, reducing interface resistance to 45.24 Ω cm², 54.6% and 85.3% lower than the PVDF/LiTFSI (P-L) and PVDF-HFP/LiTFSI (PH-L), respectively. The Li|LATP|LFP, retained a discharge capacity of 105 mAh g-¹ after 1250 cycles at 0.5 C，corresponding to 79% of its maximum of 133 mAh g-¹. These results show that tuning the cathode organic phase during CSP provides a route to low-temperature fabrication of integrated oxide electrode-electrolyte architectures.",
+      "open_access": false,
+      "categories": [
+        "other"
+      ],
+      "relevance": "high",
+      "search_text": "An lon-Bridging-Phase Enables Low Polarization and Stable Cycling of Solid-State Batteries via Cold Sintering Process Authorea Shengyu Li Da Zhou Feiyan Gui Fu Li Yixin Zhang Insufficient ionic connectivity within the cathode and poor cathode–electrolyte contact limit the performance of oxide-based all-solid-state batteries. This work proposes an ion-bridging-phase assisted cold sintering process (CSP) that enables one-step co-sintering of LiFePO4 (LFP) cathodes with Li1.3Al0.3Ti1.7(PO4)3 (LATP) electrolytes. Poly(vinylidene fluoride-co-hexafluoropropylene) (PVDF-HFP), succinonitrile (SN), and lithium bis(trifluoromethanesulfonyl)imide (LiTFSI) are introduced into the cathode slurry to form the ion-bridging-phase. The ion-bridging-phase provides both morphological adaptability and a local Li+ transport environment, thereby synergistically improving internal particle connectivity within the cathode and LFP|LATP interfacial contact. Morphological characterization shows fewer interparticle voids and more continuous interfacial contact in the PVDF-HFP/SN/LiTFSI (PH-S-L) cathode. In situ electrochemical impedance spectroscopy (EIS) and distribution of relaxation times (DRT) analyses indicate a reduced polarization response associated with the cathode. The PH-S-L system forms a highly stable cathode|electrolyte interface, reducing interface resistance to 45.24 Ω cm², 54.6% and 85.3% lower than the PVDF/LiTFSI (P-L) and PVDF-HFP/LiTFSI (PH-L), respectively. The Li|LATP|LFP, retained a discharge capacity of 105 mAh g-¹ after 1250 cycles at 0.5 C，corresponding to 79% of its maximum of 133 mAh g-¹. These results show that tuning the cathode organic phase during CSP provides a route to low-temperature fabrication of integrated oxide electrode-electrolyte architectures."
+    },
+    {
+      "id": "https://openalex.org/W7255400078",
+      "title": "Hydroxyl–yne Click Polymerization as a Modular Route to Unsaturated Ether–Ester Polymer Electrolytes for Solid-State Lithium Batteries",
+      "date": "2026-12-31",
+      "type": "article",
+      "doi": "https://doi.org/10.1021/acsapm.6c04309",
+      "url": "https://doi.org/10.1021/acsapm.6c04309",
+      "journal": "ACS Applied Polymer Materials",
+      "authors": [
+        "Francis Barray",
+        "Sergey A. Krachkovskiy",
+        "David Lepage",
+        "Jean‐Christophe Daigle"
+      ],
+      "abstract": "Unsaturated polymer electrolytes represent an attractive platform for the development of all-solid-state lithium batteries combining improved safety, tunable chemistry, and solid-state processability. Herein, we report a class of glycol-derived unsaturated polymer electrolytes synthesized by copolymerization of acetylenic ester with multifunctional comonomers. The incorporation of unsaturated units along the polymer backbone modified the thermal behavior of the polymers, reduced crystallinity, and promoted lithium-ion transport, while also enabling the subsequent introduction of UV-cross-linkable functionalities through end-group modification. Cross-linked solid polymer electrolytes incorporating LiTFSI exhibit ionic conductivities up to 1.89 × 10–4 S·cm–1 at 60 °C and electrochemical stability approaching 4.3 V vs Li/Li+. These results demonstrate the potential of unsaturated polymer architectures as versatile electrolyte platforms for next-generation all-solid-state batteries.",
+      "open_access": false,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Hydroxyl–yne Click Polymerization as a Modular Route to Unsaturated Ether–Ester Polymer Electrolytes for Solid-State Lithium Batteries ACS Applied Polymer Materials Francis Barray Sergey A. Krachkovskiy David Lepage Jean‐Christophe Daigle Unsaturated polymer electrolytes represent an attractive platform for the development of all-solid-state lithium batteries combining improved safety, tunable chemistry, and solid-state processability. Herein, we report a class of glycol-derived unsaturated polymer electrolytes synthesized by copolymerization of acetylenic ester with multifunctional comonomers. The incorporation of unsaturated units along the polymer backbone modified the thermal behavior of the polymers, reduced crystallinity, and promoted lithium-ion transport, while also enabling the subsequent introduction of UV-cross-linkable functionalities through end-group modification. Cross-linked solid polymer electrolytes incorporating LiTFSI exhibit ionic conductivities up to 1.89 × 10–4 S·cm–1 at 60 °C and electrochemical stability approaching 4.3 V vs Li/Li+. These results demonstrate the potential of unsaturated polymer architectures as versatile electrolyte platforms for next-generation all-solid-state batteries."
     },
     {
       "id": "https://openalex.org/W7236062713",
@@ -286,6 +354,25 @@
       "search_text": "Phase-Engineered Iodine-Modified Li7P3S11 Glass-Ceramic Electrolyte for Liquid-Assisted Solid-Electrolyte Lithium–Sulfur Batteries Langmuir Mingyu Cui Pengyuan Qiu Wei Wang Yanan Gao Jin Hao The development of sulfide solid electrolytes for solid-state batteries is hindered by the poorly conductive Li4P2S6 impurity, which readily forms during crystallization of metastable Li7P3S11 (LPS). Here we report a phase-engineering strategy that suppresses the formation of detectable crystalline Li4P2S6 impurities through Li2S and elemental S supplementation, facilitating the formation of the highly conductive LPS phase. The resulting iodine-modified electrolyte (LPSI), prepared from precursors with a nominal composition of Li6.75P3S10.75I0.25 before Li2S/S supplementation, achieves a mean ionic conductivity of 2.42 mS cm-1 at room temperature and forms a glass-ceramic microstructure with well-integrated grains, accompanied by improved overall ionic transport. When assembled in liquid-assisted solid-electrolyte lithium-sulfur batteries, the LPSI-based battery delivers a discharge capacity of 437.5 mAh g-1 over 100 cycles at 0.1 C. First-principles calculations and molecular dynamics simulations reveal that substitutional iodine in the computational model reduces the band gap, lowers the Li+ migration barrier, and enhances Li+ diffusivity. This work establishes a glass-ceramic interface engineering approach for high-performance sulfide electrolytes and provides mechanistic insights into structure-conductivity relationships."
     },
     {
+      "id": "https://openalex.org/W7254911172",
+      "title": "Solid Electrolyte Lithium-Ion Batteries and Their Application",
+      "date": "2026-12-28",
+      "type": "article",
+      "doi": "https://doi.org/10.54254/2755-2721/2027.md40536",
+      "url": "https://doi.org/10.54254/2755-2721/2027.md40536",
+      "journal": "Applied and Computational Engineering",
+      "authors": [
+        "Yi Lu"
+      ],
+      "abstract": "Solid-state lithium batteries replace flammable liquid electrolytes and microporous polymer separators with rigid solid ionic conductors, built on three core layers: a lithium-ion-releasing cathode, an ultra-high-theoretical-capacity metallic lithium anode, and a solid electrolyte that conducts lithium ions while electrically isolating the two electrodes. Like conventional Li-ion cells, they operate via reversible lithium-ion shuttling across charge and discharge cycles. Removal of liquid electrolyte eliminates combustion and explosion risks, drastically improving intrinsic safety. Coupled with effective inherent lithium dendrite suppression, this architecture delivers higher energy density and longer cycle life, already enabling early deployment in high-performance premium electric vehicle traction packs where light weighting and safety are top priorities. Large-scale commercialization remains limited by solid-solid interfacial impedance, insufficient room-temperature solid electrolyte ionic conductivity, and high manufacturing costs. In the future, scale semi-solid-state chemistries first to build market traction across early electric vehicle use cases, then resolve conduction and production gaps to deliver fully solid-state cells with better safety and lower cost at scale.",
+      "open_access": true,
+      "categories": [
+        "other"
+      ],
+      "relevance": "screened",
+      "search_text": "Solid Electrolyte Lithium-Ion Batteries and Their Application Applied and Computational Engineering Yi Lu Solid-state lithium batteries replace flammable liquid electrolytes and microporous polymer separators with rigid solid ionic conductors, built on three core layers: a lithium-ion-releasing cathode, an ultra-high-theoretical-capacity metallic lithium anode, and a solid electrolyte that conducts lithium ions while electrically isolating the two electrodes. Like conventional Li-ion cells, they operate via reversible lithium-ion shuttling across charge and discharge cycles. Removal of liquid electrolyte eliminates combustion and explosion risks, drastically improving intrinsic safety. Coupled with effective inherent lithium dendrite suppression, this architecture delivers higher energy density and longer cycle life, already enabling early deployment in high-performance premium electric vehicle traction packs where light weighting and safety are top priorities. Large-scale commercialization remains limited by solid-solid interfacial impedance, insufficient room-temperature solid electrolyte ionic conductivity, and high manufacturing costs. In the future, scale semi-solid-state chemistries first to build market traction across early electric vehicle use cases, then resolve conduction and production gaps to deliver fully solid-state cells with better safety and lower cost at scale."
+    },
+    {
       "id": "https://openalex.org/W7254898890",
       "title": "High Ionic Conductivity at Low Stack Pressure in Aluminum Oxychloride Electrolytes for All-Solid-State Batteries",
       "date": "2026-12-28",
@@ -308,25 +395,6 @@
       ],
       "relevance": "high",
       "search_text": "High Ionic Conductivity at Low Stack Pressure in Aluminum Oxychloride Electrolytes for All-Solid-State Batteries ACS Energy Letters Shuting Kong Yanbo Li Tianyu Guan Fangchang Zhang Qichong Yuan The development of halide solid electrolytes (HSEs) with high ionic conductivity at low stack pressure (LSP) is essential for the practical deployment of all-solid-state batteries (ASSBs). In this work, via a dual-Ta-source synergy, we introduce Ta2O5 to form amorphous oxyhalide heterointerfaces in LACO (AlCl3–0.5Li2CO3), and further introduce TaCl5 to enrich these interfaces while establishing percolated pathways for fast Li+ transport and particle compliance. The Ta2O5-LATCO (0.25Ta2O5–0.6AlCl3–0.4TaCl5–0.5Li2CO3) achieves an ionic conductivity of 2.0 mS cm–1 at room temperature and maintains 1.5 mS cm–1 under an LSP of 5 MPa. Furthermore, the assembled Li–In | Li6PS5Cl | Ta2O5-LATCO | LiNi0.8Co0.1Mn0.1O2 ASSBs demonstrate robust long-term cycling stability under 10 MPa, retaining 81.1% of their initial capacity after 1300 cycles at 2 C. This work proposes a strategy for designing HSEs with coupled fast-ion transport and improved interfacial adaptability for LSP ASSBs."
-    },
-    {
-      "id": "https://openalex.org/W7254911172",
-      "title": "Solid Electrolyte Lithium-Ion Batteries and Their Application",
-      "date": "2026-12-28",
-      "type": "article",
-      "doi": "https://doi.org/10.54254/2755-2721/2027.md40536",
-      "url": "https://doi.org/10.54254/2755-2721/2027.md40536",
-      "journal": "Applied and Computational Engineering",
-      "authors": [
-        "Yi Lu"
-      ],
-      "abstract": "Solid-state lithium batteries replace flammable liquid electrolytes and microporous polymer separators with rigid solid ionic conductors, built on three core layers: a lithium-ion-releasing cathode, an ultra-high-theoretical-capacity metallic lithium anode, and a solid electrolyte that conducts lithium ions while electrically isolating the two electrodes. Like conventional Li-ion cells, they operate via reversible lithium-ion shuttling across charge and discharge cycles. Removal of liquid electrolyte eliminates combustion and explosion risks, drastically improving intrinsic safety. Coupled with effective inherent lithium dendrite suppression, this architecture delivers higher energy density and longer cycle life, already enabling early deployment in high-performance premium electric vehicle traction packs where light weighting and safety are top priorities. Large-scale commercialization remains limited by solid-solid interfacial impedance, insufficient room-temperature solid electrolyte ionic conductivity, and high manufacturing costs. In the future, scale semi-solid-state chemistries first to build market traction across early electric vehicle use cases, then resolve conduction and production gaps to deliver fully solid-state cells with better safety and lower cost at scale.",
-      "open_access": true,
-      "categories": [
-        "other"
-      ],
-      "relevance": "screened",
-      "search_text": "Solid Electrolyte Lithium-Ion Batteries and Their Application Applied and Computational Engineering Yi Lu Solid-state lithium batteries replace flammable liquid electrolytes and microporous polymer separators with rigid solid ionic conductors, built on three core layers: a lithium-ion-releasing cathode, an ultra-high-theoretical-capacity metallic lithium anode, and a solid electrolyte that conducts lithium ions while electrically isolating the two electrodes. Like conventional Li-ion cells, they operate via reversible lithium-ion shuttling across charge and discharge cycles. Removal of liquid electrolyte eliminates combustion and explosion risks, drastically improving intrinsic safety. Coupled with effective inherent lithium dendrite suppression, this architecture delivers higher energy density and longer cycle life, already enabling early deployment in high-performance premium electric vehicle traction packs where light weighting and safety are top priorities. Large-scale commercialization remains limited by solid-solid interfacial impedance, insufficient room-temperature solid electrolyte ionic conductivity, and high manufacturing costs. In the future, scale semi-solid-state chemistries first to build market traction across early electric vehicle use cases, then resolve conduction and production gaps to deliver fully solid-state cells with better safety and lower cost at scale."
     },
     {
       "id": "https://openalex.org/W7254916205",
